@@ -6,12 +6,12 @@
 **Company:** The Silver Vanguard  
 **Class:** Fighter 7 — Keeper Psionic Artificer; Vane Martial Scion heritage  
 **Martial qualifications:** Longsword Master; Composite Longbow Master (both achieved at Fighter 6)  
-**Checkpoint:** CHECKPOINT-014 · 4 Kythorn, 1371 DR, 14:50  
-**Location:** Inn of the Dripping Dagger, Waterdeep (exact position in inn unspecified)  
-**Status:** Session 14 closed; administrative reconciliation C01 complete on supported evidence. No combat pending. Session 15 not initialized or begun; explicit player authorization required. Campaign clock frozen.  
-**Reference revision:** R03 — CHECKPOINT-014; player-facing; Character Sheets v1.21, Narrative State v1.05 and binding Session 14 C01 R01.
+**Checkpoint:** CHECKPOINT-015 · 8 Kythorn, 1373 DR, 09:25  
+**Location:** Silver Vanguard headquarters, Trades Ward, Waterdeep (C1-S15-WAT-PROP-01)  
+**Status:** Session 15 — Foundations of a Legacy — closed; administrative reconciliation C01 R01 complete on supported evidence. Ready for Session 16 initialization on explicit player authorization; gameplay not begun. No combat pending. Campaign clock frozen.  
+**Reference revision:** R04 — CHECKPOINT-015; player-facing; Character Sheets v1.22, Narrative State v1.06 and binding Session 15 C01 R01.
 
-> This is a detailed gameplay reference, not a replacement authoritative registry. It records the supported closing state, including posted XP and last reported PSP; exact fractional recovery carry is unknown. Unless explicitly identified as current, equipment assignments and inventories are last-supported records, not new counts or transfers. Confidential information known to Lucian is for his use only; it is not a shareable party handout. Undiscovered DM-only information, hidden NPC motives and future artifact awakenings are excluded.
+> This is a detailed gameplay reference, not a replacement authoritative registry. It records the supported closing state, including posted XP, actual PSP recovery to capacity and zero fractional carry. Unless explicitly identified as current, equipment assignments and inventories are last-supported records, not new counts or transfers. Confidential information known to Lucian is for his use only; it is not a shareable party handout. Undiscovered DM-only information, hidden NPC motives and future artifact awakenings are excluded.
 
 ## Contents
 
@@ -37,29 +37,32 @@
 | Resource / statistic | Closing value | Notes |
 | --- | --- | --- |
 | HP | **98/98** | Fully healed in actual play |
-| XP | **77,129 / 125,000** | 47,871 to F8; all awards already posted |
-| Personal PSP | **95/98** | Last reported 4 Kythorn 14:40; fractional carry unknown |
-| Separate PSP reserve | 20/20 | Distinct pool; last replenished 2 Kythorn |
-| Armor class | −8 last confirmed field configuration | Actual surface attire unverified |
-| Effective THAC0 | 5 in offensive sword/shield stance | Base 14; conditional on loadout |
+| XP | **78,453 / 125,000** | 46,547 to F8; all awards already posted |
+| Personal PSP | **98/98** | Actual rest; fractional carry 0 |
+| Separate PSP reserve | 20/20 | Distinct pool; full at closing |
+| Armor class | −9 last selected defensive sword/shield configuration | Actual surface attire unverified |
+| Effective THAC0 | 6 in defensive sword/shield stance | Base 14; conditional on loadout |
 | Attacks | 2/round with mastered longsword | 1d8+11 S/M or 1d12+11 L |
 | Last field loadout | Longsword +2 and shield +2 | No automatic equipment exchange; verify actual worn gear |
-| Arrows | 116 | Combined ordinary flight/sheaf stock; subtype split unconfirmed |
+| Ordinary arrows | 160 | Individual flight/sheaf split unconfirmed |
+| Blunt subdual arrows | 12 | Separate; 12 more ordered for Lucian, not received |
 | Ring of Spell Storing | 4/4 | Last supported |
-| Resonance Sink | 129.5/240 units | Isolated, inactive |
+| Resonance Sink | 240/240 units | Full; no active field assumed |
 | Threshold | 3/3 charges | 109 charging reagents |
-| Separate arcane buffer | 0.5/1 unit | Last supported; not PSP |
+| Separate arcane buffer | 1/1 unit | Qualified refill; not PSP |
 | Psionic effects | Mind Blank (standing, free) as applicable | No temporary combat powers active |
 | Movement | 12 | Normal movement; boots as described below |
 | Conditions | Fully healed; no new recorded condition | No new poison, curse, disease or drain established |
 
 ### Immediate scene
 
-- All seven field participants returned safely from Undermountain on 2 Kythorn (exit 21:01; inn arrival 21:20). No combat, travel or pursuit pending.
-- Filiare offers an introduction to a private Waterdhavian antiquarian for **WAT-S14-01 — Recovery of a Missing Survey Expedition**. Surveyors investigating older dwarven construction in upper Undermountain are several days overdue. Base reward 1,000 gp; conditional 600 gp for survey records and instruments. Route, last known position, employer's identity, deadline and salvage terms await inquiry.
-- The commission has not been accepted, no introduction completed, payment received or departure declared. No established link to earlier Sanctuary VI surveyors.
-- Tessa has identified a preliminary 8,500 gp warehouse candidate for the Sealed Trust; no inspection or commitment yet. See [finances](#finances).
-- Await Lucian's decision after explicit authorization. No administrative action advances time.
+- All seven field participants are at Silver Vanguard headquarters after actual overnight rest and morning preparations. No combat, pursuit or accepted new commission is pending. Last discussion concluded at 09:25.
+- **WAT-S15-Y3-01 — Farmholders' livestock investigation.** Merra Hald offers 1,800 gp for locating and ending the threat, plus 600 gp for confirming sustained safety without damage to livestock/property; documented expenses subject to negotiation. Missing sheep, damaged pens and witness descriptions of tall greenish long-limbed creatures are reports, not confirmed troll identity, number or lair. Tessa recommends meeting the factor first; lawful authority and specimen terms pending. Unaccepted.
+- **WAT-S15-Y3-02 — Warehouse inventory-seal dispute.** Dareth Morn offers 1,200 gp plus 500 gp for documentary resolution. Details and terms pending; unaccepted.
+- Master Edren Vaul's preceding archival recovery contract is complete, 2,700 gp paid (including advance), originals returned. Catalogue underway; supervised examination and permitted copies await actual approval. Mira and Thalanor may coordinate within granted access.
+- Thirty-six additional blunt arrows ordered, 1.80 gp unpaid until delivery, earliest 10:00 today. Ordinary living cost for 8 Kythorn not yet posted. Next world review 09:49, industrial cutoff 20:00; no new events executed.
+- Private research: Lucian and Thalanor have discussed lawful troll-tissue collection and isolated containment, not undertaken a hunt, captured a troll, obtained a sample or qualified a new storage mode. See [research](#research).
+- Await explicit authorization for initialization and gameplay. No administrative action advances time.
 
 <a id="identity"></a>
 ## 2. Identity and progression
@@ -70,7 +73,7 @@
 | Name | Lucian Vane (PC-001) |
 | Controller | Trenton — sole player-controlled character |
 | Race / sex | Human / male |
-| Age | 19 years; birthday 12 Mirtul 1352 DR |
+| Age | 21 years; birthday 12 Mirtul 1352 DR |
 | Height / weight | 6 ft 3 in / 230 lb |
 | Appearance | Blond hair, green eyes |
 | Alignment | Neutral Good |
@@ -83,8 +86,8 @@
 | Heritage | Evidence supports ancient Netherese connections and hereditary custodianship; exact genealogy and identity of First Vane remain unresolved |
 | Experience bonus | +10% under established fighter prime-requisite rules |
 | Hit Dice | 7d10, maximum rolls by house rule; +4 CON per Hit Die → 98 maximum HP |
-| Next level | Fighter 8 at 125,000 XP; 47,871 remaining |
-| Training | Normal approved advancement and training requirements apply; no level gained during closeout |
+| Next level | Fighter 8 at 125,000 XP; 46,547 remaining |
+| Training | Normal approved advancement and training requirements apply; no level gained during Session 15 or closeout |
 
 
 ### Progression controls
@@ -93,7 +96,7 @@
 - Fighter Hit Dice are maximized through level 9; thereafter standard +3 fixed HP per level. Eligibility for stronghold/followers at F9 is not an automatic grant.
 - Multiple weapon specializations and masteries are allowed by the custom kit. At F9 two weapon and two nonweapon proficiency slots are earned; the planned high masteries in longsword and composite longbow are candidates, not yet learned. F12 grand masteries likewise remain future choices.
 - The Keeper Psionic Artificer progression adds +10 personal maximum PSP per fighter level from F8, replacing the +8 schedule through F7; +13 is possible only after further qualification. It does not retroactively increase the current pool. Research-acquired powers require actual prerequisites and qualification.
-- S13 corrected closing XP 75,334 (including +659 under S13 C01). S14: +1,752 indexed awards and +43 recovered commercial awards = **77,129**; total S14 gain 1,795. Bugbear encounter resolved in S14 GP0001. All awards already incorporated in v1.21; no new award or level.
+- S13 corrected closing XP 75,334 (including +659 under S13 C01). S14: +1,752 indexed awards and +43 recovered commercial awards = **77,129**; total S14 gain 1,795. Bugbear encounter resolved in S14 GP0001. All S14 awards incorporated in v1.21. Session 15: +517 preannual, +434 Year 1, +307 Year 2, +66 Vaul commission = +1,324, yielding **78,453**. Already posted in v1.22; no new award or level.
 
 <a id="abilities"></a>
 ## 3. Ability scores and saving throws
@@ -126,8 +129,8 @@ The protection-ring adjustment is already included in the right column; do not a
 
 | Configuration | AC | THAC0 | Attacks / round | Notes |
 | --- | --- | --- | --- | --- |
-| **Offensive sword + shield (last confirmed field configuration)** | −8 | 5 | 2 | +1 attack from style; +2 longsword and +2 shield |
-| Defensive sword + shield | −9 | 6 | 2 | −1 AC from style instead of attack bonus |
+| Offensive sword + shield | −8 | 5 | 2 | +1 attack from style; +2 longsword and +2 shield |
+| **Defensive sword + shield (last selected field configuration)** | −9 | 6 | 2 | −1 AC from style instead of attack bonus |
 | Dual longswords +2 | −5 | 6 each | 2 primary + 1 offhand | Equal-sized swords; no penalties; no shield |
 | Composite longbow +1 | −5 (−6 vs missiles while attacking) | 8 / 9 / 12 / 15 | 3 | Point blank / short / medium / long |
 | Unarmored, Dexterity only | 6 | By weapon | By weapon | Base AC 10 without DEX |
@@ -188,6 +191,7 @@ A successful exact-score Combat Mind provides another −1 AC; ordinary Combat M
 - Two-Weapon Style and Advanced Two-Weapon Style permit two equal-sized one-handed weapons, zero primary/secondary attack penalties and one offhand attack. Primary weapon retains its own rate.
 - Blind-fighting is a learned nonweapon proficiency; apply its established situational effects rather than assuming ordinary full vision.
 - Approved subdual attack: −4 to hit; half weapon dice rounded up, then Strength and specialization bonuses; one quarter normal damage rounded down, remainder temporary. Unconscious at 0 HP under the adopted rule. Do not apply optional combat systems wholesale.
+- **Purpose-made blunt subdual arrows (C1-S15-RULE-002):** eligible corporeal targets only, declared before attack, point-blank or short range, −4 to hit. Use 1d4 blunt base plus ordinary short-range bow/Strength/mastery damage modifiers, without doubled point-blank damage. Halve modified damage, round down (minimum 1); half of that result rounded down is temporary injury, remainder actual HP loss. With Lucian’s established bow, THAC0 12 at point blank or 13 at short range before other modifiers; damage floor((1d4+8)/2), then split. Standard attack rate, cover and range rules; no poison, guaranteed harmlessness or automatic unconsciousness. Ordinary arrows and slings remain excluded.
 
 <a id="skills"></a>
 ## 5. Proficiencies, languages and practical skills
@@ -259,8 +263,8 @@ A successful exact-score Combat Mind provides another −1 AC; ordinary Combat M
 
 ### Pool and action economy
 
-- 88 personal base maximum +10 Empowered Signet = **98**. Closing reported balance **95/98** at 14:40 on 4 Kythorn; fractional recovery carry is unknown (do not reuse prior carry). Separate artifact reserve **20/20**. These are distinct pools; the 0.5/1 arcane buffer and Resonance Sink energy are not PSP.
-- **21 known entries:** 11 devotions, 6 sciences, 4 defense modes across five disciplines. No new power learned during Session 14.
+- 88 personal base maximum +10 Empowered Signet = **98**. Closing balance **98/98** at CHECKPOINT-015, fractional recovery carry 0; actual recovery during play, not an administrative refill. Separate artifact reserve **20/20**. These are distinct pools; the 1/1 arcane buffer and Resonance Sink energy are not PSP.
+- **21 known entries:** 11 devotions, 6 sciences, 4 defense modes across five disciplines. No new power learned during Session 15; prior qualifications retained.
 - Power scores below are the established effective values including the Signet's +1; do not add the artifact bonus a second time. Roll d20 at or under effective score; natural 20 fails. Power-specific outcomes, exceptions, contests, preparations and range limitations govern. Ordinary failed initiation costs half the initial PSP rounded up unless a specific power overrides it.
 - One personal power initiation per round alongside physical attacks. Maintaining multiple powers is possible if all costs are paid. One defense mode at a time; defense modes independently governed. Offensive powers targeting others normally consume the round's action. No verbal/somatic/material components. Free Mind Blank ordinarily remains active even during sleep and recovery.
 
@@ -274,7 +278,7 @@ A successful exact-score Combat Mind provides another −1 AC; ordinary Combat M
 | Rejuvenation (only if learned) | 12 — not an additional known power |
 
 
-PSP recovery must follow actual elapsed activity, not simply elapsed clock time. The final fractional carry remains unknown under S14 C01-D06; no additional PSP recovery is credited administratively.
+PSP recovery must follow actual elapsed activity, not simply elapsed clock time. The older S14 fractional uncertainty is superseded by actual Session 15 recovery to capacity (GP0002, GP0238); closing carry 0. No additional recovery is credited administratively.
 
 
 <a id="psionic-powers"></a>
@@ -509,17 +513,18 @@ Recorded casting time 5. Each expended spell must be replenished individually by
 
 **Owner:** Lucian. Ancestral artifact; hereditary and individual psionic-signature binding. Instantaneous mental activation, no PSP cost or daily use limit. Exempt from two conventional ring limit; the Protection and Spell Storing rings occupy the two normal slots.
 
-- +10 maximum PSP; +1 psionic power scores; +1 saves against mental attacks only. Separate reserve 20/20. Arcane buffer 0.5/1, regulated bidirectional transfer, isolated from PSP.
+- +10 maximum PSP; +1 psionic power scores; +1 saves against mental attacks only. Separate reserve 20/20. Arcane buffer 1/1, regulated bidirectional transfer, isolated from PSP.
 - Private isolated storage demiplane: 100 × 100 × 30 ft = 300,000 ft³, no recorded weight limit. Temporal stasis preserves physical, chemical and magical state; mental inventory awareness. Ordinary stored magical effects and processes are suspended.
 - Summon, dismiss, swap and exchange complete armor/weapon configurations without consuming attacks, movement, initiative or a psionic initiation. Retrieved items still require their normal action to use. Orientation may be controlled; materialize only in unoccupied space, without imparted kinetic energy. Storage requires possession or actual physical control. Under S14 RULE002, conscious directed transfer with direct contact suffices for a discrete nonliving object without first lifting or moving it; this does not authorize removing another person's worn equipment, attached architecture or arbitrary structures.
 - Mental recall, involuntary-removal protection, resistance to conventional destruction and blocked unauthorized access. Access can be interrupted by effects that explicitly prevent extradimensional travel; functioning in the encountered Undermountain magic-dead zone has not been tested. No ordinary planar entry or access for others. Closed, inactive nested extradimensional containers may be stored, but not opened inside.
-- **No general living-creature storage.** Thalanor retains his consent-based exception: he may voluntarily enter stasis, but cannot act, observe, teach, operate equipment or keep watch while stored. He is present in the field group, not stored. S14 established a separate 10 × 10 × 10 ft (1,000 ft³) animal-preservation zone within the existing 300,000 ft³ repository. A single restrained carrion crawler (C1-S14-UM-ATT-02-02, 14/20 HP) is preserved there since 2 Kythorn 18:38. A successful one-minute hold and recall demonstrated this bounded exception; no metabolism, healing, feeding or secretion renewal in stasis. No generalized living storage, multi-occupancy, active habitat, independent access or other sentient storage.
+- **No general living-creature storage.** Thalanor retains his consent-based exception: he may voluntarily enter stasis, but cannot act, observe, teach, operate equipment or keep watch while stored. He is present at headquarters, not stored. The separate 10 × 10 × 10 ft (1,000 ft³) animal-preservation zone within the existing 300,000 ft³ repository holds the single restrained carrion crawler (C1-S14-UM-ATT-02-02), now **20/20 HP**, inert in stasis. Session 15 qualified a crawler-specific active habitat (7 Nightal 1372): seven-day portable operation; 4.5 REU/day docked or 0.84 Sink units/day including loss, 3 lb cleared feed/day. Only 3 lb cleared feed remains. Actual activation, feeding and charges must be tracked; no metabolism, healing or secretion renewal during inert stasis. No generalized living/sapient storage, multi-occupancy, troll-fragment admission or independent access.
+
 - S13-RULE-011: an already burning hooded lantern and its contents can be held upright in stasis; combustion pauses and resumes on retrieval. No fuel consumption, heat or smoke while stored. This does not establish persistent active operation inside the repository.
-- Reserved experimental equipment region 10 × 10 × 10 ft (1,000 ft³); actual qualifications are much smaller. Stationary nonliving 4 ft³/30 min, replicated adjacent 8 ft³/10 min, preliminary bidirectional 4 ft³/5 min marker tests. No general active stored operation, mobile/occupied region, independent entry/exit, persistent internal communication or unqualified scaling.
+- Reserved experimental equipment region 10 × 10 × 10 ft (1,000 ft³); historical stationary nonliving 4 ft³/30 min, replicated adjacent 8 ft³/10 min and bidirectional 4 ft³/5 min marker tests retained. A separate isolated **1 ft³ mobile nonliving instrument laboratory** qualified 7 Hammer 1373. This is not generalized mobile/occupied storage, independent entry/exit, persistent communication or unqualified scaling.
 
 ### Resonance Sink
 
-**ID:** S07-LUC-resonance-sink · personal artifact · **129.5/240 energy units**. Stored isolated; absorption/discharge disabled. On 2 Kythorn GP0088, PPRM-01 transferred 18 PSP to the separate reserve using 4.5 Sink units (4 PSP/unit), then was isolated and stored. No personal-pool transfer. Full Sink refill deficit 110.5 units; nominal 729.3 REU only under established qualified external access and limits. No recharge authorized.
+**ID:** S07-LUC-resonance-sink · personal artifact · **240/240 energy units**. Full at CHECKPOINT-015; no active absorption/discharge assumed. Earlier PPRM-01 reserve transfer (S14 GP0088) remains historical: 18 PSP for 4.5 Sink units (4 PSP/unit); no personal-pool transfer. Waterdeep recharge cradle qualified 4 Flamerule 1372: 6.6 REU per Sink unit under reserve and authorization limits; qualified reverse output 5.4 REU/unit. Full current capacity is an actual played result, not an administrative refill.
 
 | Feature | Qualified / recorded state |
 | --- | --- |
@@ -536,9 +541,9 @@ Measured yields are observations rather than a universal formula: Command 0.05, 
 
 ### Threshold and network access
 
-- Threshold **3/3 charges**; **109 reagents**. External qualified charging cradle: one charge in two hours with one reagent or one qualified Sink energy unit, as appropriate. Do not recharge within ordinary stasis or spend from protected ward energy. Current Vane receiver is not commissioned.
-- Use only established compatible receiving platforms and authorized destinations. 20 secured installations; WME-03 excluded from usable network, WDS on standby. Registered geography is not automatically a travel destination.
-- Authorized connected Keeper consoles provide position by network triangulation, uncertainty, mapped datum correlation, and geographical metadata on measurements and images, without a new skill check or separate energy charge. No automatic access to disconnected, unknown or restricted sites; no general remote viewing.
+- Threshold **3/3 charges**; **109 reagents**. External qualified charging cradle: one charge in two hours with one reagent or one qualified Sink energy unit, as appropriate. Do not recharge within ordinary stasis or spend from protected ward energy. Vane personnel receiver qualified 25 Eleint 1371; Waterdeep personnel and freight pads separately qualified.
+- Use only established compatible receiving platforms and authorized destinations. 22 eligible secured installations audited; WME-03 excluded (distinct from qualified WES-03 energy link). Existing WDS standby restrictions remain. Registered geography is not automatically a travel destination.
+- Authorized connected Keeper consoles provide position by network triangulation, uncertainty, mapped datum correlation, and geographical metadata on measurements and images, without a new skill check or separate energy charge. No automatic access to disconnected, unknown or restricted sites; no general remote viewing. Watchglass bounded static reconstruction (maximum measured error 1.5 mm) and sequential capture of controlled moving subjects qualified 17 Hammer 1373; not unrestricted surveillance.
 - Custodian authority does not imply ownership of each installation, unlimited credentials or permission to disclose restricted systems. Consult Thalanor before unfamiliar activation.
 
 <a id="inventory"></a>
@@ -546,7 +551,7 @@ Measured yields are observations rather than a universal formula: Command 0.05, 
 
 ### Personal mundane equipment and allocations
 
-The baseline below is the last documented itemized character inventory (v1.19), filtered to ordinary gear and personal issue. Current armor/weapon configurations and updated stocks above take precedence. Where a personal allocation is part of company stock, do **not** add it to the aggregate. Old recorded quantities are not fresh physical counts; actual consumption not individually reconciled is marked by this qualification.
+The baseline below preserves the earlier documented itemized character inventory (v1.19), as carried forward by v1.22, filtered to ordinary gear and personal issue. Current armor/weapon configurations and updated stocks above take precedence. Where a personal allocation is part of company stock, do **not** add it to the aggregate. Old recorded quantities are not fresh physical counts; actual consumption not individually reconciled is marked by this qualification.
 
 
 | Item | Recorded quantity | Recorded location / status | Qualification |
@@ -591,33 +596,46 @@ The baseline below is the last documented itemized character inventory (v1.19), 
 | Potion of extra-healing | 1 | Personal issue reference | S07 issue; reconcile with pool, not a fresh acquisition |
 | Edmund’s brass spyglass (4×) | 1 | Last recorded Signet | Loan/custody not title; subsequent location unconfirmed |
 | Silver eye key; book/eye/scales medallion | 1 each | Signet | Trust property; not ordinary personal wealth |
-| Ordinary flight/sheaf arrows | 116 total | Quiver / Signet reserve | Current aggregate; split unconfirmed |
+| Ordinary flight/sheaf arrows | 160 total | Quiver / Signet reserve | GP0227 current aggregate; older subtype split unconfirmed |
+| Purpose-made blunt subdual arrows | 12 | Personal allocation | Separate from ordinary arrows; 12 more on order, unpaid and unreceived |
 | Clean civilian clothing sets | 3 | Personal | Baseline: linen shirt, trousers, tunic, undergarments and socks; shoes and dressing gown/sleep clothing also recorded |
 | Wool-lined leather slippers | 1 | Personal | Previously acquired |
 | Personal bath | 7-ft bath | Personal | Distinct from commercial and company units |
 
 
-**Mount:** Personal light warhorse trained for combat, with saddle, bridle, saddlebags, grooming equipment and tether. Six company mounts are boarded in Waterdeep through the morning of 27 Kythorn. Name and individual current statistics not established here. No seventh expedition mount is assumed for Thalanor.
+**Mount:** Personal light warhorse trained for combat, with saddle, bridle, saddlebags, grooming equipment and tether. The historical boarding period ended; routine household/stable expenses subsequently covered care. Current exact boarding term and individual stable locations not freshly verified. Name and individual current statistics not established here. No seventh expedition mount is assumed for Thalanor.
 
 ### Shared field supplies — current confirmed controls
-
 
 | Stock | Closing amount / state |
 | --- | --- |
 | Company healing potions | 25 |
 | Company extra-healing potions | 8 |
-| Prepared meals | 557 — 174 breakfast, 189 lunch, 194 dinner |
-| Pastries | 107 sweet / 97 savory |
-| Raw gar meat | Approximately 179.75 lb |
+| Prepared meals | 733 — 174 breakfast, 189 lunch, 370 dinner; includes 217 gar meals |
+| Pastries | 104 sweet / 94 savory |
+| Raw gar meat | 0 lb; remaining 179.75 lb exchanged on 10 Kythorn 1372 |
+| Covered company trays | 61; all five borrowed Jade Jug trays returned |
 | Iron rations | 101 person-days |
-| Drinking water | 193 US gal |
-| Company bath | Filled |
-| Lantern fuel | 305 minutes nominal last supported, stored in stasis |
+| Drinking water | 192.5 US gal |
+| Company bath | Retained; current water level not recounted |
+| Lantern fuel | 298 minutes last supported, stored in stasis |
 | Unopened lamp oil | 39 flasks |
-| Mount boarding | Six mounts through 27 Kythorn morning |
-| Yawning Portal | Seven descents and seven ascents completed and paid; no further admission prepaid |
+| Restraints | 7 standard sets; 3 spellcaster sets |
 | Reusable Identify pearl | One worth 100 gp, included in retained 6,050 gp gem valuation; not consumed by ritual |
+| Crawler feed | 3 lb cleared; no humanoid remains cleared as food |
+| Other incidental supplies | Holy water, medical supplies, empty vials and torches: exact current quantities not established |
 
+#### Ammunition census (GP0227)
+
+| Holder | Ordinary arrows | Blunt subdual arrows | Sling bullets | Pending blunt order |
+| --- | ---: | ---: | ---: | ---: |
+| Lucian | 160 | 12 | — | 12 |
+| Kaelen | 120 | 6 | — | 6 |
+| Aelar | 120 | 6 | — | 6 |
+| Tessa | 60 | 0 | 40 | 12 |
+| Shared reserve | 401 flight / 402 sheaf | 0 | 100 | 0 |
+
+Individual ordinary-arrow subtype splits remain unknown. The 36 pending blunt arrows cost 1.80 gp on delivery, earliest 8 Kythorn 10:00; no current stock or cash debit. Separate allocations are not additional shared reserve. Earlier Yawning Portal admissions are historical, no further admission prepaid.
 
 ### Earlier recoveries and temporary custody (historical S13 records)
 
@@ -629,7 +647,7 @@ The baseline below is the last documented itemized character inventory (v1.19), 
 - White Thorn: three private detachable assemblies WT-A05-F03-R01, WT-A05-F04-R01, WT-A06-F03-R01 are preserved in Signet stasis in protective possession. Title is unresolved. Three ordinary tablets were transferred into the scholars' actual custody (GP0083); institutional acceptance remains pending. Fixed couplings and channels remained in situ. Keep this paragraph confidential to the authorized parties.
 - Ordinary archive originals, Trust books and sealed correspondence remain subject to their prior access/ownership rules; no new copy, access grant or count inferred. Prepared field supplies and company treasures stored in Signet are not Lucian's individual property.
 
-### Session 14 recoveries, specimens and temporary custody
+### Session 14 recoveries and subsequent Session 15 custody
 
 | Item / material | Closing status |
 | --- | --- |
@@ -642,66 +660,78 @@ The baseline below is the last documented itemized character inventory (v1.19), 
 | Three battleaxes; three scythes | Recovered mundane salvage; unappraised |
 | Trapped Wand of Wonder | Segregated inert hazardous custody. Three programmed discharges followed by destructive explosion if triggered; not a safe wand, ordinary charges not established |
 | Enchanted stone slab (C1-S14-UM-6F-SLAB-01) | Recovered whole by direct contact; returned to Signet stasis. Approx. 10 ft wide, slightly taller and about 1 ft thick. Strong aura; Identify failed; properties and mass unestablished |
-| Live carrion crawler (C1-S14-UM-ATT-02-02) | 14/20 HP; two 50 ft restraints; distinct animal-preservation zone since 2 Kythorn 18:38 |
-| Retained dead crawler (C1-S14-UM-10B-CC01); partial worm (C1-S14-UM-10B-WORM-01) | Separate research specimens in stasis |
+| Live carrion crawler (C1-S14-UM-ATT-02-02) | 20/20 HP; specific animal-preservation zone; inert at checkpoint, qualified active habitat not activated |
+| Retained dead crawler (C1-S14-UM-10B-CC01); partial worm (C1-S14-UM-10B-WORM-01) | Original 99 lb crawler tissue and 33 lb partial worm consumed as cleared feed during qualified work; no longer intact stock |
 | Five luminous fire beetle glands | Retained in separately labeled groups of two and three with adjacent tissue; five other glands and four carapaces sold |
-| Paralytic secretion | Tessa's approx. 30 mL allocation, not yet used. Seven original vial lots, approximately 5 mL assay and 69 mL sold; exact remaining provenance and empty-vial count unknown |
+| Paralytic secretion | Separate legacy Tessa approx. 30 mL reservation; older exact provenance/empty-vial count unknown. New measured crawler secretion 279.8 mL and spider venom 7.1 mL retained separately; no potency equivalence or clinical qualification |
 | Humanoid remains | Four bugbears and seven humans retained in segregated inert custody; one additional bugbear offered as crawler feed and left at 10B. Identification, rites and lawful disposition pending |
-| Jade Jug borrowed trays | Five covered trays return at next delivery; distinct from 61 existing company trays |
+| Jade Jug borrowed trays | All five borrowed trays returned in GP0210; 61 company trays remain |
 | Other materials | Recovered personal effects, holy symbols, unread four-board spellbook and two additional holy-water vials; exact total counts, title, and carrier assignments not established |
 
-Five dead crawlers, five viable glands, five appraised secretion vials and the gar hide and four shells have been sold; do not count them in retained stock. No Scabbard of Poison acquired. No clinical potency, safe dose, renewable secretion or long-term active habitat established.
+Five dead crawlers, five viable glands, five appraised secretion vials and the gar hide and four shells have been sold; do not count them in retained stock. No Scabbard of Poison acquired. Session 15 demonstrated crawler secretion renewal and qualified the bounded active habitat; retained quantities above do not establish clinical potency, safe dosage, unlimited renewal or general living storage.
 
 <a id="finances"></a>
 ## 9. Finances and ownership
 
+| Account | Closing gp equivalent | Restriction |
+| --- | ---: | --- |
+| Lucian combined documented liquid funds | **1,893.45** | Separate personal ownership; exact carried/custodial denomination split not freshly counted |
+| Silver Vanguard company currency | **55,770.04** | Liquid; separate from personal and Trust funds |
+| Company appraised gemstones | 6,050.00 | Includes reusable 100 gp Identify pearl and retained moonstones; not cash |
+| **Company financial assets** | **61,820.04** | Currency plus appraised gems |
+| Company headquarters, acquisition cost | 7,900.00 | Company title; Trust fixtures separate |
+| Company financial assets + property cost | 69,720.04 | Not a current market valuation of building |
+| Sealed Trust liquid | 23,516.00 | Earmarked 10,671.87; unallocated 12,844.13 |
+| Trust gemstones | 18,330.00 | Earlier 8,990 plus newly appraised 9,340 |
+| Trust refined-metal appraisal | 32,524.26 | RE0170; noncash; reserve policy applies |
+| **Trust coin + gems + refined metals** | **74,370.26** | Not unrestricted cash; separate assets below |
+| Trust jewelry | 7,700.00 | Separately held |
+| Protected historical currency | 47.00 | Separate; not ordinary spendable coin |
+| Trust refundable Serpentil advance | 600.00 | Separate from liquid cash |
+| Separate judicial evidence | 11 gp 5 sp 2 cp | Not company currency; 2,500 gp judicial allocation also separate |
+| House Vane wealth | Unverified liquid balance | Separate; not automatically available to Lucian |
+| Unpaid ammunition order | 1.80 | Commitment only; payable on delivery, not debited |
 
-| Account | Balance / status | Restriction |
-| --- | --- | --- |
-| Lucian personal travelling purse | 609 gp 1 sp 3 cp | Last-supported carried balance |
-| Lucian personal funds at Vane House | 11 gp | S13 Korbus royalty actually received; separate from travelling purse |
-| Lucian combined documented liquid funds | 620 gp 1 sp 3 cp | Sum across two locations; not a single carried purse |
-| Silver Vanguard unrestricted company currency | **3,876.54 gp equivalent** | Exact physical denominations unverified; shared, not personal. Last counted 3,581 gp, 125 ep, 25 sp, 34 cp at LCP-003 |
-| Company gem lot | 6,050 gp recorded value | Includes reusable 100 gp Identify pearl and six moonstones valued at 50 gp each; not realized cash. S14 moonstone XP already posted |
-| Sealed Trust liquid | 9,026 gp 4 sp | 5,200 gp earmarked; 3,826 gp 4 sp unallocated |
-| Trust refundable advance | 600 gp | Separate from liquid balance |
-| Separate militia evidence | 11 gp 5 sp 2 cp | Not company currency; no adjudicated payout |
-| WAT-S12-01 contract | 1,800 gp paid in full | 600 prior +1,200 GP0070; not outstanding |
-| House Vane wealth | Separate; current liquid balance not verified | Not automatically available to Lucian |
+C1-S15-RULE-001 includes appraised gems and precious stones held as financial assets in the owning account total, separately from cash and earmarks. Valuation is not sale. No duplication of appraised stock, restricted assets or holdings carried in Signet. Exact physical denominations and individual custody splits remain unverified. Companions' private personal balances are omitted from this player-facing reference; no automatic knowledge through shared adventures.
 
+### Company and commercial continuity
 
-Korbus quarterly qualifying gross 660 gp, royalty 66 gp, six equal 11 gp shares; Lucian received his at home, other companions retain separate entitlements. No new Works profit distribution, industrial sale or unearned receivable. All actual S14 treasure and commercial XP already posted.
+- Six initial Waterdeep commissions netted 9,700 gp. Headquarters purchased for 7,900 gp plus 120 gp conveyance; seven actual 400-gp personal distributions (including Thalanor, not Seraphine). Conventional repairs/fit-out 1,535 gp; 415 gp released from the original 1,950 gp earmark, not a refund. All already posted.
+- Year 1: 20 completed commissions, net 19,881 gp. Year 2: 27 completed, two returned incomplete, net 31,027 gp. The subsequent Vaul commission paid 2,700 gp total. No remaining accepted commission. Company closing cash: 53,076.59 − 5 ammunition + 300 Vaul advance + 2,400 settlement − 1.55 living expense = 55,770.04 gp. Today's living expense not posted.
+- Headquarters is company property; Trust owns special fixtures. Written occupancy agreement 21 Kythorn 1372, 12 gp/month (144 gp/year). Seven quarters, library, laboratory, internal infirmary, warehouse/dispatch and gated courtyard; secure functions separated from ordinary visitors. Vane House sanctuary and greenhouse completed separately.
+- Silver Vanguard Works: four saleable baths and two saleable precision microscopes; sales and reserve management ongoing. Twenty accepted new microscopes from 22 attempts plus one successful rework of an older unit; two new failed attempts have unverified physical disposition. No extra product, sale, material refund or debit. Elara's reference unit separate.
+- Platinum retained from GP0226 onward (2.25 lb earlier sales valid). Mithral/adamantite strategic reserves; earmarks 19 lb and 3 lb respectively, not material issues. Tessa authorized to seek additional ordinary wholesale buyers, no new sale presumed.
+- Korbus: six original beneficiaries; four Year 2 statements total 3,600 gp qualifying gross, 360 gp royalty, 60 gp per beneficiary. Historical Tessa 11 gp receipt already posted; do not infer payment of unverified claims. No automatic seventh entitlement.
+- Hearthwell Clinic is Alisande's separate enterprise, not a company account or an outside-patient entrance to headquarters. Staffed continuity and recorded 422 visits; no new receipts or expense assumed. Unattributed Works contributor allocations remain earmarked pending actual attribution and distribution.
 
-S14 company treasury opened at 3,599.62 gp equivalent and closed at 3,876.54 gp (net +276.92). Actual surface specimen/material sales: 45 gp glands; 90 gp secretion and 55 gp five dead crawlers; 13 gp gar hide; 40 gp shells (243 gp total). Meals, lodging and passage costs already accounted for. The Jade Jug received 40 lb gar (20 lb retained as payment, 20 lb processed), delivering 41 meals; no coin or XP from barter. No continuing supply contract.
-
-Tessa is authorized to make preliminary discreet property inquiries for the Trust. Candidate: two-storey stone former textile warehouse in Trades Ward, enclosed loading courtyard, indicative 8,500 gp price. Inspection, dimensions, title, terms and suitability pending. Unallocated Trust funds 3,826.40 gp; shortfall 4,673.60 gp against that allocation. Paying from total liquid funds would leave 526.40 gp and jeopardize earmarks. No funding, purchase, installation or expenditure authorized. The other companions' private accounts are deliberately omitted. Custody, use rights, title and company/Trust ownership are separate.
+Prior commission receipts, gifts, XP, Jade Jug barter and historical recovered coin are already accounted for. No administrative reposting.
 
 <a id="party"></a>
 ## 10. Party roster and companion reference
 
-The Silver Vanguard consists of Lucian and five permanent companions. Thalanor is an independent allied guardian, present with the field company; Seraphine is a household ally at home, not a permanent company member. All NPCs retain their own decisions and relationships. Interests listed here are public backgrounds, demonstrated activities and expressed scholarly/professional pursuits, not secret DM objectives or guarantees of their actions.
+The Silver Vanguard consists of Lucian and five permanent companions. Gender is taken from the authoritative identity sex field; Thalanor has no specified sex/gender. Companion ages other than Lucian are last recorded values, not inferred current ages. Thalanor is an independent allied guardian, present with the field company; Seraphine is a household ally at home, not a permanent company member. All NPCs retain their own decisions and relationships. Interests listed here are public backgrounds, demonstrated activities and expressed scholarly/professional pursuits, not secret DM objectives or guarantees of their actions.
 
 
-| Character (ID) | Race | Class / level | Age | Alignment | HP | Role |
-| --- | --- | --- | --- | --- | --- | --- |
-| Lucian Vane (PC-001) | Human | Fighter 7 / Keeper Psionic Artificer | 19 | NG | 98/98 | Front line; custody and research |
-| Alisande Merrow (NPC-001) | Human | Cleric 5 | 21 | NG | 45/45 | Priestess of Lathander; healing and support |
-| Mira Ashford (NPC-002) | Human | Mage 5 | 20 | NG | 20/20 | Generalist wizard; arcane identification and control |
-| Tessa Underbough (NPC-003) | Hairfoot halfling | Thief 6 | 27 | NG | 42/42 | Scout; traps, locks, logistics and commerce |
-| Kaelen Thornwood (NPC-004) | Half-elf | Ranger 5 | 25 | NG | 50/50 | Wilderness scout, archer, tracking and security |
-| Aelar Moonweaver (NPC-005) | Moon elf | Fighter 4 / Mage 4 | 128 | CG | 28/28 shared | Martial and arcane support; elven detection |
-| Thalanor (NPC-007) | Sentient bronze construct | Keeper Guardian 9 | Awakened 1370 | LG | 72/72 | Independent expedition ally; engineer and guardian |
-| Seraphine Vane (NPC-006) | Human | Mage 8 | 45 (last recorded) | NG | 32/32 last supported | Mother; senior scholar; home ally, not in the Waterdeep field group |
+| Character (ID) | Race | Gender | Class / level | Age / last recorded | Alignment | HP | Role |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lucian Vane (PC-001) | Human | Male | Fighter 7 / Keeper Psionic Artificer | 21 | NG | 98/98 | Front line; custody and research |
+| Alisande Merrow (NPC-001) | Human | Female | Cleric 5 | 21 (last recorded) | NG | 45/45 | Priestess of Lathander; healing and support |
+| Mira Ashford (NPC-002) | Human | Female | Mage 5 | 20 (last recorded) | NG | 20/20 | Generalist wizard; arcane identification and control |
+| Tessa Underbough (NPC-003) | Hairfoot halfling | Female | Thief 6 | 27 (last recorded) | NG | 42/42 | Scout; traps, locks, logistics and commerce |
+| Kaelen Thornwood (NPC-004) | Half-elf | Male | Ranger 5 | 25 (last recorded) | NG | 50/50 | Wilderness scout, archer, tracking and security |
+| Aelar Moonweaver (NPC-005) | Moon elf | Male | Fighter 4 / Mage 4 | 128 (last recorded) | CG | 28/28 shared | Martial and arcane support; elven detection |
+| Thalanor (NPC-007) | Sentient bronze construct | Not specified (construct) | Keeper Guardian 9 | Awakened 1370 | LG | 72/72 | Independent expedition ally; engineer and guardian |
+| Seraphine Vane (NPC-006) | Human | Female | Mage 8 | 45 (last recorded) | NG | 32/32 last supported | Mother; senior scholar; home ally, not in the Waterdeep field group |
 
 
 | Character | Reconciled closing XP | Next level threshold | Remaining |
 | --- | --- | --- | --- |
-| Lucian Vane | 77,129 | 125,000 | 47,871 |
-| Alisande Merrow | 23,757 | 27,500 | 3,743 |
-| Mira Ashford | 30,489 | 40,000 | 9,511 |
-| Tessa Underbough | 30,481 | 40,000 | 9,519 |
-| Kaelen Thornwood | 25,484 | 36,000 | 10,516 |
-| Aelar Moonweaver | 13,198 F / 13,195 M | 16,000 F / 20,000 M | 2,802 F / 6,805 M |
+| Lucian Vane | 78,453 | 125,000 | 46,547 |
+| Alisande Merrow | 26,070 | 27,500 | 1,430 |
+| Mira Ashford | 33,643 | 40,000 | 6,357 |
+| Tessa Underbough | 33,635 | 40,000 | 6,365 |
+| Kaelen Thornwood | 28,638 | 36,000 | 7,362 |
+| Aelar Moonweaver | 14,762 F / 14,759 M | 16,000 F / 20,000 M | 1,238 F / 5,241 M |
 | Thalanor | 145,400 | 250,000 | 104,600 |
 | Seraphine Vane | 98,595 | 135,000 | 36,405 |
 
@@ -709,20 +739,20 @@ The Silver Vanguard consists of Lucian and five permanent companions. Thalanor i
 | Character | Interests / observed pursuits | Birthday or anniversary |
 | --- | --- | --- |
 | Lucian Vane | Martial mastery, psionics, archaeology, engineering, heritage | 12 Mirtul |
-| Alisande Merrow | Medicine, healing isolated communities, religious service, expedition care | 28 Marpenoth |
+| Alisande Merrow | Medicine, religious service, expedition care, Hearthwell Clinic | 28 Marpenoth |
 | Mira Ashford | Magical research, astronomy, ancient magic, artifact preservation | 21 Kythorn |
-| Tessa Underbough | Merchant work, courier craft, discreet observation, mapping, practical devices | 15 Nightal |
+| Tessa Underbough | Merchant work, courier craft, discreet observation, mapping, procurement and buyer development | 15 Nightal |
 | Kaelen Thornwood | Safe travel, wildlife, hunting, wilderness survival, helping settlements | 4 Flamerule |
 | Aelar Moonweaver | Elven history, poetry, ancient magic and combining swordsmanship with spellcasting | 9 Ches |
 | Thalanor | Keeper archives, mechanics, languages, engineering, astronomy, friendship and discovery | 20 Mirtul (chosen awakening anniversary, 12:35) |
 | Seraphine Vane | Arcane research, planar studies, Keeper history, household wards, teaching | 6 Eleint |
 
 
-Current field group: **7 members; 355/355 combined HP**. Permanent company: 6 members, 283/283 HP. Aelar has one shared HP pool. All eight registered characters total 457,728 XP; permanent company 213,733 XP. S13 deferred awards and all S14 awards including the bugbear resolution and 257 recovered commercial XP are incorporated. No new level. Ages are last supported; Lucian turned 19 in S13.
+Current field group: **7 members; 355/355 combined HP**. Permanent company: 6 members, 283/283 HP. Aelar has one shared HP pool. All eight registered characters total 473,955 XP; permanent company 229,960 XP. Session 15 total gain 16,227; all prior awards remain incorporated. No new level. Lucian turned 20 and 21 during actual downtime. Other ages remain last recorded, as C01-D05 directs.
 
 ### Party ability scores and base THAC0
 
-Scores are the authoritative opening ability scores carried forward without recorded S14 advancement; no speculative modifiers or unconfirmed equipment changes applied.
+Scores are the authoritative v1.22 ability scores carried forward without recorded S15 advancement; no speculative modifiers or unconfirmed equipment changes applied.
 
 
 | Name | STR | DEX | CON | INT | WIS | CHA | Base THAC0 |
@@ -739,7 +769,7 @@ Scores are the authoritative opening ability scores carried forward without reco
 
 ### Party roles and relevant abilities
 
-**Alisande Merrow — C5.** Compassionate and pragmatic; trained in the temple of Lathander after witnessing traveling priests' relief work. Healer, spiritual support and armed protector. Last-supported full plate +1, medium shield +2, Warhammer +2, Ring of Free Action and Periapt of Health; available defensive/offensive shield AC −4/−3. Effective warhammer THAC0 16 (melee/thrown). She knows Lucian from community, temple and militia activities. Her decisions about care and divine magic remain hers.
+**Alisande Merrow — C5.** Compassionate and pragmatic; trained in the temple of Lathander after witnessing traveling priests' relief work. Healer, spiritual support and armed protector. Last-supported full plate +1, medium shield +2, Warhammer +2, Ring of Free Action and Periapt of Health; available defensive/offensive shield AC −4/−3. Effective warhammer THAC0 16 (melee/thrown). She knows Lucian from community, temple and militia activities. She established Hearthwell Clinic, independently staffed by healer Ilyne Marris and attendant Perrin Holt. Her decisions about care and divine magic remain hers.
 
 **Mira Ashford — M5.** Bookbinder's daughter, former apprentice of Delfen Yellowknife; methodical investigator of unfamiliar magic. Bracers of Defense AC 4, Ring of Protection +2, Cloak of Protection +2, Wand of Magic Missiles, Staff of Striking, dagger +1. Last-supported armor AC 0 with the established combination, subject to actual worn equipment; Horned Ring newly received but not confirmed worn. Staff of Striking recorded THAC0 16. Learned Slow in GP0092; did not learn Dispel Magic during Session 13. Can use the approved Identify ritual with her spellbook and company pearl. Access to selected Vane library books by permission, not blanket access to Keeper secrets.
 
@@ -764,7 +794,7 @@ Magical cloak/boot benefits and situational modifiers are separate; percentages 
 
 **Aelar Moonweaver — F4/M4.** Moon elf from the Ardeep Forest area; practiced both swordsmanship and magic, with interest in elven history and verse. Longsword +2 (THAC0 12), Elven longbow +1 (THAC0 13), Bracers of Defense AC 3, Ring of Protection +1, Ring of Feather Falling, Cloak of Protection +1. Recorded AC −3 without shield; −4 single-weapon style when applicable. XP divided between classes, HP shared; best class saves, nonadditive progression. Elf detection: passive concealed door within 10 ft 1/6, deliberate secret door 1–2/6; use specific concealed-door search rules separately. Arcane casting subject to armor restrictions. Did not learn Knock at the Waterdeep study attempt. S14: accepted company-owned dagger +2 (C1-S14-UM-H-DAGGER-01) as preferred backup; previous mundane dagger retained. Supports Tessa's conventional searches and ritual identification when he knows the spell and has his book. Scholarly introductions and martial practice brought him to House Vane.
 
-**Thalanor — G9.** Independent sentient bronze Keeper Guardian, teacher, engineer, trusted friend and accepted member of Lucian's family. Awakened 20 Mirtul 1370 DR, 12:35. Max HP 8 per level, warrior saves, wizard XP progression. Natural AC 2; shield configuration AC −1; Guardian Barrier with shield AC −3. Longsword +1 THAC0 9, reinforced bronze fist THAC0 10, Guardian Bolt THAC0 13. Actual shield use depends on declared equipment; no presumed automatic stance. Has established archival access and qualified engineering knowledge, not unlimited authority over every ancient mechanism. Voluntary participation only; no food or water requirement as a construct.
+**Thalanor — G9.** Independent sentient bronze Keeper Guardian, teacher, engineer, trusted friend and accepted member of Lucian's family. Awakened 20 Mirtul 1370 DR, 12:35. Max HP 8 per level, warrior saves, wizard XP progression. Natural AC 2; shield configuration AC −1; Guardian Barrier with shield AC −3. Longsword +1 THAC0 9, reinforced bronze fist THAC0 10, Guardian Bolt THAC0 13. Actual shield use depends on declared equipment; no presumed automatic stance. Has established archival access and qualified engineering knowledge, not unlimited authority over every ancient mechanism. Noninvasive material/design evaluation authorized; invasive alterations require his consent. No changes to body, cognition, HP or AC. Voluntary participation only; no food or water requirement as a construct.
 
 
 | Thalanor ability | Recorded daily uses / limits | Effect |
@@ -779,20 +809,19 @@ Magical cloak/boot benefits and situational modifiers are separate; percentages 
 | Self-Repair | 1; See effect | healing: 2d8 HP |
 
 
-The listed daily-use limits are maxima, not a current charge ledger. Thalanor used Self-Repair on 3 Kythorn and was restored to 72/72; exact 4 Kythorn remaining uses were not enumerated. Activated abilities replace physical attacks for that round. Repair packets: standard 2d8 HP, 1 h/tools; advanced 4d8 HP, 2 h/tools. Core destruction needs specialized reconstruction, not ordinary resurrection. His practical structural Investigation uses the same conditional +6/+8 training rules as Lucian.
+GP0229 enumerated current availability, with no later use: Detect Invisibility 3/3, Dispel Magic 2/2, Guardian Bolt 3/3, Guardian Barrier 2/2, Hold Intruder 1/1 and Self-Repair 1/1. Earlier S14 Self-Repair use is historical. Activated abilities replace physical attacks for that round. Repair packets: standard 2d8 HP, 1 h/tools; advanced 4d8 HP, 2 h/tools. Core destruction needs specialized reconstruction, not ordinary resurrection. His practical structural Investigation uses the same conditional +6/+8 training rules as Lucian.
 
 **Seraphine Vane — M8.** Lucian's mother; experienced adventuring scholar, arcane researcher and teacher, resides at Vane House. Bracers of Defense AC 5, Ring of Protection +1, Cloak of Protection +2, Ring of Feather Falling, quarterstaff +2, dagger +2, Wand of Paralyzation and Heward's Handy Haversack are last-supported equipment. Last supported location is Vane House, not the Waterdeep field group. She leads household research, teaches and collaborates on qualified magical design. Her active spell preparation and private inventory are not inferred from the old baseline.
 
 ### Prepared field spells — supported closing information
 
-
 | Caster | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
-| Alisande (C5) — confirmed remainder | Cure Light Wounds ×4 | Other choices not re-enumerated | Remove Paralysis; Remove Curse |
-| Mira (M5) — historical 1 Kythorn list | Shield; Magic Missile ×2; Feather Fall | Web; Mirror Image | Slow |
-| Aelar (M4) — historical 1 Kythorn list | Shield; Magic Missile; Feather Fall | Web; Mirror Image | — |
+| Alisande (C5) | Cure Light Wounds ×5 | Hold Person ×2; Silence 15-ft Radius; Slow Poison; Aid | Remove Paralysis; Remove Curse |
+| Mira (M5) | Shield; Magic Missile ×2; Feather Fall | Web; Mirror Image | Slow |
+| Aelar (M4) | Shield; Magic Missile; Feather Fall | Web; Mirror Image | — |
 
-Alisande actually healed Lucian and Aelar on 3 Kythorn and Kaelen on 4 Kythorn. Remove Paralysis replaced Dispel Magic; Remove Curse retained. Mira and Aelar replenished spells on 3 Kythorn; the complete later selections are not established, and the old wizard lists above are not proof of exact current preparation. Verify unenumerated slots and innate uses before dependent action. One-minute Identify rituals do not spend prepared slots or consume the pearl under RULE008. No administrative memorization, restoration or charge reset.
+GP0229 actual preparation census; no later spell expenditure. GP0238 records morning prayer without a new selection. These are last supported ready spells, not new memorization or a grant of additional slots. Seraphine's preparations remain private and unverified. Thalanor's current innate uses are enumerated above. One-minute Identify rituals do not spend prepared slots or consume the pearl under RULE008. No administrative reset.
 
 ### Company practices
 
@@ -810,31 +839,33 @@ Lucian normally leads the front line, with Tessa scouting and checking hazards, 
 | Elara Vane | Sister; botany, gardening and scholarly study | 17 Ches |
 | Thalanor | Trusted friend, teacher and accepted family member | 20 Mirtul, chosen awakening anniversary |
 
-Lucian turned 19 on 12 Mirtul. His joint celebration with Thalanor occurred at Vane House on 20 Mirtul. Lucian presented the previously paid carved hardwood crystalline geometry models (12 gp); Thalanor accepted. Edmund gave Lucian a handwritten collection of tactical observations and exercises; Elara gave him a botanical watercolor of the Vane House garden; Thalanor gave him a personal friendship letter. These are ordinary personal gifts, not magical equipment or new skill bonuses. The letter's contents remain private.
+Lucian turned 19 on 12 Mirtul 1371. His joint celebration with Thalanor occurred at Vane House on 20 Mirtul 1371. Lucian presented the previously paid carved hardwood crystalline geometry models (12 gp); Thalanor accepted. Edmund gave Lucian a handwritten collection of tactical observations and exercises; Elara gave him a botanical watercolor of the Vane House garden; Thalanor gave him a personal friendship letter. These are ordinary personal gifts, not magical equipment or new skill bonuses. The letter's contents remain private. Lucian subsequently turned 20 and 21 during Session 15; Thalanor’s awakening anniversaries were observed. As of 8 Kythorn 1373, calendar-derived family ages with established birth years: Maerwen 72, Gareth 49, Elara 18. Other exact ages require a verified anchor; no invented celebrations. Lucian and Tessa are friends; warmth and generosity do not imply romance or consent.
 
 ### Upcoming known events and obligations
 
-| Date | Event |
+| Date (1373 DR unless noted) | Event |
 | --- | --- |
-| 7, 14, 19 and 21 Kythorn | Mira's 14-, 7-, 2- and day-of birthday reminders; birthday 21 Kythorn |
-| 8 / 10 Kythorn | Jannaxil two-day reminder / next ordinary report due |
+| 8 Kythorn, today | Private Jannaxil two-day reminder; not posted during administration |
+| 8 Kythorn, earliest 10:00 | Pending 36 blunt arrows; 1.80 gp due on actual delivery |
+| 8 Kythorn, 09:49 / 20:00 | Next independent world review / industrial cutoff; no new result |
+| 10 Kythorn | Next ordinary Jannaxil report due |
+| 14 / 19 / 21 Kythorn | Mira's remaining birthday reminders / birthday (21 Kythorn) |
 | 20 Kythorn | Ordinary ten-day report cycle, subject to actual communications |
-| 13, 20, 25 / 27 Kythorn morning | Mount boarding reminders / current prepayment ends |
 | 20 / 27 Kythorn, 2 / 4 Flamerule | Kaelen birthday reminders and birthday |
-| 13 Eleasis | Next Korbus quarterly royalty due |
+| 13 Eleasis | Next Korbus quarterly statement / royalty under actual receipts |
 | 6 Eleint | Seraphine birthday |
-| Highharvestide | Held household/companion gifts, not automatically delivered |
+| Highharvestide | Future observance; no prepaid gifts remaining |
 | 28 Marpenoth | Alisande birthday |
 | 15 Nightal | Tessa birthday |
-| Midwinter 1372 | Held gifts; preserve actual delivery history |
-| Next actual Jade Jug delivery | Return five borrowed covered meal trays |
+| Midwinter 1374 | Future observance; no automatic gifts |
 
-### Lucian's private pending gift inventory
+Reminders at 14, 7, 2 days and day-of; do not backfill missed notices or assume report delivery. Earlier mount boarding and borrowed tray obligations superseded by actual later events.
 
-Already paid and held in Signet. 28 prior gifts reduced to **27** by Thalanor's actual 20 Mirtul anniversary delivery. This is Lucian's private reminder, not recipient knowledge or new expenditure.
+### Lucian's private gift history — previously purchased gifts delivered
 
+**Zero undelivered prepaid gifts remain.** All 27 gifts below (216 gp historical cost) were actually delivered during Year 1; no repurchase or further debit. The table preserves prior occasion and gift descriptions as historical provenance, not new inventory.
 
-| Recipient | Occasion | Held gift | Prior cost (gp) |
+| Recipient | Original occasion | Delivered gift | Prior cost (gp) |
 | --- | --- | --- | --- |
 | Mira Ashford | 21 Kythorn1371 | Illustrated mineral pigments and preparation folio | 14 |
 | Kaelen Thornwood | 4 Flamerule1371 | Fine leather quiver with replaceable lining | 12 |
@@ -865,7 +896,7 @@ Already paid and held in Signet. 28 prior gifts reduced to **27** by Thalanor's 
 | Thalanor | Midwinter1372 | Illustrated bridges and arches treatise | 9 |
 
 
-No automatic delivery, duplicate purchase or new expense at closeout. Recipient-specific histories are retained in the campaign's owning records; this section is the current held list rather than a replay of all historical gifts.
+All listed gifts are historical deliveries; individual event dates and recipient histories retained in the owning records, including six delivery bodies recovered by Session 15 C01-D05. No new gift or expenditure at closeout.
 
 <a id="research"></a>
 ## 12. Research, accomplishments and ongoing objectives
@@ -876,54 +907,77 @@ The following is a personal research and custodial overview, not a new manufactu
 
 | Area | Established result / practical use | Limits / next work |
 | --- | --- | --- |
-| Ancient languages | Formal Ancient Elvish and Ancient Netherese reading proficiency; ordinary texts without routine rolls | Damaged/technical passages may require study; spoken fluency not assumed |
-| Practical engineering | Structural examination and reversible shoring, mechanical comparison, qualified diagnostics with Thalanor | No formal engineering NWP, universal detection or unsupported structural repair |
-| Keeper heritage | Custodian title and known preservation lineage, hereditary Signet | Exact First Vane identity, ancestry and ancient affiliations not fully resolved |
-| Psionic artificer | 21 learned entries; tested environmental adaptation, telekinesis, molecular weakening and one-ounce copper-to-silver rearrangement | No unlimited transmutation, live-target rearrangement, general magical manufacture or unknown powers |
-| Signet active region (R-VIII-09 / R-VI-04) | Bounded stationary nonliving experiments, 4 ft³/30 min and paired 8 ft³/10 min; preliminary markers | Persistent region, independent access, mobile/sentient operation, automatic charging and broader scaling unqualified |
-| Resonance Sink | Directed and limited general-field tests; qualified manual extraction and regulated energy use | Do not assume universal spell negation, unrestricted energy harvesting or active stasis |
-| Internal visual interface (IVC-S12-01) | Existing model candidate and safety/endurance checklist; physical qualification at accessible WFD receiver pending | Voluntary participation by Thalanor; no assumed implant/interface success or new redesign |
-| White Thorn exploration | Accessible eleven testimony passages, reversible site documentation, three preserved removable assemblies | Site origin and full archive not authenticated; portable function and title unresolved; fixed channels remain in situ |
-| Natural history | 77 recorded natural accessions, specimen preservation and ordinary botanical collaboration | No invented new species, clinical qualification, or additional accession for rubble |
-| Keeper facilities | 20 secured installations; production and metering continue only within existing qualified authorizations | WME-03 excluded; WDS standby; Vane receiving anchor not commissioned |
-| Animal preservation | Separate 1,000 ft³ zone; first admission failed safely, revised trial successfully held and recalled one restrained crawler alive | Current captive held since 2 Kythorn 18:38. No broad living storage, healing or active habitat |
-| Crawler secretion | Initial eight-tentacle collection and commercial appraisal; retained approx. 30 mL pending suitability | No measured renewal rate, equivalence or safe clinical dose |
-| Regeneration model | Candidate sequence: viability/perfusion, structural organization, neural/sensory continuity and function | Theoretical only; no successful clinical regeneration or captured troll |
-| Toxin and sensory studies | Preliminary wine-modulation result and reversible sensory-suppression trial; other tests inconclusive or failed | No learned power, immunity or toxin neutralization demonstrated; distinguish symptom suppression from removal |
-| Cold-light gland specimens | Five retained in two groups for investigation | No qualified permanent illumination or synthetic production |
-| Active animal habitat and Waterdeep freight | Proposed selectable stasis/normal-metabolism enclosure; proposed shared 20 × 20 ft secured room with separate freight and personnel modes | Not commissioned or qualified. Existing qualified nonliving freight 20 × 16 ft and distinct personnel platform 8 × 6 ft; no automatic living transport |
-| Slab at 6F | Discrete nonliving direct-contact transfer qualified by existing rule; strong aura observed, Identify unsuccessful | No established magical properties, replication or title |
+| Ancient languages | Formal Ancient Elvish and Ancient Netherese reading proficiency; ordinary texts without routine rolls | Difficult/damaged technical text may require study; spoken fluency not assumed |
+| Practical engineering | Structural examination, shoring, qualified diagnostics and precision fabrication with Thalanor | No formal Engineering NWP, universal detection or unsupported repair |
+| Keeper heritage | Custodian title, preservation lineage, hereditary Signet | Exact First Vane identity and ancient affiliations not fully resolved |
+| Psionic artificer | 21 learned entries; tested environmental adaptation, telekinesis, molecular weakening and one-ounce copper-to-silver rearrangement | No new learned power, unrestricted transmutation or living-target rearrangement |
+| Signet active region (R-VIII-09 / R-VI-04) | Earlier bounded stationary nonliving tests; isolated 1 ft³ mobile nonliving instrument laboratory accepted 7 Hammer 1373 | No generalized mobile, occupied or autonomous access |
+| Resonance Sink | Existing selective-field qualifications; Waterdeep recharge cradle 6.6 REU/unit and qualified reverse output 5.4 REU/unit | No universal negation or unrestricted energy harvesting |
+| Internal visual interface (IVC-S12-01) | Prior model candidate and safety/endurance checklist retained | Voluntary participation; no unsupported implant, redesign or capability |
+| Watchglass | Static max measured error 1.5 mm, sequential controlled moving-subject capture | No unrestricted remote sight; broader integration pending |
+| WFD fixed manufacturing fixture | 5 lb/100 cycles qualified 9 Marpenoth 1372 with authenticated KIL and rollback | Other-device KIL, generalized remote manipulation and matrix/ARTA integration not established |
+| White Thorn | Eleven testimony passages, documented site, three preserved removable assemblies | Title, portable function, institutional accession and full origin unresolved |
+| Natural history | Prior natural accessions, botanical specimen preservation, greenhouse monitoring and ordinary archive indexing | Historical 77-count not a fresh current census; no new clinical efficacy inferred |
+| Keeper facilities | 22 eligible secured sites; Waterdeep and Vane facilities completed; WES rate-limited source links qualified | WME-03 excluded; existing authorization, emergency reserves and site limits govern |
+| Animal preservation | Single crawler-specific 1,000 ft³ habitat; seven-day portable qualification; active use 4.5 REU/day or 0.84 Sink/day, cleared feed 3 lb/day | Currently inert 20/20 HP, 3 lb feed remaining; no troll/sapient or unrestricted living storage |
+| Crawler secretion / spider venom | 279.8 mL renewed crawler secretion, 7.1 mL spider venom; legacy approx. 30 mL distinct | No potency equivalence, clinical dose or immune/neutralization ability |
+| Regeneration model | Candidate viability/perfusion, structural organization, neural/sensory continuity and function; prospective lawful troll tissue comparisons | No troll sample, safe regenerative-fragment containment, completed trial, clinical regeneration or new power |
+| Toxin and sensory studies | Preliminary wine-modulation and reversible sensory-suppression trials; negative/inconclusive results preserved | No toxin immunity or neutralization; suppression is not removal |
+| Cold-light gland specimens | Five retained, studied in two groups | No unsupported permanent illumination or synthetic production |
+| Crystal fabrication | 39 available accepted assemblies; 18 rejected segregated | 94 accepted in Year 2, not current stock; grade/serial-specific qualification needed |
+| Waterdeep freight and personnel | Separate personnel WAT-REC-P01 (8×6 ft) and nonliving freight WAT-REC-F01 (20×16 ft) qualified; freight aperture 16×12 ft in 24×24 ft room | No shared dual-mode, living freight or blanket 500 lb Waterdeep payload qualification |
+| Slab at 6F | Direct-contact discrete nonliving transfer; strong aura observed; Identify failed | Properties, mass, title and replication unresolved |
 
-### Last supported industrial snapshot (restricted)
+### Restricted industrial reference — latest recorded cutoff
 
-Last **player-facing** dated figures carried forward from the Session 13 reference: **30 Mirtul, 1371 DR, 20:00 (S13 RE0087)**. This table is historical, not a current inventory or availability statement. Subsequent controller measurements exist in the restricted narrative/engineering records, but no new controller telemetry receipt by Lucian is established in S14. Obtain an authorized current report before dependent use; do not extrapolate from this table.
+Lucian and Thalanor have authorized custodial access to relevant operational measurements. The 7 Kythorn 1373 report at 17:10 contains the second-year endpoint; the latest recorded controller cutoff **RE0170, 7 Kythorn 1373, 20:00** supersedes those quantities for the working record. These are dated authorized-system controls, not a claim that Lucian personally inspected each new reading. Obtain an authorized readout before dependent use. No new cutoff at the closing checkpoint.
 
-| Quantity | Last measured |
+| Quantity | Recorded lb at RE0170 |
 | --- | ---: |
-| WME-01 staged material | 64,117 lb |
-| WME-02 staged material | 31,960 lb |
-| WMP local staged material | 7,198 lb |
-| Total staged | 103,275 lb |
-| Imported raw | 3,839.796073934 lb |
-| Imported concentrate | 738.376715123 lb |
-| Refined iron | 1,790.543359178 lb |
-| Refined copper | 642.341927811 lb |
-| Refined silver | 21.106720579 lb |
-| Refined gold | 5.448555145 lb |
-| Byproducts | 33,174.984375 lb, excluding separately sorted solids |
-| Sorted solids since 25 Mirtul 20:00 | 383 lb |
+| WME-01 staged | 2,500 |
+| WME-02 staged | 1,800 |
+| WMP local staged | 8,508 |
+| Total staged | 12,808 |
+| Ordinary raw buffer | 55,263.796073934 |
+| Concentrate | 0.376715123 |
+| Dedicated precious / mithral / adamantite queues | 0 / 0 / 0 |
+| Gem rough queue | 8 |
+| Segregated processing waste | 857,138.093750 |
+| Sorted solids | 120,997 |
+| Qualified aggregate | 87,081 |
+| Gem host/reject matrix | 2,244.40625 |
 
-Staged material is not synonymous with recoverable ore or realized saleable stock. No new industrial income, product qualification or material withdrawal is inferred. No assumption that the latest historical measured stocks represent current accessible inventory; the missing 3 Kythorn controller result is not reconstructed. The next prospective scheduled cutoff is 4 Kythorn 20:00, only when campaign time actually advances.
+| Refined metal | WMP lb | WFD lb | Total lb |
+| --- | ---: | ---: | ---: |
+| Iron | 18,731.343750 | 198 | 18,929.343750 |
+| Copper | 8,286.248177811 | 76.171875 | 8,362.420052811 |
+| Silver | 282.325470579 | 5.25 | 287.575470579 |
+| Gold | 92.448555145 | 1.375 | 93.823555145 |
+| Platinum | 8.265625 | 0 | 8.265625 |
+| Mithral | 38.046875 | 6.25 | 44.296875 |
+| Adamantite | 9.468750 | 3.75 | 13.218750 |
+
+Trust refined-metal appraisal 32,524.26 gp from exact aggregate before rounding. No verified electrum stock. Retain all platinum prospectively; 19 lb mithral and 3 lb adamantite earmarked (6/3 Thalanor, 1 mithral circlet, 12 mithral armor). No physical issue, sale or automatic new armor bonus. New commercial gems 510 approved stones (404 quartz, 53 amethyst, 53 garnet), valued 9,340 gp; older 8,990 gp separate. 300 noncommercial candidates and 22 older unvalued candidates separately held; broader gemstone survey pending.
+
+| Energy installation | Latest supported primary REU | Emergency / reserve |
+| --- | ---: | --- |
+| WES-01 | 4,776.387509 / 4,800 | 300 isolated; 80% floor |
+| WES-02 | 9,000 / 9,000 | 400 isolated; 80% floor |
+| WES-03 | 3,600 / 3,600 | 250 isolated; 80% floor |
+| WFD | 3,000 / 3,000 | 200 isolated |
+| Waterdeep | 240 / 240 | 60 isolated |
+| Vane | 180 total last supported | Emergency included; no fresh measurement |
+
+Industrial freight ≤500 lb under specific route qualification; optimized 6.1 REU per cycle, ordinary processing 0.020 REU/lb, refining 0.120, dedicated mineral 0.030, reclamation 0.013. Actual stocks, routes, grade and power limit throughput. No automatic extraction, extrapolation, sale or unrestricted application of qualified aggregate. Prior missing 3 Kythorn 1371 reading remains historical. Next actual cutoff 8 Kythorn 20:00.
 
 ### Current personal and expedition objectives
 
-- Decide whether to accept Filiare's introduction regarding WAT-S14-01; no employer agreement, commission, salvage terms or departure yet.
-- Pursue identification and lawful disposition of recovered remains; Curst treatment deferred, Remove Curse available as established. No administrative treatment, burial or presumed changed condition.
-- Preserve observed Undermountain routes, known hazards and attributed testimony; return only upon actual decisions. Grash's group, Vek's voluntary guidance and Saurogh's limited noninterference are distinct interactions; proposed protective cooperation not a concluded alliance. Exact map connections and unseen current conditions remain unverified.
-- Continue confidential White Thorn evidence preservation and authorized collaboration; ordinary tablets in scholars' custody, institutional accession pending; private removable assemblies not automatically owned.
-- Continue already-authorized Keeper engineering and research with Thalanor, visual-interface qualification, animal-preservation research, secretion and cold-light gland investigation, and theoretical tissue regeneration. Active habitat, transport expansion and laboratory installations remain proposals. No completed clinical result, new learned power or unauthorized experiment. Respect Alisande's objections to repeated harm of an intelligent captive; detached tissue research remains a proposal.
-- Follow up Tessa's preliminary Waterdeep property inquiry, lawful title and funding; preserve the Trust's earmarks. Return the Jade Jug trays at next actual delivery; no standing supply obligation.
-- Continue Vane House studies, family and companion relationships, specimen collection, Doran appointment/stock review and other ongoing commercial matters within permissions. Maintain Jannaxil correspondence, quarterly royalty, mount boarding and calendar reminders; obtain actual reports, not assumed hidden developments.
+- Meet Merra Hald or Dareth Morn if Lucian chooses. Verify actual threat, lawful authority and negotiated terms before acceptance; no automatic troll identification, capture, sample or compensation.
+- **Private Lucian/Thalanor research:** evaluate isolated containment before departure. Prospective separate naturally detached active limb, untreated tissue and inactive comparator from a legitimate encounter where safe and permitted. Thalanor does not endorse repeatedly injuring captive sapient subjects or falsely reporting an incapacitated troll as dead. A detached limb may remain dangerous; actual source rules and fire/acid permanent-injury requirements govern. No new trial, authorization to retain a whole troll, general biological storage or clinical capability. Lucian intends to activate the crawler personally after sample recovery, subject to actual safe setup, feed and energy. Four bugbear/seven human remains remain segregated, not cleared feed.
+- Pursue identification and lawful disposition of remains and artifacts; Curst treatment pending; trapped Wand of Wonder and failed-Identify slab remain isolated. White Thorn assemblies have unresolved title; ordinary tablets remain with scholars. No unauthorized access, testing or disclosure.
+- Vaul catalogue, supervised examination and permitted copies before CIDAS archival ingestion. Preserve provenance; no unrestricted original access or disclosure of Keeper methods.
+- Maintain completed installations, crystal grade verification, qualified processing and commercial products; expand authorized wholesale buyers and wider mineral survey. Keep platinum and rare-metal reservations. Thalanor noninvasive evaluation only until consent; circlet prior negative result retained; Lucian armor feasibility and forge/material/fit tests pending. No automatic stat or armor enhancement.
+- Continue companion and family activities, independent scholarship, lawful specimen collection, Jannaxil reports, Korbus quarterly statements and calendar reminders. Do not infer undisclosed independent developments or restart completed work.
 
 <a id="rules"></a>
 ## 13. Standing rules and reconciliation
@@ -945,35 +999,48 @@ Staged material is not synonymous with recoverable ore or realized saleable stoc
 - C1-S14-GP-CORR-005: attacks require actual frontage, reach and available lanes, not assumed passage through allies. S14 GP0040 conditional Displacement order applies during exploration as described under [Displacement](#psionic-displacement).
 - Preserve source knowledge boundaries; no retroactive encounters, missed rolls or new discoveries during administration.
 
-| Issue | State / required review |
+### Session 15 rules and reconciliation
+
+- RULE001: financial assets include appraised gems and stones owned as financial assets; distinguish liquid funds, earmarks, noncash assets and real estate at acquisition cost. No valuation-to-cash conversion.
+- RULE002: bounded purpose-made blunt subdual arrow mechanics in [combat](#combat); no ordinary-arrow/slings exception or presumed safe result.
+- RULE003/004: compact current views, immutable sequential archives and original delta journals; safe housekeeping of disposable copies only. Administrative changes do not replay gameplay.
+- C01 R01 binds current interpretation and verifies all sixteen substantive owner applications. Both successor YAMLs validated; no immediate registry intervention or reposting. D01–D10 deferred owner annotations only as applicable. Previous administrative release labels are historical.
+
+| Issue | Current disposition |
 | --- | --- |
-| S14-U01 industrial measurements | Historical gap: 3 Kythorn cutoff not recorded. No extrapolation; obtain authorized current reading before dependent use. |
-| S14-U02 independent world reviews | Later documented outcomes incomplete; no retroactive simulation. Current conditions must be assessed prospectively if relevant. |
-| S14-U03 secretion provenance | Approx. 30 mL retained, 69 mL sold, approx. 5 mL assay. Exact lot identity/empty vial count unknown; verify before provenance-dependent use. |
-| S14-U04 mechanics | 95/98 PSP at 14:40, unknown fractional carry; current surface outfit, unenumerated spell preparations and innate uses conditional. No extra recovery or automatic reset. |
-| S14-U05 XP and coins | Companion awards confirmed and already posted; 3,876.54 gp equivalent verified, final physical denominations unknown. |
-| S14-U06 archives | REC001–012 record supported historical tail; original missing live IDs/bytes and exact interactive map evidence not invented. |
-| S14-U07 objectives | Unaccepted commission, property inquiry, clinical research, habitat/freight, Curst, remains, horned ring, tray return and Sink refill remain conditional. |
-| S14-U08 release | Resolved by Session 14 C01 on supported evidence. No immediate registry intervention; deferred annotations only. Session 15 not initialized or begun; explicit authorization required. |
+| Historical source gaps | S14 missing cutoff/review, original runtime IDs and older map/revision bytes remain bounded. S15 A001 and R58 tail validated; later transcript closure exchange missing from transcript but explicit authorization preserved in GP58. No retroactive simulation. |
+| Mechanical readiness | 98/98 PSP, carry 0; GP0229 spell/innate census and GP0227 ammunition controls current. Worn morning gear and unenumerated incidental supplies conditional. |
+| Inventory / custody | Legacy secretion provenance, exact physical coin denominations, incidental counts, old item serials and remains/artifact title unresolved; no invented count. |
+| Finance / production | 517 distinct financial postings and all actual XP already applied. Six first-year transaction number gaps are not extra transactions. Metal rounding and microscope interpretation resolved; rejected physical disposition conditional. |
+| Research | Preserve completed bounded gates; no troll specimen, generalized living storage, clinical regeneration, new power or armor bonus. Actual authorization and qualification required before use. |
+| Current objectives | Two unaccepted offers, Vaul permissions, unpaid arrows, future living expense, scheduled reviews and industrial cutoff, recurring calendar obligations. No administrative progress. |
+| Release | Session 15 reconciliation complete; Session 16 initialization requires explicit player authorization. Gameplay requires authorization after initialization. |
 
 No additional XP, resource, transaction, research result or time is created by this reference.
 
 <a id="sources"></a>
 ## 14. Sources and validation
 
-This standalone player-facing R03 reference updates the supplied R02 Markdown from CHECKPOINT-013 to reconciled CHECKPOINT-014. It retains the comprehensive character, skills, psionic, equipment, relationship and research reference; historical or unverified values are dated or qualified. The authoritative registries, gameplay resumption file and binding C01 govern over this convenience reference.
+This standalone player-facing R04 reference updates the supplied R03 Markdown from CHECKPOINT-014 to reconciled CHECKPOINT-015. It retains all 14 sections and 21 known-power descriptions and updates supported current mechanical, resource, financial, companion, calendar and research controls. The authoritative registries, gameplay resumption file and binding C01 govern over this convenience reference.
 
 | Source | Use |
 | --- | --- |
-| `character_sheets_v1.21.yaml` (supplied alias `(1).yaml`) | Authoritative character state and supported mechanics |
-| `campaign_narrative_state_v1.05.yaml` (supplied alias `(1).yaml`) | Authoritative narrative and technical continuity; C01 controls stale fields |
-| `Campaign_Gameplay_Session_15_session_14_closeout.md` | Immediate closing scene, event evidence, inventory and calendar controls |
-| `Campaign_Gameplay_Session_15_session_14_reconciliation_patch_C01.md` | Binding post-closeout overlay, confirmed XP, exact state, deferred corrections and release status; mixed access, not a player handout |
-| `Campaign_Gameplay_State_session_14_live_R01(3).md` | Original gameplay register (internal R95), S14 rulings and dated player-facing observations |
-| `Campaign_Research_Engineering_session_14_closeout.md` | Qualified research, actual technical cutoffs and boundaries |
-| `Campaign_Rules_session_14_precloseout(1).md` | Rules, standing procedures and historical qualifications |
-| `Session 14 - Beneath the City of Splendors.md` | Actual gameplay and recovered endpoint, as verified in the closeout and C01 |
-| `Lucian_Vane_Quick_Reference(1).md` | Supplied comprehensive Session 13 R02 source; retained unchanged as historical input |
+| `character_sheets_v1.22.yaml` (actual alias `character_sheets_v1.22(1).yaml`) | Authoritative current character state, gender/sex fields, abilities and mechanics |
+| `campaign_narrative_state_v1.06.yaml` (actual alias `campaign_narrative_state_v1.06(2).yaml`) | Authoritative narrative and technical continuity, validated by C01 |
+| `Campaign_Gameplay_Session_16_session_15_closeout.md` | Immediate scene, supported state and continuity |
+| `Campaign_Gameplay_Session_16_session_15_reconciliation_patch_C01.md` | Binding reconciliation, corrections, source validation and release; mixed access, not a player handout |
+| `Campaign_Gameplay_State_session_15_live_R01(2).md` / `Campaign_Research_Engineering_session_15_live_R01(2).md` | R58 final absolute controls and actual closure |
+| `Campaign_1_Session_15_History_A001_R55(2).zip` | Original gameplay/research event and dated report evidence (GP0226–0242, RE0170 and relevant prior gates) |
+| `Session 15 - Foundations of a Legacy.md` | Player-facing gameplay and reported accomplishments |
+| `Campaign_Rules_session_15_precloseout(1).md` / `Campaign_1_Supplemental_Rules.md` | Standing rules and qualified mechanics |
+| `Lucian_Vane_Quick_Reference(3).md` | Supplied comprehensive R03 baseline, preserved unchanged as source |
 | `Identify.md` | Adopted Identify ritual description |
 
-**Verification limits:** This is a curated player-facing reference, not a fresh exhaustive re-audit of every historical registry field. Exact current gear, certain preparations, fractional PSP recovery, specimen lots, and final coin denominations remain unverified. Industrial figures without a documented newer report to Lucian remain explicitly dated historical information; restricted controller results, undiscovered magical effects, hidden NPC motives and DM-only outcomes are excluded. Original archive, PDFs and authoritative YAMLs are unchanged. Internal links from all 21 known-power rows target their corresponding descriptions. No gameplay, rolls, restoration, awards, transfers or time advancement occurred in preparing this file.
+Actual authoritative successor identities (verified in binding C01):
+
+| Registry | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Character Sheets v1.22 | 5,072,883 | `0a3ca48e8459271ed9f40c24a489a9826b9355bbd1ea991e332a4d6bfb470f1f` |
+| Narrative State v1.06 | 41,225,478 | `a2dc5960d6106db0fc3d12bd62b97d2a85aee65a85c270c02bb1680b4ced7b9f` |
+
+**Verification limits:** Curated personal reference, not a new exhaustive re-audit. Existing mechanical and power descriptions retained unless explicitly changed by Session 15. Current worn gear, some incidental supplies, physical coin denominations, older specimen lots, exact companion ages other than Lucian and certain action-specific research/custody fields remain conditional. Technical readings are dated and restricted to authorized use; do not infer personal receipt or disclose private or DM-only information. Undiscovered effects and hidden NPC motives excluded. All 21 power-table links and contents anchors checked. No gameplay, rolls, restoration, awards, transfers, time advancement, authoritative YAML modification or original archive change occurred.
