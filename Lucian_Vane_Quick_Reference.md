@@ -6,12 +6,12 @@
 **Company:** The Silver Vanguard  
 **Class:** Fighter 7 — Keeper Psionic Artificer; Vane Martial Scion heritage  
 **Martial qualifications:** Longsword Master; Composite Longbow Master (both achieved at Fighter 6)  
-**Checkpoint:** CHECKPOINT-016 (C1-S16-LCP-002) · 21 Eleint, 1374 DR, 11:30  
-**Location:** Silver Vanguard headquarters, Trades Ward, Waterdeep (C1-S15-WAT-PROP-01)  
-**Status:** Session 16 — The Artificer's Ascension — closed and reconciled. Session 17 — Beyond the City of Splendors — ready for separately authorized initialization; not started. No combat, accepted new commission or departure pending. Campaign clock frozen.
-**Reference revision:** R06 — CHECKPOINT-016; player-facing; GP R41 / RE R35 (operational R40/R34), A001 R31 / A002 R40; authoritative CHAR v1.23 / NARR v1.07 with binding Session 16 C01 R01.
+**Checkpoint:** CHECKPOINT-017 (C1-S17-LCP-002) · 7 Uktar, 1374 DR, 16:40  
+**Location:** Halls of the Hammer — The Sinkhole, lower eastern river ledge behind the rock bend after Area 33 (h19)  
+**Status:** Session 17 — Beyond the City of Splendors — gameplay closed. Stage 0 released for bounded application; Stage 8 reconciliation incomplete (four of sixteen owner applications confirmed in C01 R01). Session 18 not authorized or initialized. Two living ropers; combat unresolved. Campaign clock frozen.
+**Reference revision:** R07 — CHECKPOINT-017; player-facing; expanded descriptions and use cases for all 47 learned psionic abilities. CHAR v1.24 / NARR v1.08; recovered GP R95 / RE R89, A001 R62; binding Session 17 C01 R01 (partial reconciliation).
 
-> Comprehensive gameplay reference, not an authoritative registry. Current controls reflect the reconciled closing checkpoint; C01-D01 (HP) and D02 (Trust cash) supersede the corresponding played values. Historical rolls and ledgers remain unchanged. Conditional inventories, private knowledge, consent and qualifications remain distinct. No hidden DM information or new discoveries. This standalone Markdown update does not reinstate the discontinued individual PDF.
+> Player-facing reference, not an authoritative registry or an initialization authorization. Supported current controls use CHECKPOINT-017 and Session 17 C01; unavailable original R94/R88 records remain bounded gaps. Detailed older inventories, industrial readouts, gift histories and source identities are retained as dated evidence where not freshly measured. Do not treat them as additional stock. Examples of power use are prospective, not actions, new rules or discoveries. No hidden DM information. The individual PDF remains discontinued.
 
 ## Contents
 
@@ -37,31 +37,31 @@
 | Resource / statistic | Current value | Notes |
 | --- | --- | --- |
 | HP | **98/98** | Full, last actual recovery |
-| XP | **84,950 / 125,000** | 40,050 to F8 |
+| XP | **85,759 / 125,000** | 39,241 to F8; +809 supported S17 XP |
 | Personal PSP | **98/98** | Fractional carry 0; no administrative refill |
 | Separate PSP reserve | 20/20 | Independent pool |
 | Armor | Fitted mithral full plate, base AC 1, 40 lb | Allocated Trust armor; original steel suit retained |
 | AC / THAC0 | Dual swords −5 / 6; defensive shield −9 / 6 | Actual current worn combination not verified |
 | Attacks | 2 primary + 1 offhand in dual-sword configuration | Each 1d8+11 S/M or 1d12+11 L |
 | Standing melee choice | Dual longswords +2 | Displacement at combat commencement when eligible; stop after combat |
-| Ordinary arrows | Not recounted; 160 at LCP-001 | Current total, subtype and quiver split unconfirmed |
+| Ordinary field arrows | **56 sheaf / 60 flight** | 116 tracked field lot; flight last supported, full stock and quiver split unconfirmed |
 | Blunt subdual arrows | 24 last confirmed GP0003 | No pending order; verify actual remaining quantity before use |
 | Ring of Spell Storing | 4/4 last supported | Shield, Invisibility, Dispel Magic, Dimension Door |
-| Resonance Sink | 225.791833333/240 units | No active field assumed |
+| Resonance Sink | 223.351833333/240 units | Last measured RE0061 / LCP-001; target about 200; final unverified |
 | Threshold | 3/3 charges | 109 reagents last supported |
 | Arcane buffer | 1/1 | Separate from PSP |
-| Psionic effects | Mind Blank (standing, free) as applicable | No temporary combat powers active; focus not presumed held |
+| Psionic effects | Mind Blank (standing, free) as applicable | Other current effects and focus not presumed active; 47 learned powers |
 | Movement | 12 | Normal movement; qualified psionic flight separately |
 | Conditions | No current recorded injury, poison, curse, disease or drain | Full HP |
 
 ### Immediate scene
 
-- Headquarters, Waterdeep, 21 Eleint 1374 DR, 11:30. All seven field members are at HQ. Session 16 closed by explicit authorization; all 16 substantive owner applications and C01 reconciliation complete. No Session 17 initialization or action is authorized by this reference.
-- Five advancement commissions have been paid; thirteen associated lairs searched. Tessa T7, Kaelen R6, Mira M6 and Aelar M5 completed training 27 Eleasis; earlier Alisande C6 and Aelar F5 retained. The escaped giant's former lair was searched; its fate unknown and further pursuit discontinued by Lucian.
-- High Moor / Halls of the Hammer remains the selected proposed expedition, subject to route, source-map verification, actual preparations and player decisions. No departure. Seraphine agrees to initial participation subject to her independent duties, not assumed present at HQ; six mounts are now at Vane House.
-- Catering and camp orders accepted and paid; independent emergency kits issued; revised HQ security accepted GP0767. Ammunition replenishment, qualified Sink recharge, and crawler care or portable habitat qualification beyond seven days remain outstanding.
-- Next crawler ration **today 12:46**; independent world review **15:49**; industrial cutoff **20:00**. Morning ordinary living expense already paid. Highharvestide follows 30 Eleint. No automatic resource recovery or skipped events. Seraphine's missed 6 Eleint birthday gift requires a belated presentation opportunity, not a backdated purchase.
-- Standing downtime research: named programs 35/45/48/50/61/71 and R-VI-03/08 as applicable, with actual qualification, NPC consent and independent activities.
+- All eight expedition members are at the lower eastern river ledge in the Sinkhole, behind a rock bend after withdrawal from Area 33 (h19). The intervening rock obstructs the firing line. Lucian's bow is ready. Both ropers remain alive; the ceiling roper has taken 30 total damage, the southern roper none. The omitted shot was already corrected. No second shot, round, kill, award or new action is authorized. Absolute enemy HP and full tactical context remain a gate before dependent combat.
+- Company HP 424/424. Personal PSP 98/98 and separate reserve 20/20; no administrative recovery. Worn equipment, spell preparations, focus, incidental quantities and exact companion ammo require verification before use.
+- Meals 5,826; water 246.5 gal; Greek fire 8; Mira's Magic Missile wand 44/48. Two water-walking rings and two 30-ft sounding poles are shared expedition equipment; ropes still deployed at the hoist/exterior belay; contaminated equipment isolated, not cleaned. Six mounts remain at Vane House; Hammer Hall is closed and unoccupied, not owned by the company.
+- Crawler suspended in qualified specific stasis since 21 Eleint 13:05, 20/20 HP, 994 lb feed, 1,464.8 mL retained secretion, 545 lifetime active days. No feeding or further habitat accrual while suspended; accrued 3.203125 REU already settled at RE0004.
+- Next known obligations: 7 Uktar 20:00 industrial cutoff, 21:49 independent-world review; Jannaxil report 10 Uktar; Korbus statement 13 Uktar; Tessa birthday 15 Nightal; Alisande proper birthday gift still outstanding. Last authenticated full world review 6 Uktar 03:49; no invented later outcomes.
+- Stage 0 HOLD superseded for supported owner application by Session 17 C01-D01; Stage 8 remains incomplete. No gameplay or initiative until administrative release and explicit authorization.
 
 <a id="identity"></a>
 ## 2. Identity and progression
@@ -85,8 +85,8 @@
 | Heritage | Evidence supports ancient Netherese connections and hereditary custodianship; exact genealogy and identity of First Vane remain unresolved |
 | Experience bonus | +10% under established fighter prime-requisite rules |
 | Hit Dice | 7d10, maximum rolls by house rule; +4 CON per Hit Die → 98 maximum HP |
-| Next level | Fighter 8 at 125,000 XP; 40,050 remaining |
-| Training | Normal approved advancement and training requirements apply; no fighter level gained in Sessions 15 or 16 |
+| Next level | Fighter 8 at 125,000 XP; 39,241 remaining |
+| Training | Normal approved advancement and training requirements apply; no fighter level gained in Sessions 15–17 |
 
 
 ### Progression controls
@@ -95,7 +95,7 @@
 - Fighter Hit Dice are maximized through level 9; thereafter standard +3 fixed HP per level. Eligibility for stronghold/followers at F9 is not an automatic grant.
 - Multiple weapon specializations and masteries are allowed by the custom kit. At F9 two weapon and two nonweapon proficiency slots are earned; the planned high masteries in longsword and composite longbow are candidates, not yet learned. F12 grand masteries likewise remain future choices.
 - The Keeper Psionic Artificer progression adds +10 personal maximum PSP per fighter level from F8, replacing the +8 schedule through F7; +13 is possible only after further qualification. It does not retroactively increase the current pool. Research-acquired powers require actual prerequisites and qualification.
-- S13 corrected closing XP 75,334 (including +659 under S13 C01). S14: +1,752 indexed awards and +43 recovered commercial awards = **77,129**; total S14 gain 1,795. Bugbear encounter resolved in S14 GP0001. All S14 awards incorporated in v1.21. Session 15: +517 preannual, +434 Year 1, +307 Year 2, +66 Vaul commission = +1,324, yielding **78,453**. Already posted in v1.22. Session 16: +2,016 through LCP-001 and +4,481 in subsequent participating encounters/objectives, total **+6,497**, yielding **84,950** at CHECKPOINT-016. No XP from independent work in which Lucian did not participate; no new fighter level. All earned XP already applied in CHAR v1.23; do not repost.
+- S13 corrected closing XP 75,334 (including +659 under S13 C01). S14: +1,752 indexed awards and +43 recovered commercial awards = **77,129**; total S14 gain 1,795. Bugbear encounter resolved in S14 GP0001. All S14 awards incorporated in v1.21. Session 15: +517 preannual, +434 Year 1, +307 Year 2, +66 Vaul commission = +1,324, yielding **78,453**. Already posted in v1.22. Session 16: +2,016 through LCP-001 and +4,481 in subsequent participating encounters/objectives, total **+6,497**, yielding **84,950** at CHECKPOINT-016. No XP from independent work in which Lucian did not participate; no new fighter level. All earned S16 XP already applied in CHAR v1.23. Session 17: +108 original and +701 transcript-supported XP (+353 lair treasure, +275 black pudding, +73 gray oozes) = +809, closing **85,759** in CHAR v1.24. No roper award, no new class level or duplicate posting.
 
 <a id="abilities"></a>
 ## 3. Ability scores and saving throws
@@ -156,12 +156,12 @@ Longsword damage bonus = Strength +6, mastery +3, enchantment +2. Its standard e
 
 | Range band | Range in normal outdoor units | THAC0 | Flight arrow damage | Sheaf arrow damage |
 | --- | --- | ---: | --- | --- |
-| Point blank | 6–30 ft | 8 | 2 × (1d6+3)+7 | 2 × (1d8+3)+7 |
+| Point blank | 6–30 ft | 8 | 2 × (1d6+3+6)+1 | 2 × (1d8+3+6)+1 |
 | Short | Up to 40 yd outside point blank | 9 | 1d6+8 | 1d8+8 |
 | Medium | Up to 80 yd | 12 | 1d6+7 | 1d8+7 |
 | Long | Up to 170 yd | 15 | 1d6+7 | 1d8+7 |
 
-- Range bands use the recorded PHB composite longbow table (8/16/34 × 5 yards, flight and sheaf); apply indoor range conventions as appropriate. Point-blank bonus is the approved campaign-specific mastery rule.
+- Range bands use the recorded PHB composite longbow table (8/16/34 × 5 yards, flight and sheaf); apply indoor range conventions as appropriate. Point-blank damage follows C1-S17-RULE-007: double arrow die, mastery and qualified matched-bow Strength damage; add bow and arrow magic once. Flight 21–31 (mean 26), sheaf 21–35 (mean 28). Do not change prior rolled damage.
 - Ordinary arrows remain nonmagical. Add a magical arrow's own damage bonus once if one is actually used. Do not invent enchanted arrows.
 - A prepared, nocked/drawn aimed bow shot against a visible target may be fired before initiative and is additional to the normal three attacks. Equipment swaps do not create additional attacks.
 - Missile style: half movement with full attack rate; full movement with half attack rate; −1 AC against missile attacks while firing.
@@ -183,7 +183,7 @@ Use these only after successful activation and payment. The table uses the defen
 | Both exact + Combat Mind exact | −17 | −13 |
 
 
-A successful exact-score Combat Mind provides another −1 AC; ordinary Combat Mind affects initiative, not AC. Offensive sword/shield begins at −8 instead of −9. Biofeedback also reduces physical injury by 2 HP per qualifying successful attack. Displacement can be defeated by True Seeing. None of these temporary combat overlays are active at the checkpoint.
+A successful exact-score Combat Mind provides another −1 AC; ordinary Combat Mind affects initiative, not AC. Offensive sword/shield begins at −8 instead of −9. Biofeedback also reduces physical injury by 2 HP per qualifying successful attack. Displacement can be defeated by True Seeing. No such temporary overlay is presumed active at CHECKPOINT-017 without actual recorded activation.
 
 ### Fighting styles and special rules
 
@@ -262,8 +262,8 @@ A successful exact-score Combat Mind provides another −1 AC; ordinary Combat M
 
 ### Pool and action economy
 
-- 88 personal base maximum +10 Empowered Signet = **98**. Current balance **98/98** at CHECKPOINT-016, fractional recovery carry 0; actual recovery during play, not an administrative refill. Separate artifact reserve **20/20**. These are distinct pools; the 1/1 arcane buffer and Resonance Sink energy are not PSP.
-- **46 learned entries:** 19 devotions, 16 sciences, 4 defense modes and 7 specialized techniques. The 21 opening entries, two R20 regenerative acquisitions, 22 R24 acquisitions and Psionic Revivify (RE0970) are retained. All 25 Session 16 acquisitions applied in CHAR v1.23. No increase to maximum PSP.
+- 88 personal base maximum +10 Empowered Signet = **98**. Current supported balance **98/98** at CHECKPOINT-017, operational fractional recovery carry 0 at full cap; actual recovery during play, not an administrative refill. Separate artifact reserve **20/20**. These are distinct pools; the 1/1 arcane buffer and Resonance Sink energy are not PSP.
+- **47 learned entries:** 19 devotions, 16 sciences, 4 defense modes and 8 specialized techniques. The 46 Session 16 entries are retained; Extend Power was acquired in Session 17 RE0009 after successful bounded Fly trials. No increase to maximum PSP.
 - Power scores below are the established effective values; the standard +1 Signet modifier is already included where specified. R20 regenerative techniques retain their explicitly adjudicated scores (15 and 14); do not add another bonus. Roll d20 at or under effective score; natural 20 fails. Power-specific outcomes, exceptions, contests, preparations and range limitations govern. Ordinary failed initiation costs half the initial PSP rounded up unless a specific power overrides it.
 - One personal power initiation per round alongside physical attacks, except the explicitly restricted secondary mental initiation under Schism. Maintaining multiple powers is possible if all costs are paid. One defense mode at a time; defense modes independently governed. Offensive powers targeting others normally consume the round's action. No verbal/somatic/material components. Free Mind Blank ordinarily remains active even during sleep and recovery.
 
@@ -277,156 +277,260 @@ A successful exact-score Combat Mind provides another −1 AC; ordinary Combat M
 | Rejuvenation (only if learned) | 12 — not an additional known power |
 
 
-PSP recovery must follow actual elapsed activity, not simply elapsed clock time. Prior fractional uncertainty was resolved by actual recovery. Current CHECKPOINT-016 personal pool is 98/98, carry 0. No additional recovery is credited administratively.
+PSP recovery must follow actual elapsed activity, not simply elapsed clock time. Prior fractional uncertainty was resolved by actual recovery. Current CHECKPOINT-017 supported personal pool is 98/98, operational carry 0 at the cap. No additional recovery is credited administratively.
 
 
 <a id="psionic-powers"></a>
-### Known powers — all 46
+### Known powers — all 47
 
-PS = power score. Costs shown in personal PSP unless otherwise authorized. A dash denotes no listed continuing cost or no specific preparation beyond the power check; select any power name to jump directly to its description below.
+PS = power score. Costs shown in personal PSP unless otherwise authorized. A dash denotes no listed continuing cost or no specific preparation beyond the power check; durations are explained in the entries; select any power name to jump directly to its description below.
 
 
-| Power | Discipline / type | PS | Initial | Maintenance | Preparation |
-| --- | --- | --- | --- | --- | --- |
-| [Danger Sense](#psionic-danger-sense) | Clairsentience / Devotion | 16 | 4 | 3 / turn | — |
-| [Combat Mind](#psionic-combat-mind) | Clairsentience / Devotion | 15 | 5 | 4 / round | — |
-| [Mind Bar](#psionic-mind-bar) | Telepathy / Devotion | 17 | 6 | 4 / round | — |
-| [Mind Blank](#psionic-mind-blank) | Telepathy / Defense mode | 12 | 0 | 0 / round | — |
-| [Displacement](#psionic-displacement) | Psychometabolism / Devotion | 16 | 6 | 3 / round | — |
-| [Energy Containment](#psionic-energy-containment) | Psychometabolism / Science | 17 | 10 | — | — |
-| [Biofeedback](#psionic-biofeedback) | Psychometabolism / Devotion | 17 | 6 | 3 / round | — |
-| [Cell Adjustment](#psionic-cell-adjustment) | Psychometabolism / Devotion | 16 | 5 | 5 per HP, up to 20 / round | — |
-| [Intellect Fortress](#psionic-intellect-fortress) | Telepathy / Defense mode | 16 | 4 | — | — |
-| [Clairvoyance](#psionic-clairvoyance) | Clairsentience / Science | 15 | 7 | 4 / round | — |
-| [Life Detection](#psionic-life-detection) | Telepathy / Devotion | 17 | 3 | 3 / round | — |
-| [Mental Barrier](#psionic-mental-barrier) | Telepathy / Defense mode | 17 | 3 | — | — |
-| [Ectoplasmic Form](#psionic-ectoplasmic-form) | Psychometabolism / Devotion | 15 | 9 | 9 / round | 1 round(s) |
-| [Teleport](#psionic-teleport) | Psychoportation / Science | 20 (10 yd) | 10 (varies) | — | — |
-| [Suspend Animation](#psionic-suspend-animation) | Psychometabolism / Devotion | 16 | 12 | — | 60 min or 5 round(s) |
-| [Tower of Iron Will](#psionic-tower-of-iron-will) | Telepathy / Defense mode | 17 | 6 | — | — |
-| [Complete Healing](#psionic-complete-healing) | Psychometabolism / Science | 19 | 30 | — | — |
-| [Body Control](#psionic-body-control) | Psychometabolism / Devotion | 15 | 7 | 5 / turn | — |
-| [Telekinesis](#psionic-telekinesis) | Psychokinesis / Science | 16 | 3 | 1 / round | — |
-| [Molecular Manipulation](#psionic-molecular-manipulation) | Psychokinesis / Devotion | 16 | 6 | 5 / round | 1 round(s) |
-| [Molecular Rearrangement](#psionic-molecular-rearrangement) | Psychokinesis / Science | 14 | 20 | 10 / hour | 2 h |
-| [Tissue Reattachment](#psionic-tissue-reattachment) | Psychometabolism / Technique | 15 | 20 | — | 1 turn |
-| [Restore Extremity](#psionic-restore-extremity) | Psychometabolism / Science | 14 | 30 digit / 45 limb | — | 1 hour + 1 turn |
-| [Poison Sense](#psionic-poison-sense) | Clairsentience / Devotion | 19 | 1 | — | — |
-| [Teleport Other](#psionic-teleport-other) | Psychoportation / Science | 18 at 10 yd | 10+ | — | — |
-| [Adaptive Homeostasis](#psionic-adaptive-homeostasis) | Psychometabolism / Technique | 15 | 16 | 5/turn | — |
-| [Psionic Focus](#psionic-psionic-focus) | Metapsionics / Technique | 16 | 0 | — | 1 round |
-| [Empower Power](#psionic-empower-power) | Metapsionics / Technique | Affected power | +8 | — | Focus; declare first |
-| [Receptacle](#psionic-receptacle) | Metapsionics / Devotion | 14 | Deposited PSP | — | Vessel preparation |
-| [Object Reading](#psionic-object-reading) | Clairsentience / Science | 14 | 16 | — | 1 round |
-| [Sensitivity to Psychic Impressions](#psionic-sensitivity-to-psychic-impressions) | Clairsentience / Science | 15 | 12 | 2/round | 2 rounds |
-| [Precognition](#psionic-precognition) | Clairsentience / Science | 14 | 24 | — | 5 rounds |
-| [Clairtangent Hand](#psionic-clairtangent-hand) | Clairsentience/Psychokinesis / Technique | 14 | 18 | 3/round | 1 round |
-| [Hypercognition](#psionic-hypercognition) | Clairsentience / Technique | 13 | 30 | — | 1 round |
-| [Contact](#psionic-contact) | Telepathy / Devotion | 19 | 3/8/13/18 | 1/round | — |
-| [Mindlink](#psionic-mindlink) | Telepathy / Science | 14 | Contact | 8/round | Contact |
-| [Psychic Messenger](#psionic-psychic-messenger) | Telepathy / Devotion | 15 | 4 | 3/round | 2 rounds |
-| [Schism](#psionic-schism) | Telepathy / Technique | 14 | 22 | — | 5-round effect |
-| [Body Adjustment](#psionic-body-adjustment) | Psychometabolism / Devotion | 16 | 12–28 | — | 1 round |
-| [Body Purification](#psionic-body-purification) | Psychometabolism / Devotion | 15 | 12–28 | — | 1 round |
-| [Psychic Surgery](#psionic-psychic-surgery) | Metapsionics / Science | 14 | Contact | 10/turn | 10 rounds |
-| [Psionic Restoration](#psionic-psionic-restoration) | Psychometabolism / Science | 13 | 40 | — | 3 rounds |
-| [Psionic Fly](#psionic-psionic-fly) | Psychoportation / Science | 15 | 18 | — | 1 round |
-| [Radial Navigation](#psionic-radial-navigation) | Clairsentience / Devotion | 16 | 4 | 7/hour | — |
-| [Astral Projection](#psionic-astral-projection) | Psychoportation / Devotion | 19 | 6 | 2/hour | 1 round |
-| [Psionic Revivify](#psionic-psionic-revivify) | Psychometabolism / Science | 14 | 45 | — | Touch within 1 round of death; instant |
+| Power | Discipline / type | PS | Initial | Maintenance | Preparation | Primary use |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Danger Sense](#psionic-danger-sense) | Clairsentience / Devotion | 16 | 4 | 3 / turn | — | Early hazard warning |
+| [Combat Mind](#psionic-combat-mind) | Clairsentience / Devotion | 15 | 5 | 4 / round | — | Party initiative |
+| [Mind Bar](#psionic-mind-bar) | Telepathy / Devotion | 17 | 6 | 4 / round | — | Mental magic and possession defense |
+| [Mind Blank](#psionic-mind-blank) | Telepathy / Defense mode | 12 | 0 | 0 / round | — | Free anti-contact defense |
+| [Displacement](#psionic-displacement) | Psychometabolism / Devotion | 16 | 6 | 3 / round | — | Melee/ranged evasion |
+| [Energy Containment](#psionic-energy-containment) | Psychometabolism / Science | 17 | 10 | — | — | Reactive elemental defense |
+| [Biofeedback](#psionic-biofeedback) | Psychometabolism / Devotion | 17 | 6 | 3 / round | — | Reduce physical injury |
+| [Cell Adjustment](#psionic-cell-adjustment) | Psychometabolism / Devotion | 16 | 5 | 5 per HP, up to 20 / round | — | Touch healing / ordinary disease |
+| [Intellect Fortress](#psionic-intellect-fortress) | Telepathy / Defense mode | 16 | 4 | — | — | Group anti-contact defense |
+| [Clairvoyance](#psionic-clairvoyance) | Clairsentience / Science | 15 | 7 | 4 / round | — | Remote visual reconnaissance |
+| [Life Detection](#psionic-life-detection) | Telepathy / Devotion | 17 | 3 | 3 / round | — | Directional count of living minds |
+| [Mental Barrier](#psionic-mental-barrier) | Telepathy / Defense mode | 17 | 3 | — | — | Personal anti-contact defense |
+| [Ectoplasmic Form](#psionic-ectoplasmic-form) | Psychometabolism / Devotion | 15 | 9 | 9 / round | 1 round | Pass through physical obstacles |
+| [Teleport](#psionic-teleport) | Psychoportation / Science | 20 (10 yd) | 10 (varies) | — | — | Instant personal relocation |
+| [Suspend Animation](#psionic-suspend-animation) | Psychometabolism / Devotion | 16 | 12 | — | Self 5 rounds; other 1 h | Temporary biological suspension |
+| [Tower of Iron Will](#psionic-tower-of-iron-will) | Telepathy / Defense mode | 17 | 6 | — | — | Close-area anti-contact defense |
+| [Complete Healing](#psionic-complete-healing) | Psychometabolism / Science | 19 | 30 | — | 24 h healing trance | Full personal recovery trance |
+| [Body Control](#psionic-body-control) | Psychometabolism / Devotion | 15 | 7 | 5 / turn | — | Adapt to one environment |
+| [Telekinesis](#psionic-telekinesis) | Psychokinesis / Science | 16 | 3 | 1 / round | — | Move nearby physical objects |
+| [Molecular Manipulation](#psionic-molecular-manipulation) | Psychokinesis / Devotion | 16 | 6 | 5 / round | 1 round | Create a weak point |
+| [Molecular Rearrangement](#psionic-molecular-rearrangement) | Psychokinesis / Science | 14 | 20 | 10 / hour | 2 h | Slow material conversion |
+| [Tissue Reattachment](#psionic-tissue-reattachment) | Psychometabolism / Technique | 15 | 20 | — | 1 turn | Reconnect original severed tissue |
+| [Restore Extremity](#psionic-restore-extremity) | Psychometabolism / Science | 14 | 30 digit / 45 limb | — | 1 hour + 1 turn | Regrow missing digit or limb |
+| [Poison Sense](#psionic-poison-sense) | Clairsentience / Devotion | 19 | 1 | — | — | Detect nearby poison |
+| [Teleport Other](#psionic-teleport-other) | Psychoportation / Science | 18 at 10 yd | 10+ | — | — | Send an ally to safety |
+| [Adaptive Homeostasis](#psionic-adaptive-homeostasis) | Psychometabolism / Technique | 15 | 16 | 5/turn | — | Switch between environments |
+| [Psionic Focus](#psionic-psionic-focus) | Metapsionics / Technique | 16 | 0 | — | 1 round | Prepare metapsionic effect |
+| [Empower Power](#psionic-empower-power) | Metapsionics / Technique | Affected power | +8 | — | Focus; declare first | Increase variable healing |
+| [Receptacle](#psionic-receptacle) | Metapsionics / Devotion | 14 | Deposited PSP | — | Gem preparation | Store personal PSP for later |
+| [Object Reading](#psionic-object-reading) | Clairsentience / Science | 14 | 16 | — | 1 round | Learn an object’s past owners |
+| [Sensitivity to Psychic Impressions](#psionic-sensitivity-to-psychic-impressions) | Clairsentience / Science | 15 | 12 | 2/round | 2 rounds | Read emotional history of a place |
+| [Precognition](#psionic-precognition) | Clairsentience / Science | 14 | 24 | — | 5 rounds | Assess a proposed near-term plan |
+| [Clairtangent Hand](#psionic-clairtangent-hand) | Clairsentience/Psychokinesis / Technique | 14 | 18 | 3/round | 1 round | Manipulate a remote visible object |
+| [Hypercognition](#psionic-hypercognition) | Clairsentience / Technique | 13 | 30 | — | 1 round | Analyze existing evidence |
+| [Contact](#psionic-contact) | Telepathy / Devotion | 19 | 3/8/13/18 | 1/round | — | Establish a telepathic channel |
+| [Mindlink](#psionic-mindlink) | Telepathy / Science | 14 | Contact | 8/round | Contact | Two-way silent communication |
+| [Psychic Messenger](#psionic-psychic-messenger) | Telepathy / Devotion | 15 | 4 | 3/round | 2 rounds | Send a one-way projected message |
+| [Schism](#psionic-schism) | Telepathy / Technique | 14 | 22 | — | 5-round effect | Limited second mental process |
+| [Body Adjustment](#psionic-body-adjustment) | Psychometabolism / Devotion | 16 | 12–28 | — | 1 round | Fast variable self-heal |
+| [Body Purification](#psionic-body-purification) | Psychometabolism / Devotion | 15 | 12–28 | — | 1 round | Repair temporary ability damage |
+| [Psychic Surgery](#psionic-psychic-surgery) | Metapsionics / Science | 14 | Contact | 10/turn | 10 rounds | Treat psychic injuries |
+| [Psionic Restoration](#psionic-psionic-restoration) | Psychometabolism / Science | 13 | 40 | — | 3 rounds | Repair ability damage/drain |
+| [Psionic Fly](#psionic-psionic-fly) | Psychoportation / Science | 15 | 18 | — | 1 round | Controlled personal flight |
+| [Radial Navigation](#psionic-radial-navigation) | Clairsentience / Devotion | 16 | 4 | 7/hour | — | Track direction to a fixed anchor |
+| [Astral Projection](#psionic-astral-projection) | Psychoportation / Devotion | 19 | 6 | 2/hour | 1 round | Limited astral reconnaissance |
+| [Psionic Revivify](#psionic-psionic-revivify) | Psychometabolism / Science | 14 | 45 | — | Touch within 1 round of death; instant | Emergency revival within one round |
+| [Extend Power](#psionic-extend-power) | Metapsionics / Technique | Underlying power (15 for Fly) | +8 (26 total for Fly) | — | Held focus; declare first | Double qualified flight duration |
 
-### Power effects, exceptional results and limitations
+### Choosing the right power
 
+| Situation | First options | Key distinction |
+| --- | --- | --- |
+| Unknown corridor or ambush | [Danger Sense](#psionic-danger-sense), [Life Detection](#psionic-life-detection), [Clairvoyance](#psionic-clairvoyance) | Danger warning, count living minds, or direct remote sight; none establishes an area is safe by itself. |
+| Weapon attacks | [Displacement](#psionic-displacement), [Biofeedback](#psionic-biofeedback), [Combat Mind](#psionic-combat-mind) | AC, physical-damage reduction, or party initiative. |
+| Hostile mental effects | [Mind Blank](#psionic-mind-blank), [Mind Bar](#psionic-mind-bar), [Mental Barrier](#psionic-mental-barrier), [Intellect Fortress](#psionic-intellect-fortress), [Tower of Iron Will](#psionic-tower-of-iron-will) | Contact defenses and listed mental-magic protection have different scopes. Only one defense mode at a time. |
+| Elemental attack or hostile environment | [Energy Containment](#psionic-energy-containment), [Body Control](#psionic-body-control), [Adaptive Homeostasis](#psionic-adaptive-homeostasis) | A reactive attack defense is not the same as sustained environmental adaptation. |
+| Self HP loss | [Body Adjustment](#psionic-body-adjustment), [Complete Healing](#psionic-complete-healing) | Fast variable healing versus slow complete personal recovery. |
+| Ally injury / ordinary disease | [Cell Adjustment](#psionic-cell-adjustment) | Touch healing and ordinary disease treatment. |
+| Missing tissue / limb | [Tissue Reattachment](#psionic-tissue-reattachment), [Restore Extremity](#psionic-restore-extremity) | Reconnect viable original tissue versus regrow an approved extremity. |
+| Ability damage or psychic injury | [Body Purification](#psionic-body-purification), [Psionic Restoration](#psionic-psionic-restoration), [Psychic Surgery](#psionic-psychic-surgery) | Temporary self ability damage, qualified restoration of a willing subject, or psychic injury; no generic curse cure. |
+| Emergency revival | [Psionic Revivify](#psionic-psionic-revivify) | One-round post-death window; strict eligibility and 200 XP only on success. |
+| Obstacle / evacuation / navigation | [Ectoplasmic Form](#psionic-ectoplasmic-form), [Psionic Fly](#psionic-psionic-fly), [Teleport](#psionic-teleport), [Teleport Other](#psionic-teleport-other), [Radial Navigation](#psionic-radial-navigation) | Physical passage, flight, self-transfer, other-transfer, or bearing to an anchor. |
+| Archaeology and engineering | [Object Reading](#psionic-object-reading), [Sensitivity to Psychic Impressions](#psionic-sensitivity-to-psychic-impressions), [Hypercognition](#psionic-hypercognition), [Molecular Manipulation](#psionic-molecular-manipulation), [Molecular Rearrangement](#psionic-molecular-rearrangement) | Object provenance, emotional history, evidence analysis, weakening or controlled conversion. |
+| Silent / remote communication | [Contact](#psionic-contact), [Mindlink](#psionic-mindlink), [Psychic Messenger](#psionic-psychic-messenger) | Establish channel, two-way deliberate thoughts, or one-way visible/audible message. |
+| Metapsionic preparation | [Psionic Focus](#psionic-psionic-focus), [Empower Power](#psionic-empower-power), [Extend Power](#psionic-extend-power), [Receptacle](#psionic-receptacle) | One held focus; Empower only Body Adjustment; Extend only Fly; stored PSP are previously deposited points. |
+
+**Reading the entries:** each description explains what the ability actually does in play and gives example applications, not standing orders or new adjudications. The separate mechanics paragraph retains the campaign's adopted scores, costs, qualifications and exceptional outcomes. PHBR5 = *The Complete Psionics Handbook* (AD&D 2e); XPH = *Expanded Psionics Handbook* (3.5e, individually adapted). Exact-score results mean a successful d20 roll equal to the applicable power score; a natural 20 fails even where PS is 20. A turn is ten minutes; preparation is not the same as duration. Examples do not override line of sight, consent, source-specific defenses, action economy or actual qualification limits.
+
+### Power effects, use cases and mechanical details
 
 <a id="psionic-danger-sense"></a>
-**Danger Sense** — Warns of nearby threats and indicates general direction; details and warning time depend on secret DM power check.
+#### Danger Sense
 
+**Activation:** PS 16; initial 4 PSP; maintenance 3 / turn PSP; no listed preparation.
+
+**What it does:** A short-range warning sense that tells Lucian that danger is nearby and approximately which direction it lies. It does not identify the monster, trap, attack or exact trigger. The DM rolls secretly, so silence is not proof that an area is safe. PHBR5 gives a full round of warning on successful rolls of 8 or higher, only moments on lower rolls, and general nearby-danger awareness on 12 or higher; an exact-score result supplies distance. On an actual warning, the native rule grants the party +2 to its surprise roll; a roll of 1 can indicate the wrong direction, and a natural 20 disables the sense for 1d6 hours.
+
+**When to use it:** Use when approaching a blind corner, entering an unfamiliar cavern or advancing through a suspected ambush site. It complements Tessa’s trap search and Kaelen’s scouting rather than replacing either.
+
+**Mechanics and qualifications:** Warns of nearby threats and indicates general direction; details and warning time depend on secret DM power check.
 
 Area: 10 yd.
 
-
 <a id="psionic-combat-mind"></a>
-**Combat Mind** — Party initiative modifier of -1 while active.
+#### Combat Mind
 
+**Activation:** PS 15; initial 5 PSP; maintenance 4 / round PSP; no listed preparation.
+
+**What it does:** Lucian intuitively reads opposing tactics and anticipates the timing of their next moves. While active, his side receives a −1 initiative modifier (lower is better in AD&D 2e); this benefits the whole party, not just his own attacks. It does not predict every move or confer extra attacks.
+
+**When to use it:** Activate for a difficult fight in which winning initiative could allow allies to take cover, interrupt an enemy caster or coordinate a withdrawal. Compare its recurring 4 PSP cost with the need for other defenses.
+
+**Mechanics and qualifications:** Party initiative modifier of -1 while active.
 
 Area: personal. Exact score: Lucian also receives -1 AC. Natural 20: Party suffers +1 initiative penalty.
 
-
 <a id="psionic-mind-bar"></a>
-**Mind Bar** — 75% magic resistance against listed spells, immunity to possession, and psychic contest protection against most telepathic powers except contact-establishing attacks.
+#### Mind Bar
 
+**Activation:** PS 17; initial 6 PSP; maintenance 4 / round PSP; no listed preparation.
+
+**What it does:** Creates a personal psychic barrier against a specific set of mind-affecting spells and possession. It grants 75% magic resistance against the listed spells and forces most other telepathic effects to win a psychic contest before affecting Lucian. This is distinct from a defense mode against establishing Contact.
+
+**When to use it:** Use before confronting a creature or caster known to employ fear, charm, confusion, sleep or possession. It is not protection against a fireball, a physical strike, or every form of magic.
+
+**Mechanics and qualifications:** 75% magic resistance against listed spells, immunity to possession, and psychic contest protection against most telepathic powers except contact-establishing attacks.
 
 Area: personal. Exact score: +5 power score when defending in a psychic contest. Natural 20: -4 saving throw penalty against the listed spells for one hour. Specified spells: charm, confusion, ESP, fear, feeblemind, magic jar, sleep, suggestion.
 
-
 <a id="psionic-mind-blank"></a>
-**Mind Blank** — Conceals the mind against psionic contact attacks; ordinarily remains active even during sleep and PSP recovery.
+#### Mind Blank
 
+**Activation:** PS 12; initial 0 PSP; maintenance 0 / round PSP; no listed preparation.
+
+**What it does:** Conceals the structure of Lucian’s mind to resist unwanted psionic contact. This is a free standing defense mode, not the wizard spell of the same name or total immunity to mental magic. It normally remains active while he sleeps, rests or recovers PSP, unless voluntarily dropped or replaced by another defense mode.
+
+**When to use it:** Keep as the default while traveling, sleeping, researching and fighting ordinary enemies. Switch to a paid mode only when a particular psionic threat justifies it. Its activity can still be detectable by appropriate psionic means.
+
+**Mechanics and qualifications:** Conceals the mind against psionic contact attacks; ordinarily remains active even during sleep and PSP recovery.
 
 Area: personal. Natural 20: Unavailable for 1d4 hours.
 
-
 <a id="psionic-displacement"></a>
-**Displacement** — Apparent image displaced up to 3 feet from actual position; AC improves by 2. True Seeing reveals actual location.
+#### Displacement
 
+**Activation:** PS 16; initial 6 PSP; maintenance 3 / round PSP; no listed preparation.
+
+**What it does:** Makes Lucian appear to stand up to 3 feet away from his actual location, so directed attacks are harder to land. A normal success improves AC by 2; rolling exactly the power score improves it by 4. The effect does not move his actual body or make him invisible.
+
+**When to use it:** Use at the start of a melee engagement under the standing order, or when exposed to directed attacks. For example, dual-sword AC −5 becomes −7 on ordinary success. True Seeing counters the deceptive image; do not assume it protects against an area hazard.
+
+**Mechanics and qualifications:** Apparent image displaced up to 3 feet from actual position; AC improves by 2. True Seeing reveals actual location.
 
 Area: personal. Exact score: AC improves by 4 instead of 2. Natural 20: No effect; normal failed-check PSP cost applies. Standing order (S16 GP0007; superseding S14 timing): initiate at combat commencement at the earliest mechanically available opportunity; no retroactive defense against surprise or resolved attacks; stop upkeep when the fight ends.
 
-
 <a id="psionic-energy-containment"></a>
-**Energy Containment** — On successful power check, double save roll against energy; success no damage, failure half; energy types fire, heat, cold, electricity, sound. Exact score auto-success on save.
+#### Energy Containment
+
+**Activation:** PS 17; initial 10 PSP; no listed preparation.
+
+**What it does:** Absorbs incoming fire, heat, cold, electrical or sonic energy and harmlessly releases absorbed energy as light under the native power. A successful activation doubles the saving-throw die result; a successful save means no damage, and a failed save still means half damage. This is a one-round personal defense, not absorption into the Resonance Sink.
+
+**When to use it:** Use reactively against a recognized eligible breath weapon, lightning effect or fire attack before damage is resolved, provided Lucian has an initiation available. Natural 20 is particularly dangerous, so do not treat this as guaranteed immunity.
+
+**Mechanics and qualifications:** Successful power check doubles the saving-throw die roll against fire, heat, cold, electricity or sound: successful save negates damage; failed save halves damage. Exact score automatically succeeds on eligible saves that round. Native absorbed-energy glow is soft, 2-yard radius, one round per HP absorbed.
 
 Area: personal. One round. Under S12 GP0027, may initiate reactively before resolution of a recognized eligible energy attack, subject to the one-initiation limit; no surprise bypass or retroactive activation. Rolls 18–19 cost 5 PSP on failure; natural 20 makes Lucian an energy attractor for one turn, suffering full damage and failing eligible saves.
 
-
 <a id="psionic-biofeedback"></a>
-**Biofeedback** — AC -1; 2 fewer points of physical injury per attack. Exact power score AC -3.
+#### Biofeedback
 
+**Activation:** PS 17; initial 6 PSP; maintenance 3 / round PSP; no listed preparation.
 
-Area: personal.
+**What it does:** Controls Lucian’s blood flow and cushions physical trauma. A normal success improves AC by 1 and subtracts 2 HP of damage from each qualifying attack causing physical injury. An exact score improves AC by 3 instead; the damage reduction does not multiply.
 
+**When to use it:** Useful against many smaller weapon or claw attacks, or in a sustained melee when an additional layer of protection is worth the PSP. Can coexist with Displacement if both were legally initiated and their upkeep is paid. It is not an elemental or magical immunity.
+
+**Mechanics and qualifications:** Personal. Normal AC −1 and −2 HP per qualifying injury; exact score AC −3 instead. PHBR5 natural 20 produces bruising and 10% HP loss; apply any established campaign-specific adjudication before use.
 
 <a id="psionic-cell-adjustment"></a>
-**Cell Adjustment** — Cure nonmagical disease; subsequent rounds heal up to 4 HP per round at 5 PSP/HP; exact score up to 10 HP or cure disease for 5 PSP.
+#### Cell Adjustment
 
-Area: individual; range: touch. Natural 20: 1d10 damage and no healing, as applied in S14 GP0087; failed initial check cost 3 PSP. The separate Signet reserve was used for the actual authorized treatment when personal PSP ran short.
+**Activation:** PS 16; initial 5 PSP; maintenance 5 per HP, up to 20 / round PSP; no listed preparation.
 
+**What it does:** Accelerates cellular repair in Lucian or a touched individual. It can stop ordinary nonmagical disease and repair actual HP loss, but a disease cure does not automatically heal HP already lost. It is deliberately different from Body Adjustment (self-only, faster variable healing) and Complete Healing (a long personal trance).
+
+**When to use it:** Use for an injured companion when ordinary treatment is unavailable, or to arrest a diagnosed nonmagical illness. For Lucian’s own major wounds, compare Body Adjustment’s PSP efficiency. Cannot cure lycanthropy, mummy rot or other magical diseases/curses.
+
+**Mechanics and qualifications:** Ordinary disease treatment costs 5 PSP on success; native rolls of 1 and 2 have special disease-treatment outcomes (1: cost 10 PSP; 2: retry next round for another 5 PSP). Subsequent healing rounds restore up to 4 HP per round at 5 PSP per HP. Do not cure disease and heal HP in the same round. Exact score instantly heals up to 10 HP or cures ordinary disease for 5 PSP.
+
+Area: one individual, touch. Natural 20: Lucian suffers 1d10 damage; patient unaffected, as applied in S14 GP0087; failed initial check cost 3 PSP. The separate Signet reserve was used for the actual authorized treatment when personal PSP ran short.
 
 <a id="psionic-intellect-fortress"></a>
-**Intellect Fortress** — One round; protects nearby minds against psionic contact attacks, reinitiate per round.
+#### Intellect Fortress
 
+**Activation:** PS 16; initial 4 PSP; no listed preparation.
+
+**What it does:** A one-round telepathic defense mode extending 9 feet around Lucian. Other minds inside the area use his Intellect Fortress defense against contact-establishing psionic attacks; it does not confer general magic resistance. The native power cannot be used for 1d4 rounds after a natural 20.
+
+**When to use it:** Use if allies have clustered close enough and a hostile psionic creature is trying to establish contact. Keep actual positions in mind; it will not shield companions spread throughout a cavern.
+
+**Mechanics and qualifications:** One round; protects nearby minds against psionic contact attacks, reinitiate per round.
 
 Area: 9 ft radius.
 
-
 <a id="psionic-clairvoyance"></a>
-**Clairvoyance** — Fixed remote viewpoint; new viewpoint requires new check; same plane only; exact score also hears; natural 20 blindness 1d4h.
+#### Clairvoyance
 
+**Activation:** PS 15; initial 7 PSP; maintenance 4 / round PSP; no listed preparation.
+
+**What it does:** Select a fixed remote viewing point and see the scene as if standing there. Normal sight restrictions remain: lighting, invisibility, cover and objects blocking the view still matter. Sound is absent unless the power check exactly equals the effective score. Moving the viewpoint requires a new initiation.
+
+**When to use it:** Inspect the visible side of a closed doorway, a distant chamber, a suspected cave entrance or a dangerous approach before physically entering it, subject to the established range and source-specific protections. A failed check or an empty view does not establish safety.
+
+**Mechanics and qualifications:** Same plane only, fixed viewpoint; each new viewpoint requires a new check and cost. Effective score by maximum distance: 100 yd = 15; 1,000 yd = 13; 10 mi = 11; 100 mi = 9; 1,000 mi = 7; 10,000 mi = 5. Failed initiation costs 4 PSP. Exact score also supplies hearing; natural 20 blinds Lucian for 1d4 hours.
 
 <a id="psionic-life-detection"></a>
-**Life Detection** — Count lives not identity; DM check; 180°/40yd, 90°/60yd, 30°/100yd; exact all directions 100yd.
+#### Life Detection
 
+**Activation:** PS 17; initial 3 PSP; maintenance 3 / round PSP; no listed preparation.
 
-Natural 1: Count inaccurate +/-50%. Natural 20: Hallucinated 1d6. Detection: round 1: mammals, humans, demihumans, humanoids, creatures >=8 HD; round 2: other animals and monsters <8 HD. DM makes the secret check.
+**What it does:** Sweeps a directional sector for living, thinking creatures, like a radar scan. The first round detects people, mammals and monsters of at least 8 HD; the second picks up other animals and smaller monsters. It reports numbers, not identities, intentions or precise tactical positions. A secret failure may look like no result.
 
+**When to use it:** Scan a passage for concealed living occupants, check for survivors after a collapse, or assess whether a cavern contains multiple unseen creatures. Select the scan angle according to distance; do not use it to certify absence of undead, constructs or other ineligible targets.
+
+**Mechanics and qualifications:** Secret DM check. Scan a 180° sector to 40 yd, 90° to 60 yd, or 30° to 100 yd. Exact score detects eligible creatures in all directions to 100 yd immediately. Roll 1: count wrong by ±50%; natural 20: false detection of 1d6 creatures. Second round required for smaller animals and monsters as above.
 
 <a id="psionic-mental-barrier"></a>
-**Mental Barrier** — Personal one round; exact blocks contact current and next round; natural 20 disrupts active powers.
+#### Mental Barrier
 
+**Activation:** PS 17; initial 3 PSP; no listed preparation.
+
+**What it does:** Creates a repetitive wall of thought that exposes only a limited portion of Lucian’s mind to unwanted psionic contact. It lasts one round; an exact-score result makes Contact impossible that round and the next. This is a distinct defense mode, not a persistent Mind Bar or protection against physical attacks.
+
+**When to use it:** Use as a personal alternative to the standing Mind Blank when the nature of a hostile psionic attack favors this mode. A natural 20 can disrupt existing powers, so consider the cost of losing active defenses.
+
+**Mechanics and qualifications:** Personal one round; exact blocks contact current and next round; natural 20 disrupts active powers.
 
 <a id="psionic-ectoplasmic-form"></a>
-**Ectoplasmic Form** — Ghostlike visible form; normal move; passes solid material; clothing/armor and up to 15 lb additional equipment. Wards individually assessed. Signet contents unaffected; worn Signet may be affected. Innate psionics retained.
+#### Ectoplasmic Form
 
+**Activation:** PS 15; initial 9 PSP; maintenance 9 / round PSP; preparation/timing: 1 round.
+
+**What it does:** Changes Lucian and qualified carried equipment into a visible, ghostlike form capable of passing through solid material. It is not invisibility, ordinary gaseous form or permission to ignore every ward. The worn Signet can be affected; its stored contents remain separate. Innate psionics remain available.
+
+**When to use it:** Use to scout beyond a solid barrier, escape a confined physical space, or inspect a blocked passage without dismantling it, where the actual ward and passage conditions permit. Plan enough PSP for return and safe rematerialization; upkeep is expensive.
+
+**Mechanics and qualifications:** Ghostlike visible form; normal move; passes solid material; clothing/armor and up to 15 lb additional equipment. Wards individually assessed. Signet contents unaffected; worn Signet may be affected. Innate psionics retained.
 
 Area: personal. Exact score: Maintenance 3 PSP/round. Natural 20: Gear alone becomes ectoplasmic; successful reactivation required to recover gear; stopping alone insufficient.
 
-
 <a id="psionic-teleport"></a>
-**Teleport** — Known fixed destination, no interplanar; equipment up to 46 lb; double cost for handbook heavier transport or one or two grasped companions.
+#### Teleport
 
+**Activation:** PS 20 (10 yd); initial 10 (varies) PSP; no listed preparation.
+
+**What it does:** Moves Lucian instantly to a known fixed destination within the established distance-based score and cost table. The power is personal by default; qualified equipment and grasping-companion limits govern additional transport. There is no automatic destination knowledge, planar crossing or ward bypass.
+
+**When to use it:** Use for emergency extraction, return to a known safe site or time-critical travel. A 100-mile self-transfer costs 50 PSP at PS 16; a return trip would require separately available resources. Reserve PSP for mishaps and the return rather than assuming the destination will be safe.
+
+**Mechanics and qualifications:** Known fixed destination, no interplanar; equipment up to 46 lb; double cost for handbook heavier transport or one or two grasped companions.
 
 Exact score: 20% cost reduction, round up. Natural 1 or 2: Disoriented, next round no action then -2 for 1d6 rounds. Natural 20: Failure. Failure cost: Half initial rounded up unless power-specific exception.
-
 
 | Distance | Effective PS | Initial PSP |
 | --- | --- | --- |
@@ -439,182 +543,136 @@ Exact score: 20% cost reduction, round up. Natural 1 or 2: Disoriented, next rou
 | 10000 mi | 14 | 70 |
 | planetary, same crystal sphere | 13 | 100 |
 
-
 Qualified Ectoplasmic Form + Teleport combination: 28 PSP at 10 yd, 38 at 100 yd, 48 at 1,000 yd, 58 at 10 mi, 68 at 100 mi (includes Ectoplasmic initiation and one upkeep). Reserve return/escape resources. No automatic ward bypass, no interplanar travel. Natural 20 fails even at PS 20.
 
-
 <a id="psionic-suspend-animation"></a>
-**Suspend Animation** — Weeks up to successful roll; no authorization for human Signet storage.
+#### Suspend Animation
 
+**Activation:** PS 16; initial 12 PSP; preparation/timing: Self 5 rounds; other 1 h.
 
-Area: Self or one willing touched other, not simultaneously. Exact score: Awareness and wake at will. Natural 20: Unconscious until vigorous stimulation.
+**What it does:** Slows life functions almost to a halt for a chosen period, up to the number of weeks allowed by the successful roll. The subject appears dead to casual examination; this is a reversible physiological state, not death, ordinary sleep or permission to put people inside the Signet. A willing touched individual may be treated separately.
 
+**When to use it:** Use to preserve a willing living patient when ordinary care cannot be completed immediately, or for personal survival during an extended emergency when the risks and waking arrangements are acceptable. It does not repair wounds, guarantee clinical stabilization or replace a qualified habitat.
+
+**Mechanics and qualifications:** Self or one willing touched other, not simultaneously. Choose intended duration in advance; successful roll permits up to that number of weeks, awakening earlier if the roll is lower than requested. Self preparation five rounds; other subject one hour. Exact score allows awareness and awakening at will. Natural 20: Lucian unconscious until vigorous stimulation. No human Signet storage.
 
 <a id="psionic-tower-of-iron-will"></a>
-**Tower of Iron Will** — One-round defense mode; protects an area of 3 ft radius.
+#### Tower of Iron Will
 
+**Activation:** PS 17; initial 6 PSP; no listed preparation.
 
-Radius: 3 ft. Duration: 1 round(s). Exact score: 10 ft radius. Natural 20: Psionics unavailable 1d4 hours.
+**What it does:** An intense one-round telepathic defense mode protecting Lucian and nearby minds within 3 feet (10 feet on an exact-score result). It protects against unwanted psionic contact, not a physical wall or universal mental immunity. A natural 20 disables Lucian’s psionic activity for 1d4 hours.
 
+**When to use it:** Useful when protecting a companion immediately beside Lucian during a concentrated psionic attack. Intellect Fortress covers a wider area normally and costs less, so choose the mode appropriate to the actual attack and formation.
+
+**Mechanics and qualifications:** One-round defense mode; protects an area of 3 ft radius.
+
+Radius: 3 ft. Duration: 1 round. Exact score: 10 ft radius. Natural 20: Psionics unavailable 1d4 hours.
 
 <a id="psionic-complete-healing"></a>
-**Complete Healing** — 24h self-healing trance for ordinary wounds/disease; not regeneration, antiaging or healing others.
+#### Complete Healing
 
+**Activation:** PS 19; initial 30 PSP; preparation/timing: 24 h healing trance.
 
-Area: Self. Exact score: 1 hour. Natural 20: 5 PSP, 24h. Failure cost (PSP): 5. Failure duration (hours): 1.
+**What it does:** Places Lucian in a deep healing trance that repairs ordinary injuries and nonmagical illness. Normal successful recovery takes 24 hours; an exact power score reduces it to one hour. It costs 30 PSP on success and is self-only. The native trance can be interrupted by losing 5 or more HP.
 
+**When to use it:** Use in a secured camp after major injury when the party can afford the time and provide guards. It is impractical for ordinary round-by-round combat and cannot replace lost limbs, cure magical disease or restore another character.
+
+**Mechanics and qualifications:** Self only. Normal success: 24-hour trance, 30 PSP; exact score: one-hour healing. Ordinary failed check: trance ends after one hour, costs 5 PSP. Natural 20: full 24-hour trance, no healing, 5 PSP spent. No regeneration, antiaging or healing other subjects.
 
 <a id="psionic-body-control"></a>
-**Body Control** — Specific environment only; not immunity to attacks. Supervised cold and aquatic trials qualified.
+#### Body Control
 
+**Activation:** PS 15; initial 7 PSP; maintenance 5 / turn PSP; no listed preparation.
+
+**What it does:** Adapts Lucian’s physiology to one chosen hostile environment, such as cold or water, for as long as the power is maintained within the qualified scope. It allows environmental survival, rather than resistance to directed attacks using the same element. Existing cold and aquatic trials are qualified.
+
+**When to use it:** Use for a deliberate submerged inspection or extended exposure to cold when the specific environment is known. If a route repeatedly alternates between water and air or other qualified conditions, consider Adaptive Homeostasis instead.
+
+**Mechanics and qualifications:** Specific environment only; not immunity to attacks. Supervised cold and aquatic trials qualified.
 
 Area: personal. Natural 20: Activation fails; no environmental protection; actual GP0097 cold injury preserved.
 
-
 <a id="psionic-telekinesis"></a>
-**Telekinesis** — Up to 3 lb at baseline; movement 60 ft/round. Heavier initial PSP equals weight in lb, maintenance half rounded down, score penalty floor(weight/3). No generalized fine manipulation.
+#### Telekinesis
 
+**Activation:** PS 16; initial 3 PSP; maintenance 1 / round PSP; no listed preparation.
+
+**What it does:** Moves a single object at a distance without touching it. The default 3 PSP initiation moves an object weighing up to 3 lb; heavier objects become progressively more expensive and harder to control. A 12-lb object, for example, costs 12 PSP to initiate, 6 PSP per round to maintain and lowers PS from 16 to 12. It is not unlimited lifting or fine mechanical manipulation.
+
+**When to use it:** Retrieve a dropped tool across a gap, move an unattended key, position a small survey marker or shift debris within the actual weight/range limits. Use Clairtangent Hand if the object is at a qualified remote clairvoyant location instead of within ordinary TK range.
+
+**Mechanics and qualifications:** Up to 3 lb at baseline; movement 60 ft/round. Heavier initial PSP equals weight in lb, maintenance half rounded down, score penalty floor(weight/3). No generalized fine manipulation.
 
 Range: 30 yd. Exact score: Second object equal or lighter at same cost. Natural 20: Fumble.
 
-
 <a id="psionic-molecular-manipulation"></a>
-**Molecular Manipulation** — Weakens 2 square inches per round along plane; not arbitrary transformation.
+#### Molecular Manipulation
 
+**Activation:** PS 16; initial 6 PSP; maintenance 5 / round PSP; preparation/timing: 1 round.
+
+**What it does:** Weakens molecular bonds across a small planar section of a material. It creates a breaking point rather than dissolving, changing or instantly removing the whole object. A later appropriate force or stress may break it; large objects require additional work.
+
+**When to use it:** Use on an accessible seized pin, restraint or small structural connection when ordinary tools are insufficient and damage is acceptable. Do not weaken an unexplored load-bearing support or archaeological object merely because the power can affect it.
+
+**Mechanics and qualifications:** Weakens a planar cross-section of 2 square inches per round, not volume or arbitrary transformation.
 
 Range: 15 yd. Prerequisites: Telekinesis. Exact score: Double weakening. Natural 20: Strengthens target; twice effort required to weaken.
 
-
 <a id="psionic-molecular-rearrangement"></a>
-**Molecular Rearrangement** — 1 oz/hour simple or 0.25 oz/hour complex; conserved mass. One-ounce copper-to-silver research specimen qualified; no living target or automatic magic.
+#### Molecular Rearrangement
 
+**Activation:** PS 14; initial 20 PSP; maintenance 10 / hour PSP; preparation/timing: 2 h.
+
+**What it does:** Alters the molecular composition of a small nonliving sample while conserving its mass. Simple elemental conversion proceeds at 1 oz per hour; complex changes at one-quarter of that rate. It is a painstaking laboratory process, not instant bulk transmutation, automatic enchantment or living-tissue manipulation.
+
+**When to use it:** Use for a controlled alloy or material comparison, a reference sample, or research into an authorized chemical transformation. Lucian has qualified a one-ounce copper-to-silver specimen; new compositions and production scales need their own evidence.
+
+**Mechanics and qualifications:** 1 oz/hour simple or 0.25 oz/hour complex; conserved mass. One-ounce copper-to-silver research specimen qualified; no living target or automatic magic.
 
 Area: one item. Range: 2 yd. Prerequisites: Telekinesis, Molecular Manipulation. Exact score: Extraordinary quality per DM. Natural 1: Hidden flaw. Natural 20: Useless. Failure: Redo 10% per point over score.
-
 
 ### Session 16 regenerative acquisitions — R20 / RULE001
 
 <a id="psionic-tissue-reattachment"></a>
-**Tissue Reattachment** — PS 15 (CON−3, adopted effective score); 20 PSP success / 10 failure. One turn preparation, touch. Reattach viable original detached digit/distal tissue aligned on a living consenting patient; immediate reconnection only. No ordinary HP restoration, resurrection, new growth or general magical cure. Natural 20 aborts in the qualified scope. Clinical digit trial passed 14/15; follow-up accepted.
+#### Tissue Reattachment
+
+**What it does:** Rejoins viable original tissue, such as a severed digit or distal tissue segment, when the living consenting patient and original tissue are available and properly aligned. It reconnects the tissue immediately but does not guarantee full nerve recovery, HP restoration or restoration of tissue that is missing or no longer viable.
+
+**When to use it:** Use after a traumatic separation when appropriate care has preserved the severed tissue. It is a lower-cost option than Restore Extremity for the specific qualified tissue scope. Continue clinical assessment afterward.
+
+**Mechanics and qualifications:** PS 15 (CON−3, adopted effective score); 20 PSP success / 10 failure. One turn preparation, touch. Reattach viable original detached digit/distal tissue aligned on a living consenting patient; immediate reconnection only. No ordinary HP restoration, resurrection, new growth or general magical cure. Natural 20 aborts in the qualified scope. Clinical digit trial passed 14/15; follow-up accepted.
 
 <a id="psionic-restore-extremity"></a>
-**Restore Extremity** — PS 14 (CON−4, adopted effective score); 30 PSP digit, 45 PSP arm/leg; failed check half rounded up (15/23). One hour preparation plus one turn controlled restoration; willing living touched patient; prerequisites Cell Adjustment, Complete Healing, qualified tissue-patterning research. No head/major organ recreation, resurrection, automatic HP restoration or innate regeneration. Natural 20 aborts. Clinical forearm/hand trial passed 13/14; observed movement, perfusion and follow-up accepted. Adapted from XPH Restore Extremity.
+#### Restore Extremity
+
+**What it does:** Regenerates an absent digit or arm/leg in a willing living subject using qualified tissue-patterning methods. Unlike Tissue Reattachment, it does not require the original detached part. Preparation is lengthy and the effect is limited to approved extremities.
+
+**When to use it:** Use after ordinary emergency care has stabilized a patient whose missing extremity cannot be reattached. Not a combat-round cure or a means to recreate a head, major internal organ, dead person or general HP.
+
+**Mechanics and qualifications:** PS 14 (CON−4, adopted effective score); 30 PSP digit, 45 PSP arm/leg; failed check half rounded up (15/23). One hour preparation plus one turn controlled restoration; willing living touched patient; prerequisites Cell Adjustment, Complete Healing, qualified tissue-patterning research. No head/major organ recreation, resurrection, automatic HP restoration or innate regeneration. Natural 20 aborts. Clinical forearm/hand trial passed 13/14; observed movement, perfusion and follow-up accepted. Adapted from XPH Restore Extremity.
 
 ### Session 16 intensive acquisitions — R24
 
-The following mechanics are from the original R24 learned-power records. The source-specific exceptions and preparation/cost limits govern rather than a generic 3.5e conversion. All dates are 1374 DR; no current ongoing effect is assumed.
+All acquisition dates are 1374 DR. Source-specific campaign adaptations govern, not wholesale later-edition conversion.
 
 <a id="psionic-poison-sense"></a>
-**Poison Sense** — Acquired 7 Tarsakh; PS 19. *Reference: PHBR5 p36.* (C1-S16-RE-0668)
+#### Poison Sense
 
-Wis+1 Signet; 1 PSP, no preparation/maintenance, personal 1-yard radius; detects poison presence/location, exact score identifies type; natural20 mental poison effect.
+**What it does:** Detects the presence and location of poison or venom within 1 yard of Lucian. A normal success identifies where the poison is, not its chemical type; an exact score identifies the type. A natural 20 can produce the mental equivalent of exposure if poison is present.
+
+**When to use it:** Check suspect food, drink, a vial or a venom-contaminated object from a safe position within range. Do not touch, taste or assume an identified toxin has been neutralized. The power detects poison, not every pathogen, curse or contaminant.
+
+**Mechanics and qualifications:** Acquired 7 Tarsakh (C1-S16-RE-0668; PHBR5 p36). PS 19 (WIS + Signet); 1 PSP, no preparation or maintenance. Radius 1 yard centered on Lucian. Exact score identifies the poison; natural 20 causes the mental poison effect if present.
 
 <a id="psionic-teleport-other"></a>
-**Teleport Other** — Acquired 10 Tarsakh; PS 18 at 10 yd. *Reference: PHBR5 p68; existing Teleport range adaptation.* (C1-S16-RE-0676)
+#### Teleport Other
 
-INT-2+1 Signet plus existing distance modifier; target within 10 yd, willing or unconscious, caster stays. Same established Teleport distance costs (10yd=10 PSP,100yd=20,1000yd=30,10mi=40,100mi=50,1000mi=60,10000mi=70,planet same sphere=100); score18/17/16/15/14/13/12/11 respectively. Double cost up to three grasping targets, exact score 20% cost reduction rounded up, rolls1/2 disorientation as Teleport; natural20 no transfer, targets disoriented -4 for1d4 turns. Existing Teleport unchanged.
+**What it does:** Transfers a willing or unconscious nearby target to a qualified destination while Lucian remains in place. It uses the separate distance table; at the same distance its score is 2 lower than his self-Teleport score. Group transport is subject to the adopted grasping and doubled-cost limit.
 
-<a id="psionic-adaptive-homeostasis"></a>
-**Adaptive Homeostasis** — Acquired 14 Tarsakh; PS 15. *Reference: XPH Adapt Body, psychometabolism 5; PHBR5 Body Control.* (C1-S16-RE-0685)
+**When to use it:** Evacuate an injured companion to a known safe location while Lucian stays behind, or send a willing person across a dangerous gap. Unlike Teleport with a companion, it does not move Lucian. Plan subsequent support and transport independently.
 
-Requires known Body Control. New adapted personal mode, score CON-4+1, 16 PSP initially, 5 PSP/turn upkeep; automatically switches physiological adaptation across air/water/ordinary extreme temperature and low-air environments; ordinary environment survival, not attack immunity; directly damaging extreme ambient hazards half damage only, not invulnerability, ordinary movement constraints remain. No arbitrary planar survival or new immunities. Failure8 PSP/no adaptation; nat20 fail safe before exposure; exact score no extra effect.
-
-<a id="psionic-psionic-focus"></a>
-**Psionic Focus** — Acquired 16 Tarsakh; PS 16. *Reference: XPH Concentration / psionic focus.* (C1-S16-RE-0692)
-
-Campaign adaptation: one round of uninterrupted concentration, d20<=16, no PSP, one focus state held until expended, unconsciousness or sleep; no second pool or additional action; natural20 loss of focus, no other effect. No free metapsionic effects.
-
-<a id="psionic-empower-power"></a>
-**Empower Power** — Acquired 20 Tarsakh; PS Affected power. *Reference: XPH Empower Power (metapsionic feat).* (C1-S16-RE-0699)
-
-Requires qualified focus; expend focus, declare before a compatible power check, +8 PSP surcharge, 50% increase rounded down in variable numeric effects only; no check/score/save, fixed effects, distance, duration or PSP multiplication. Initial bounded whitelist Body Adjustment (after acquired); no stacking with other metapsionics; ordinary augmentation if declared, max3d12 before Empower, total 36 PSP incl surcharge. Separate activation success as normal for affected power; failed check half combined PSP, focus lost. Distinct PHBR5 item Empower not acquired.
-
-<a id="psionic-receptacle"></a>
-**Receptacle** — Acquired 25 Tarsakh; PS 14. *Reference: PHBR5 p103.* (C1-S16-RE-0713)
-
-WIS-5+1. Valuable gem or empowered vessel; 1 PSP per100gp of appraised gem value, prep fills at1 PSP/turn and check (failure half usable), store1 PSP/round and check (failure half stored); only own deposited PSP, touch to retrieve within personal max; total ordinary receptacle storage <= personal maximum, gem loss penalty as source. Trial dedicated 200gp gem 2 PSP capacity, Trust-owned loan, empty after tests, not merged with Signet reserve.
-
-<a id="psionic-object-reading"></a>
-**Object Reading** — Acquired 1 Mirtul; PS 14. *Reference: PHBR5 p33.* (C1-S16-RE-0731)
-
-Wis-5+1, 16 PSP, prep1 round, touch; owner impressions table by d20 result, once per object per level; exact score all table info; nat20 obsession until next eligible reading.
-
-<a id="psionic-sensitivity-to-psychic-impressions"></a>
-**Sensitivity to Psychic Impressions** — Acquired 9 Mirtul; PS 15. *Reference: PHBR5 p34.* (C1-S16-RE-0751)
-
-Wis-4+1,12 initial +2/round, prep2,20yd radius; d20/2 rounded up strong emotional events, one per round recent first; exact score clearer; nat20 ghost magic jar.
-
-<a id="psionic-precognition"></a>
-**Precognition** — Acquired 13 Mirtul; PS 14. *Reference: PHBR5 p31.* (C1-S16-RE-0763)
-
-Wis-5+1,24 PSP, prep5 rounds; secret DM check probable specified course within several hours, not certainty; after use rest at least one turn before clairsentience. Exact score three source rerolls to maintain that specific precognition; nat20 disturbing vision and save petrification or -3 scores1d6 hours.
-
-<a id="psionic-clairtangent-hand"></a>
-**Clairtangent Hand** — Acquired 22 Mirtul; PS 14. *Reference: XPH Clairtangent Hand + Far Hand.* (C1-S16-RE-0779)
-
-Requires Clairvoyance and Telekinesis. Clairsentience/psychokinesis technique score INT-5+1,18 PSP +3/round upkeep after first, prep1 round, remote known perceivable target via Clairvoyance scope; unattended nonmagical <=5lb, 15ft/round, max7 rounds, no ward bypass, no attacks or creature control. Fail9 PSP; nat20 no effect.
-
-<a id="psionic-hypercognition"></a>
-**Hypercognition** — Acquired 29 Mirtul; PS 13. *Reference: XPH Hypercognition, Seer8.* (C1-S16-RE-0792)
-
-Clairsentience adapted score INT-6+1,30 PSP, one round, self, one reasoning problem; rapid synthesis of evidence already legitimately available, +4 to one campaign Investigation/INT reasoning check (not native +20 due differing d20 scales); never new undiscovered fact by fiat; fail15 PSP, nat20 no conclusion; no stacking with other reasoning bonuses except existing proficiency.
-
-<a id="psionic-contact"></a>
-**Contact** — Acquired 1 Kythorn; PS 19. *Reference: PHBR5 pp80-82.* (C1-S16-RE-0797)
-
-Wis+1; target known/seen, prep0, contact cost by HD/level 3/8/13/18 for bands1-5/6-10/11-15/16-20, 1/round maintenance (covered when other power in use), distance and resistance modifiers PHBR5; exact score4 rounds free; nat20 cannot contact that mind again this level. Consent required in party, no automatic hostile contact.
-
-<a id="psionic-mindlink"></a>
-**Mindlink** — Acquired 3 Kythorn; PS 14. *Reference: PHBR5 p75.* (C1-S16-RE-0802)
-
-Wis-5+1, Contact prerequisite, unlimited range once contact established,8 PSP/round, two-way intentionally sent thoughts only, Int>=5; nat20 save petrification or stunned1d4 rounds; exact score source probing option not used without consent.
-
-<a id="psionic-psychic-messenger"></a>
-**Psychic Messenger** — Acquired 6 Kythorn; PS 15. *Reference: PHBR5 p88.* (C1-S16-RE-0809)
-
-Con-4+1,4 PSP +3/round, prep2 rounds, 200 miles, projected visible/audible image, one-way, no remote senses; exact score can vary appearance, nat20 no effect.
-
-<a id="psionic-schism"></a>
-**Schism** — Acquired 10 Kythorn; PS 14. *Reference: XPH Schism, Telepath4.* (C1-S16-RE-0816)
-
-Requires Contact/Mindlink and separate focus practice. Wis-5+1,22 PSP for5 rounds, self; from following round secondary mental process may perform one purely mental known self/sensory power per round costing <=6 total PSP that round, same pool, no extra physical attacks, offensive other-target power, separate defense mode, recursive Schism or second focus. One primary and one restricted secondary mental initiation per round explicit exception; end early voluntarily. Charm/compulsion second save as XPH, one failed ends Schism but resists effect, both fail normal effect; fail11 PSP/nat20 no effect.
-
-<a id="psionic-body-adjustment"></a>
-**Body Adjustment** — Acquired 13 Kythorn; PS 16. *Reference: XPH Body Adjustment.* (C1-S16-RE-0822)
-
-Adapted Psychometabolism self healing score CON-3+1, initial12 PSP,1 round,1d12 HP; declare +8 PSP per extra1d12 max3d12/28 PSP; cap HP, no disease/limb/ability drain; failure half rounded up, nat20 no effect. Empower Power applicable +8 PSP and expend focus, max36 PSP and floor(1.5*rolled healing). Existing Cell Adjustment and Complete Healing unchanged.
-
-<a id="psionic-body-purification"></a>
-**Body Purification** — Acquired 16 Kythorn; PS 15. *Reference: XPH Body Purification.* (C1-S16-RE-0829)
-
-Adapted score CON-4+1,12 PSP,1 round,self, restore up to2 temporary damaged points of one ability, +4 PSP per additional point max6 points/28 PSP. No permanent drain, poison neutralization or ability increase beyond original. Failure half/nat20 no effect.
-
-<a id="psionic-psychic-surgery"></a>
-**Psychic Surgery** — Acquired 24 Kythorn; PS 14. *Reference: PHBR5 pp95-96.* (C1-S16-RE-0841)
-
-Wis-5+1, requires telepathy and Contact. Touch, prep10 rounds, Contact initial and10 PSP/turn, normal one turn; rolls1/2 take2 turns; self -5 score; native failure same case cannot retry until next level, nat20 unavailable1d4 days. Qualified therapeutic scope only; no permanent effects/wild talent grant/possession intervention without separate adjudication and consent.
-
-<a id="psionic-psionic-restoration"></a>
-**Psionic Restoration** — Acquired 1 Flamerule; PS 13. *Reference: XPH Restoration, Psionic.* (C1-S16-RE-0853)
-
-Adapted Psychometabolism, CON-6+1,40 PSP,3 rounds,touch willing, instantaneous; removes temporary ability damage, fatigue/exhaustion, restores drained points of one selected ability. Level-drain branch limited to one level within7 days, only documented drain not XP spend or death losses; separate qualification before use for level restoration. No death/aging cure. Failure20 PSP/nat20 no effect.
-
-<a id="psionic-psionic-fly"></a>
-**Psionic Fly** — Acquired 5 Flamerule; PS 15. *Reference: XPH Fly, Psionic + PHBR5/AD&D PHB Fly comparison.* (C1-S16-RE-0861)
-
-Psychoportation score INT-4+1,18 PSP, self,1 round, one turn (fixed 10min adapted), fly MV18, ascent9/dive36, maneuverability B, normal aerial constraints; no gear/other creature transport beyond worn/held equipment, no concentration-free offensive bonus; land before expiration, fail9 PSP/nat20 no lift.
-
-<a id="psionic-radial-navigation"></a>
-**Radial Navigation** — Acquired 7 Flamerule; PS 16. *Reference: PHBR5 p36.* (C1-S16-RE-0867)
-
-Int-3+1,4 PSP+7/hour, self; direction/distance to fixed starting point, route choices checks, maintain per anchor, regain fix within6h on success; exact score retrace; nat20 disorientation1d4 rounds. No global datum automatically.
-
-<a id="psionic-astral-projection"></a>
-**Astral Projection** — Acquired 10 Flamerule; PS 19. *Reference: PHBR5 pp68-69.* (C1-S16-RE-0873)
-
-Int+1,6 PSP+2/hour, prep1, self; astral body/cord, body guarded; no physical influence on same-plane viewing, cord severance fatal, item functioning source-specific. Exact score first desired pool, nat20 attracts powerful astral creature. Qualification only brief departure and immediate return; no outer-plane crossing or independent physical transit.
-
-**Body Adjustment quick expenditure:** 1d12 = 12 PSP; 2d12 = 20; 3d12 = 28. With a held focus expended and Empower declared, costs 20 / 28 / 36 respectively; healing = floor(1.5 × rolled total), capped at missing HP. No additional healing at full HP.
+**Mechanics and qualifications:** Acquired 10 Tarsakh (C1-S16-RE-0676; PHBR5 p68, campaign distance adaptation). PS 18 at 10 yards (INT−2 + Signet); target within 10 yards, willing or unconscious. See distance table below. Double cost for up to three grasping targets; exact score reduces cost by 20%, rounded up. Rolls 1 or 2 produce the established Teleport disorientation. Natural 20: no transfer; targets disoriented, −4 for 1d4 turns. Caster stays; existing Teleport unchanged.
 
 **Teleport Other distance table (adapted):**
 
@@ -631,16 +689,215 @@ Int+1,6 PSP+2/hour, prep1, self; astral body/cord, body guarded; no physical inf
 
 Targets must be within 10 yd, willing or unconscious; caster remains. Double cost for up to three grasping targets under recorded limits; exact score reduces applicable cost by 20%, rounded up. No independent physical planar transit.
 
+<a id="psionic-adaptive-homeostasis"></a>
+#### Adaptive Homeostasis
+
+**What it does:** An expanded version of Body Control that automatically adjusts Lucian’s physiology when moving between qualified air, water, ordinary extreme temperatures and low-air conditions. It reduces damage from extreme directly damaging ambient hazards by half rather than granting universal immunity. It does not grant unrestricted planar survival or movement abilities.
+
+**When to use it:** Use on an expedition involving alternating submerged passages and air pockets, or changing environmental conditions where repeatedly changing Body Control would be inefficient. Reserve adequate maintenance PSP and do not assume the effect applies to directed elemental attacks.
+
+**Mechanics and qualifications:** Acquired 14 Tarsakh (C1-S16-RE-0685; adapted XPH Adapt Body / PHBR5 Body Control). Requires Body Control. PS 15 (CON−4 + Signet); 16 PSP initially, 5 PSP per turn. Self only; normal movement restrictions apply. Failure costs 8 PSP and gives no adaptation; natural 20 fails safely before exposure; exact score no additional effect.
+
+<a id="psionic-psionic-focus"></a>
+#### Psionic Focus
+
+**What it does:** Establishes one concentrated mental state that can later be expended by a qualified metapsionic technique. It costs no PSP but requires a successful check and one uninterrupted round; it is neither an extra PSP pool nor a free power initiation. Sleep or unconsciousness removes it.
+
+**When to use it:** Establish focus in safe preparation before an anticipated extended flight or an Empowered Body Adjustment. Check that focus is actually held before declaring either effect; expending it once does not leave another focus available.
+
+**Mechanics and qualifications:** Acquired 16 Tarsakh (C1-S16-RE-0692; XPH Concentration / psionic focus adaptation). PS 16; one uninterrupted round, 0 PSP. One focus at a time, held until expended, sleep or unconsciousness; natural 20 loses focus without another effect. No free manifestation or other action.
+
+<a id="psionic-empower-power"></a>
+#### Empower Power
+
+**What it does:** Spends a held focus and adds 8 PSP to an eligible power to increase its rolled variable numeric effect by 50%, rounded down. Only Body Adjustment is currently qualified; it does not increase power score, range, duration, fixed effects or reduce costs.
+
+**When to use it:** Use when Lucian has severe HP loss and needs a larger one-round self-heal. A maximally augmented 3d12 Body Adjustment costs 28 PSP, or 36 with Empower; a roll of 20 HP becomes 30 HP, capped at missing HP. Do not use it for Cell Adjustment or other unqualified powers.
+
+**Mechanics and qualifications:** Acquired 20 Tarsakh (C1-S16-RE-0699; XPH adaptation). Declare before the underlying power check, expend held focus and add 8 PSP. Variable numeric effect increases by 50%, rounded down. Body Adjustment only, up to 3d12 before Empower and 36 PSP total. No stacking, increase to checks/saves, multiplication of fixed effects, distance, duration or PSP. A failed check costs half the combined PSP (rounded up) and loses focus. Native PHBR5 Item Empower is distinct and not acquired.
+
+<a id="psionic-receptacle"></a>
+#### Receptacle
+
+**What it does:** Prepares an eligible valuable gem to hold Lucian’s own PSP for later withdrawal. Capacity is 1 PSP per 100 gp of appraised gem value, rounded down. Storage spends existing PSP rather than creating energy; withdrawal cannot exceed his personal maximum. A previously empowered vessel would need its own lawful preparation; Lucian has not learned native Item Empower.
+
+**When to use it:** Charge an authorized spare gem during downtime and recover the expended PSP naturally before a future expedition. The only recorded trial gem is a Trust-owned 200 gp gem with 2 PSP capacity, empty after testing; do not presume a charged emergency supply. A damaged or destroyed charged receptacle carries the native temporary maximum/recovery penalty.
+
+**Mechanics and qualifications:** Acquired 25 Tarsakh (C1-S16-RE-0713; PHBR5 p103). PS 14 (WIS−5 + Signet). Prepare a gem by filling 1 PSP per turn, then check; failure makes half the capacity usable. Store 1 PSP per round, then check; failure stores only half the expenditure. Retrieve by touch, within personal maximum. Total ordinary receptacle capacity used cannot exceed personal maximum. The native loss penalty temporarily subtracts stored contents from maximum and halves recovery until fully restored. Trial 200-gp Trust loan gem: 2 PSP capacity, empty after tests. Not the Signet reserve.
+
+<a id="psionic-object-reading"></a>
+#### Object Reading
+
+**What it does:** Reads psychic traces left by an object’s former owners. The successful d20 result controls information: 1–2 race; 3 adds sex; 4 age; 5 alignment; 6–7 how the last owner acquired and lost it; 8+ adds the same information for all owners. An exact score yields the full table. This is not magical Identify or a full historical reconstruction.
+
+**When to use it:** Use on a safely examined artifact to investigate who handled it and how it changed hands, then compare impressions with archaeological context and documentary evidence. Touch is required, so rule out dangerous contact conditions first. Only one reading per object per experience level is permitted.
+
+**Mechanics and qualifications:** Acquired 1 Mirtul (C1-S16-RE-0731; PHBR5 p33). PS 14 (WIS−5 + Signet); 16 PSP, one round preparation, touch. Successful roll determines cumulative information as above. Natural 20 causes obsession with retaining the object until the next eligible reading; no repeated reading at the same level.
+
+<a id="psionic-sensitivity-to-psychic-impressions"></a>
+#### Sensitivity to Psychic Impressions
+
+**What it does:** Perceives lingering impressions of strongly emotional events in a location, such as violent conflict, fear, loss or profound joy. The impressions are dreamlike and not a complete recording; dominant emotions are clearer than objective details. Each round reveals one event, beginning with the most recent.
+
+**When to use it:** Use at an abandoned burial chamber, historical disaster site or suspected place of violence to generate leads for ordinary investigation. Compare impressions with physical evidence rather than declaring a precise date, identity or cause from ambiguous sensations.
+
+**Mechanics and qualifications:** Acquired 9 Mirtul (C1-S16-RE-0751; PHBR5 p34). PS 15 (WIS−4 + Signet); 12 PSP initially, 2 per round maintenance, 2 rounds preparation, 20-yard radius. Successful roll divided by two and rounded up sets the maximum number of strong events; one event per round. Exact score gives clearer understanding; natural 20 brings an angry ghost attempting magic jar.
+
+<a id="psionic-precognition"></a>
+#### Precognition
+
+**What it does:** Shows a probable outcome of one specifically described course of action within the next several hours. The DM rolls secretly, and changes to the plan, independent NPC choices or random outcomes can invalidate the vision. It is not a guaranteed prediction, hidden-stat query or a general oracle.
+
+**When to use it:** Before attempting a risky crossing or entering a suspected trap, describe the intended sequence and consider the likely consequence. Use the result to improve the plan, not to demand that the DM reproduce the vision. The required recovery period limits rapid repeated clairsentient checks.
+
+**Mechanics and qualifications:** Acquired 13 Mirtul (C1-S16-RE-0763; PHBR5 p31). PS 14 (WIS−5 + Signet); 24 PSP, 5 rounds preparation. Secret DM check; at least one turn of rest before further clairsentience. Exact score permits three rerolls to maintain the specific precognition under the source rule. Natural 20: disturbing vision and save vs. petrification or −3 to power scores for 1d6 hours.
+
+<a id="psionic-clairtangent-hand"></a>
+#### Clairtangent Hand
+
+**What it does:** Combines remote perception and psychokinesis so Lucian can move a known perceivable unattended nonmagical object weighing no more than 5 lb within the qualified Clairvoyance scope. This is a bounded remote manipulation technique, not a second character or an unrestricted telekinetic limb.
+
+**When to use it:** Retrieve a small nonmagical object in an inaccessible chamber, move a light survey marker, or shift a small loose obstruction whose actual geometry is known. It cannot attack, operate on creatures, bypass wards or automatically open a locked mechanism.
+
+**Mechanics and qualifications:** Acquired 22 Mirtul (C1-S16-RE-0779; adapted XPH Clairtangent Hand + Far Hand). Requires Clairvoyance and Telekinesis. PS 14 (INT−5 + Signet); 18 PSP, then 3 PSP per round after first; one round preparation. Maximum movement 15 ft/round, maximum seven rounds. Unattended nonmagical object up to 5 lb, qualified Clairvoyance scope. Failure 9 PSP; natural 20 no effect.
+
+<a id="psionic-hypercognition"></a>
+#### Hypercognition
+
+**What it does:** Rapidly synthesizes information already legitimately available to Lucian, helping him solve one specific reasoning problem. It grants +4 to one campaign Investigation or Intelligence reasoning check; it cannot reveal facts for which there is no evidence or grant general expertise.
+
+**When to use it:** Use for an important archaeological reconstruction, structural interpretation, engineering fault analysis or comparison of conflicting inscriptions. Define the question and assemble the evidence first; a failed check does not establish a false answer.
+
+**Mechanics and qualifications:** Acquired 29 Mirtul (C1-S16-RE-0792; adapted XPH Hypercognition). PS 13 (INT−6 + Signet); 30 PSP; one round; self, one reasoning problem. +4 to a single Investigation/INT check, not native +20. No stacking with other reasoning bonuses except existing proficiency. Failure 15 PSP; natural 20 no conclusion.
+
+<a id="psionic-contact"></a>
+#### Contact
+
+**What it does:** Opens a mental connection to a specific known or visible target. It is the prerequisite and conduit for powers such as Mindlink; it does not itself send messages, read thoughts or locate unknown minds. Initial cost varies with the target’s level/HD and contact difficulty. Under the native procedure, establish Contact in a previous round before a contact-dependent power.
+
+**When to use it:** Establish a consensual link to a known companion before using Mindlink for silent coordination. For a distant target, distance and resistance must be adjudicated; use Life Detection rather than Contact to search for unspecified living occupants.
+
+**Mechanics and qualifications:** Acquired 1 Kythorn (C1-S16-RE-0797; PHBR5 pp80–82). PS 19 (WIS + Signet), no preparation. Initial PSP by level/HD: 1–5 = 3; 6–10 = 8; 11–15 = 13; 16–20 = 18. Maintenance 1 PSP per round, covered when another telepathic power is used on that subject. Apply distance and resistance modifiers; exact score provides four rounds free. Natural 20 prevents contact with that mind again at this experience level. Consent required in party; no automatic hostile contact.
+
+<a id="psionic-mindlink"></a>
+#### Mindlink
+
+**What it does:** Allows deliberate two-way thought communication with an intelligent creature (Intelligence 5 or higher) after Contact is established. Language is not a barrier under PHBR5, and only voluntarily transmitted thoughts are received in the qualified scope. It is not an involuntary mind-reading or persuasion effect.
+
+**When to use it:** Coordinate with a consenting scout in silence, communicate with an intelligent creature lacking a shared spoken language, or exchange research observations remotely after Contact. At 8 PSP per round, use it briefly for important information rather than keeping a link indefinitely.
+
+**Mechanics and qualifications:** Acquired 3 Kythorn (C1-S16-RE-0802; PHBR5 p75). PS 14 (WIS−5 + Signet); Contact prerequisite, 8 PSP/round. Unlimited range once Contact established; Int ≥5. Exact-score probing option requires separate consent. Natural 20: save vs. petrification or stunned 1d4 rounds.
+
+<a id="psionic-psychic-messenger"></a>
+#### Psychic Messenger
+
+**What it does:** Creates an insubstantial visible and audible three-dimensional image capable of delivering a message up to 200 miles away. Everyone present can see and hear it. Lucian cannot perceive the recipient’s response or surroundings through the image itself.
+
+**When to use it:** Send a short urgent report or instruction to a known contact when ordinary communication is impractical. Consider privacy because the message is publicly perceivable at its destination; use Mindlink for a consenting two-way exchange.
+
+**Mechanics and qualifications:** Acquired 6 Kythorn (C1-S16-RE-0809; PHBR5 p88). PS 15 (CON−4 + Signet); 4 PSP initially, 3 per round maintenance, two rounds preparation, 200-mile range. Exact score permits changing the projected appearance; natural 20 no effect.
+
+<a id="psionic-schism"></a>
+#### Schism
+
+**What it does:** Temporarily partitions Lucian’s mind so that a restricted second mental process can initiate a purely mental known self/sensory power within a strict 6-PSP total-round budget, starting on the following round. Both processes use the same personal pool. It does not provide a second physical action, separate defense mode, extra focus or unrestricted second manifestation.
+
+**When to use it:** Use when a complex encounter warrants a limited auxiliary sensory or self-protective mental task alongside the primary process, subject to the whitelist implied by actual eligibility and cost. A 4-PSP Danger Sense initiation may qualify where timing permits; 18-PSP Fly or an offensive other-target power does not.
+
+**Mechanics and qualifications:** Acquired 10 Kythorn (C1-S16-RE-0816; adapted XPH Schism). Requires Contact, Mindlink and separate focus practice. PS 14 (WIS−5 + Signet); 22 PSP, self, five rounds. From the following round, one secondary purely mental known self/sensory initiation per round costing no more than 6 total PSP that round. No separate defense mode, other-target offense, recursive Schism, second focus or extra physical attacks. May end voluntarily. Charm/compulsion: second save; one failed save ends Schism but resists the effect, both failures resolve normally. Failure 11 PSP; natural 20 no effect.
+
+<a id="psionic-body-adjustment"></a>
+#### Body Adjustment
+
+**What it does:** Accelerates personal recovery from ordinary HP damage in one round. The baseline heals 1d12, with declared augmentation up to 3d12; Empower Power can increase the rolled result within its qualified scope. It does not cure disease, regenerate limbs, restore ability scores or heal another person.
+
+**When to use it:** Use for Lucian’s own injuries during a short respite when immediate HP recovery matters more than conserving PSP. Choose 12 PSP for 1d12, 20 for 2d12 or 28 for 3d12; compare with the amount actually missing to avoid wasting healing.
+
+**Mechanics and qualifications:** Acquired 13 Kythorn (C1-S16-RE-0822; adapted XPH Body Adjustment). PS 16 (CON−3 + Signet); 12 PSP, one round, self, heal 1d12 HP. Declare +8 PSP per added d12, maximum 3d12 for 28 PSP. Cap at missing HP. Failure half rounded up; natural 20 no effect. Empower Power may add 8 PSP and expend focus, increasing rolled healing by 50% rounded down (max 36 PSP total). Other healing powers unchanged.
+
+**Body Adjustment quick expenditure:** 1d12 = 12 PSP; 2d12 = 20; 3d12 = 28. With a held focus expended and Empower declared, costs 20 / 28 / 36 respectively; healing = floor(1.5 × rolled total), capped at missing HP. No additional healing at full HP.
+
+<a id="psionic-body-purification"></a>
+#### Body Purification
+
+**What it does:** Restores temporarily damaged points of one of Lucian’s own ability scores, not ordinary HP. The baseline restores up to 2 points, with augmentation permitting up to 6. It cannot neutralize poison itself, restore permanent drain or increase an ability above its undamaged value.
+
+**When to use it:** Use after a resolved effect has temporarily reduced Strength, Dexterity or another ability. If the damaging source remains active, address that source separately; for permanent drain or another willing subject, consider the specifically qualified Psionic Restoration scope.
+
+**Mechanics and qualifications:** Acquired 16 Kythorn (C1-S16-RE-0829; adapted XPH Body Purification). PS 15 (CON−4 + Signet); 12 PSP, one round, self, up to 2 temporary damaged points of one ability. Add 4 PSP per additional point, maximum 6 points for 28 PSP. Failure half, natural 20 no effect. No permanent drain, poison neutralization or ability increase.
+
+<a id="psionic-psychic-surgery"></a>
+#### Psychic Surgery
+
+**What it does:** A deliberate therapeutic procedure to repair psychic damage, such as a qualified nonmagical psychological or psionic ailment. It requires Contact, physical touch, preparation, consent and a successful power check. It is not ordinary physical surgery, magical curse removal, or authorization for permanent manipulation of another mind.
+
+**When to use it:** Use for a willing patient with a diagnosed psychic injury after appropriate assessment. Plan a protected treatment interval and sufficient PSP. The native wild-talent, permanent implantation and possession-combat branches are not automatically qualified in this campaign.
+
+**Mechanics and qualifications:** Acquired 24 Kythorn (C1-S16-RE-0841; PHBR5 pp95–96). PS 14 (WIS−5 + Signet); requires telepathy and Contact. Touch; 10 rounds preparation, Contact initial cost and 10 PSP per turn; normally one turn of treatment, two turns on successful rolls of 1 or 2. Self-treatment reduces PS by 5. Failed case cannot be retried until next level; natural 20 disables Psychic Surgery for 1d4 days. Qualified therapeutic scope only; no permanent implantation, wild-talent grant, possession intervention or magical curse cure without separate adjudication and consent.
+
+<a id="psionic-psionic-restoration"></a>
+#### Psionic Restoration
+
+**What it does:** Restores qualifying ability-score damage or drain and removes fatigue/exhaustion in a willing touched subject within the adapted scope. It is distinct from HP healing and the self-only Body Purification. The level-drain branch is not yet independently qualified for use.
+
+**When to use it:** Use for a consenting companion with documented ability-score loss after the relevant harmful effect is understood. Do not assume it cures a curse, restores XP spent on abilities, reverses death or aging, or restores drained levels without separate qualification.
+
+**Mechanics and qualifications:** Acquired 1 Flamerule (C1-S16-RE-0853; adapted XPH Restoration, Psionic). PS 13 (CON−6 + Signet); 40 PSP, three rounds preparation, willing touched subject, instantaneous. Removes temporary ability damage, fatigue/exhaustion and restores drained points of one selected ability. Level-drain branch limited to one level within seven days of documented drain, requires separate qualification before use, not XP spent or death losses. No death or aging cure. Failure 20 PSP; natural 20 no effect.
+
+<a id="psionic-psionic-fly"></a>
+#### Psionic Fly
+
+**What it does:** Grants personal flight for a fixed turn (10 minutes), with movement rating 18, ascent 9, dive 36 and maneuverability class B. It is an actual movement mode, not teleportation, levitation for other people or automatic freedom from environmental hazards.
+
+**When to use it:** Use to cross a chasm, inspect upper masonry, reach a high ledge or reconnoiter from the air. Allow time to land safely before expiration. When 10 minutes is insufficient and focus is held, the qualified Extend Power version lasts 20 minutes for 26 PSP.
+
+**Mechanics and qualifications:** Acquired 5 Flamerule (C1-S16-RE-0861; adapted XPH Fly / PHBR5 and PHB comparison). PS 15 (INT−4 + Signet); 18 PSP, self, one round preparation; fixed one-turn duration. MV18, ascent9/dive36, maneuverability B. Only worn/held equipment; no other creature transport or concentration-free offensive bonus. Failure 9 PSP; natural 20 no lift. Extended form: see Extend Power.
+
+<a id="psionic-radial-navigation"></a>
+#### Radial Navigation
+
+**What it does:** Maintains awareness of direction and distance from Lucian’s chosen starting point even while he moves through complicated terrain. It provides a bearing, not an automatic route through walls, tunnels or intervening hazards. Actual route-choice checks still matter; an exact score permits retracing steps.
+
+**When to use it:** Anchor at a known camp, dungeon entrance or survey station before entering a maze of passages. Use the bearing with Tessa’s maps and physical observations. If maintenance stops, a successful reactivation within six hours can recover the fix; it does not automatically establish a global map datum.
+
+**Mechanics and qualifications:** Acquired 7 Flamerule (C1-S16-RE-0867; PHBR5 p36). PS 16 (INT−3 + Signet); 4 PSP initially, 7 per hour, self. Maintain per anchor. DM checks at route decisions; regain a lost fix within six hours on successful check. Exact score allows retracing; natural 20 disorientation for 1d4 rounds. No automatic global datum.
+
+<a id="psionic-astral-projection"></a>
+#### Astral Projection
+
+**What it does:** Separates Lucian’s astral form from his physical body, linked by an astral cord. The body remains behind and needs protection; projected observation does not permit physical interaction. The cord is vital, and item functioning depends on the source and qualified scope. Only brief departure and immediate return have been demonstrated.
+
+**When to use it:** Use for a carefully supervised, bounded observation exercise with a guarded body and a safe return plan. It is not a qualified way to transport his physical body or cross to the Outer Planes. Avoid exploratory extrapolation from the initial successful trial.
+
+**Mechanics and qualifications:** Acquired 10 Flamerule (C1-S16-RE-0873; PHBR5 pp68–69). PS 19 (INT + Signet); 6 PSP, 2 per hour maintenance, one round preparation, self. Cord severance fatal; no physical influence during same-plane observation. Exact score first desired pool under source rule; natural 20 attracts a powerful astral creature. Only brief departure/immediate return qualified; no Outer Plane crossing or independent physical transit.
+
 ### Session 16 later acquisition — RE0970
 
 <a id="psionic-psionic-revivify"></a>
-**Psionic Revivify** — Acquired 1 Eleint 1374 DR; PS 14 (CON−5 +1 Signet, already included). *Reference: XPH Revivify, adapted under Campaign 1; C1-S16-RE-0970.*
+#### Psionic Revivify
+
+**What it does:** Attempts to restore a recently deceased eligible creature to life within one round of actual death. It is a narrow emergency protocol requiring touch, a sufficiently intact body, ordinary raise-dead eligibility, a willing soul and resurrection survival. A successful qualifying revival leaves the subject stable at −1 HP, not fully healed.
+
+**When to use it:** Use only when a companion has actually died within the eligible window and the requirements can be met. Have follow-up medical care available. Spend 45 PSP on success and charge Lucian 200 XP only for successful revival; the procedure has been learned but has not been demonstrated in an actual clinical revival.
+
+**Mechanics and qualifications:** Acquired 1 Eleint 1374 DR; PS 14 (CON−5 +1 Signet, already included). *Reference: XPH Revivify, adapted under Campaign 1; C1-S16-RE-0970.*
 
 45 PSP initiation; failed check 23 PSP; natural 20 fails. Touch within one round of actual death; instantaneous. Ordinary raise-dead eligibility, resurrection survival, willing soul and sufficiently intact body required. On a successful qualifying revival the subject is stable at −1 HP, with no CON or level loss from this technique; **200 XP is charged to Lucian only on successful revival**. No augmentation, automatic recovery beyond this state, or demonstrated clinical reliability. Acquisition was a bounded nonclinical protocol qualification; no actual death, revival or 200-XP charge occurred during training. Retain other eligibility and consent restrictions; verify any materially ambiguous application before use.
 
+### Session 17 acquisition — RE0009
+
+<a id="psionic-extend-power"></a>
+#### Extend Power
+
+**What it does:** Expends a held Psionic Focus to double the fixed duration of a specifically qualified underlying power. The only qualified power is Psionic Fly: one turn becomes two turns (10 to 20 minutes). Its speed, maneuverability, range and other effects are unchanged. This is separate from Empower Power and native Item Empower.
+
+**When to use it:** Use when a single 10-minute flight would not allow safe travel, inspection and landing. Prepare focus before departure; pay 26 PSP total instead of 18, and plan to land before the second turn ends. It cannot extend Displacement, Mind Bar or any other unqualified power.
+
+**Mechanics and qualifications:** Acquired 24 Eleint 1374 DR, C1-S17-RE-0009; XPH Extend Power adapted, following earlier failed S16 trials. Requires known Psionic Focus; declare before the compatible power check, expend the held focus, and add 8 PSP. Qualified whitelist: Psionic Fly only (PS 15; 18 + 8 = 26 PSP; failed check 13 PSP; natural 20 no lift). Fixed duration doubles from one to two turns. No stacking, instantaneous, concentration or permanent powers, no broader whitelist or Item Empower. Two actual monitored passes; no new PSP pool or level.
+
 ### Psionic development and knowledge boundaries
 
-Level progression and research acquisitions remain distinct. Qualified expanded abilities are available within their explicit scopes, not a new class/PP system. The learned Empower Power applies to Body Adjustment only until additional powers are specifically qualified. Native PHBR5 item Empower is distinct and not acquired; its minimum 10th-level prerequisite remains subject to hybrid adjudication. Psionic Revivify is acquired only in the RE0970 scope above. Extend Power application failed despite accepted design; it is not acquired. Longevity modifications, generalized planar/temporal travel, unrestricted transmutation and general creature storage are not acquired. The completed restoration trials do not establish automatic regeneration or unrestricted clinical efficacy.
+Level progression and research acquisitions remain distinct. Qualified expanded abilities are available within their explicit scopes, not a new class/PP system. The learned Empower Power applies to Body Adjustment only until additional powers are specifically qualified. Native PHBR5 item Empower is distinct and not acquired; its minimum 10th-level prerequisite remains subject to hybrid adjudication. Psionic Revivify is acquired only in the RE0970 scope above. Extend Power was acquired in Session 17 RE0009 after the earlier failed Session 16 trials; only Psionic Fly is qualified. No other duration extension or stacking authorized. Longevity modifications, generalized planar/temporal travel, unrestricted transmutation and general creature storage are not acquired. The completed restoration trials do not establish automatic regeneration or unrestricted clinical efficacy.
 
 <a id="magic"></a>
 ## 7. Magical equipment and Keeper systems
@@ -687,14 +944,14 @@ Recorded casting time 5. Each expended spell must be replenished individually by
 - Private isolated storage demiplane: 100 × 100 × 30 ft = 300,000 ft³, no recorded weight limit. Temporal stasis preserves physical, chemical and magical state; mental inventory awareness. Ordinary stored magical effects and processes are suspended.
 - Summon, dismiss, swap and exchange complete armor/weapon configurations without consuming attacks, movement, initiative or a psionic initiation. Retrieved items still require their normal action to use. Orientation may be controlled; materialize only in unoccupied space, without imparted kinetic energy. Storage requires possession or actual physical control. Under S14 RULE002, conscious directed transfer with direct contact suffices for a discrete nonliving object without first lifting or moving it; this does not authorize removing another person's worn equipment, attached architecture or arbitrary structures.
 - Mental recall, involuntary-removal protection, resistance to conventional destruction and blocked unauthorized access. Access can be interrupted by effects that explicitly prevent extradimensional travel; functioning in the encountered Undermountain magic-dead zone has not been tested. No ordinary planar entry or access for others. Closed, inactive nested extradimensional containers may be stored, but not opened inside.
-- **No general living-creature storage.** Thalanor retains his voluntary stasis exception; cannot act or observe while stored. Dedicated 1,000 ft³ animal-preservation zone holds the single crawler (C1-S14-UM-ATT-02-02), 20/20 HP, **docked and active**. Seven-day portable qualification; 4.5 REU/day docked or 0.84 Sink units/day portable; 3 lb cleared feed/day, 997 lb reserve and 1,464.8 mL measured secretion; 544 lifetime completed active days (77 prior +467 Session 16; C01-D04). Next feed/assessment 21 Eleint 12:46. Accrued 2.90625 REU since last cutoff not separately debited yet. No general living admission, unrestricted access or metabolism in inert stasis. The former viable troll arm and aliquots have been retired/destroyed; fixed preparations retained. Selected botanical exceptions remain separately qualified; no whole-troll or sapient admission.
+- **No general living-creature storage.** Thalanor retains his voluntary stasis exception; cannot act or observe while stored. Dedicated 1,000 ft³ animal-preservation zone holds the single crawler (C1-S14-UM-ATT-02-02), 20/20 HP, **suspended in qualified specific stasis** since 21 Eleint 13:05 (RE0002). Seven-day portable qualification; 4.5 REU/day docked or 0.84 Sink units/day portable while active; 3 lb cleared feed/day, 994 lb reserve and 1,464.8 mL measured secretion; 545 lifetime active days (77 prior +467 S16 +1 S17). Accrued 3.203125 REU settled once at RE0004, 21 Eleint 20:00; no continuing accrual, feeding or recall while suspended. No general living admission, unrestricted access or metabolism in inert stasis. The former viable troll arm and aliquots have been retired/destroyed; fixed preparations retained. Selected botanical exceptions remain separately qualified; no whole-troll or sapient admission.
 
 - S13-RULE-011: an already burning hooded lantern and its contents can be held upright in stasis; combustion pauses and resumes on retrieval. No fuel consumption, heat or smoke while stored. This does not establish persistent active operation inside the repository.
 - Reserved experimental equipment region 1,000 ft³; earlier bounded nonliving marker trials retained. Current isolated mobile active nonliving instrument region 5 × 4 × 3 ft = 60 ft³, with Compact Matrix and internal PPRM qualified. Selective stasis boundary and authorized specimen/three botanical species protocols remain distinct. No general active storage, human occupancy, autonomous access or unrestricted communication. Ordinary inert repository remains unchanged.
 
 ### Resonance Sink
 
-**ID:** S07-LUC-resonance-sink · personal artifact · **225.791833333/240 energy units**. CHECKPOINT-016 closing measured value; no active absorption/discharge. Existing Waterdeep cradle 6.6 REU per Sink unit in; 5.4 REU/unit out, subject to reserve/authorization. PPRM external supervised and internal personal-pool route accepted, using 4 PSP per Sink unit forward and 0.16 Sink per PSP reverse, one PSP per round reverse, 64% round-trip, qualified capacity/floor constraints. Separate external reserve path remains distinct; no simultaneous draw, internal reserve route or automatic recharge. No administrative recharge.
+**ID:** S07-LUC-resonance-sink · personal artifact · **223.351833333/240 energy units** last measured RE0061/LCP-001; target about 200. Later exact energy and active configuration not verified; no automatic absorption/discharge. Existing Waterdeep cradle 6.6 REU per Sink unit in; 5.4 REU/unit out, subject to reserve/authorization. PPRM external supervised and internal personal-pool route accepted, using 4 PSP per Sink unit forward and 0.16 Sink per PSP reverse, one PSP per round reverse, 64% round-trip, qualified capacity/floor constraints. Separate external reserve path remains distinct; no simultaneous draw, internal reserve route or automatic recharge. No administrative recharge. External projected interception from storage remains unqualified despite S17 reference-pulse/passive-light work; no automatic defense.
 
 | Feature | Qualified / recorded state |
 | --- | --- |
@@ -721,7 +978,7 @@ Measured yields are observations rather than a universal formula: Command 0.05, 
 
 ### Personal mundane equipment and allocations
 
-The baseline below preserves the earlier documented itemized character inventory (v1.19), as carried forward by v1.23, filtered to ordinary gear and personal issue. Current armor/weapon configurations and updated stocks above take precedence. Where a personal allocation is part of company stock, do **not** add it to the aggregate. Old recorded quantities are not fresh physical counts; actual consumption not individually reconciled is marked by this qualification.
+The baseline below preserves the earlier documented itemized character inventory (v1.19), as carried forward by v1.23 and v1.24, filtered to ordinary gear and personal issue. Current armor/weapon configurations and updated stocks above take precedence. Where a personal allocation is part of company stock, do **not** add it to the aggregate. Old recorded quantities are not fresh physical counts; actual consumption not individually reconciled is marked by this qualification.
 
 
 | Item | Recorded quantity | Recorded location / status | Qualification |
@@ -766,7 +1023,7 @@ The baseline below preserves the earlier documented itemized character inventory
 | Potion of extra-healing | 1 | Personal issue reference | S07 issue; reconcile with pool, not a fresh acquisition |
 | Edmund’s brass spyglass (4×) | 1 | Last recorded Signet | Loan/custody not title; subsequent location unconfirmed |
 | Silver eye key; book/eye/scales medallion | 1 each | Signet | Trust property; not ordinary personal wealth |
-| Ordinary flight/sheaf arrows | 160 last supported at LCP-001 | Quiver / Signet reserve | CHECKPOINT-016 exact personal ordinary count, subtype and split unconfirmed |
+| Ordinary flight/sheaf arrows | 56 sheaf / 60 flight (116 tracked) | Quiver / Signet reserve split unknown | Flight last supported; broader physical stock unverified |
 | Purpose-made blunt subdual arrows | 24 last confirmed | Personal allocation | Separate from ordinary arrows; GP0003 received and paid; verify current count |
 | Clean civilian clothing sets | 3 | Personal | Baseline: linen shirt, trousers, tunic, undergarments and socks; shoes and dressing gown/sleep clothing also recorded |
 | Wool-lined leather slippers | 1 | Personal | Previously acquired |
@@ -775,35 +1032,36 @@ The baseline below preserves the earlier documented itemized character inventory
 
 **Mount:** Personal light warhorse trained for combat, with saddle, bridle, saddlebags, grooming equipment and tether. All six mounts (Lucian's personal warhorse, four company riding horses and Tessa's company pony) were moved by lawful escorted road journey to Vane House and accepted into family stable care. GP0590 confirmed six spaces; closing custody confirmed. No new ownership, seventh mount or freight transfer. Name, individual stats, exact past boarding prepayment and further route decisions remain unverified.
 
-### Shared field supplies — current confirmed controls
+### Shared field supplies — supported current controls
 
 | Stock | Current amount / state |
 | --- | --- |
-| Company healing / extra-healing potions | 27 / 8; two newly recovered healing potions already included |
-| Prepared meals | 6,570: 2,190 breakfast, 2,190 lunch, 2,190 dinner; gar subset 217 historical, not separately recounted |
-| Pastries | 401 sweet / 391 savory |
+| Company healing / extra-healing potions | 27 / 8 last supported; emergency reserve; GP-CORR001 corrected prior potion use to actual Cure Light Wounds |
+| Prepared meals | 5,826; exact subtype and custody split unavailable (6,570 at S16 close) |
+| Pastries | 401 sweet / 391 savory at S16 close; later count unverified |
 | Raw gar | 0 lb last supported; prior exchange complete |
 | Covered company trays/containers | 61 prior trays +652 new accepted reusable containers; five borrowed trays previously returned |
 | Iron rations | 80 shared +21 individually issued =101 person-days total |
-| Drinking water | 387 gal shared +13 issued =400 US gal total |
+| Drinking water | 246.5 US gal; final shared/issued split unknown (400 total at S16 close) |
 | Company bath | Retained; water level not recounted |
 | Lantern fuel / oil | 238 minutes historical fuel estimate; 31 unopened flasks at close |
 | Restraints | 7 standard, 3 spellcaster sets last supported; no fresh count |
 | Reusable Identify pearl | 100 gp; part of company gemstone holding |
-| Crawler feed | 997 lb measured cleared reserve; 332 complete 3-lb rations +1 lb |
+| Crawler feed | 994 lb measured cleared reserve; 331 complete 3-lb rations +1 lb; suspended |
+| Greek fire | 8 flasks (12 purchased, 4 used); ignition required |
 | Other supplies | Holy water, bandages, torches, empty vials: exact current counts not established |
 
-#### Ammunition — actual receipt GP0003 and later combat debits
+#### Ammunition — Session 17 supported field lots
 
-| Holder | Ordinary arrows | Blunt subdual (GP0003 last confirmed) | Sling bullets |
-| --- | --- | --- | --- |
-| Lucian | Unknown (160 at LCP-001) | 24 | — |
-| Kaelen | 73 | 12 | — |
-| Aelar | 117 | 12 | — |
-| Tessa | 15 | 12 | 40 last supported |
-| Shared reserve | Current total unconfirmed (401 flight /386 sheaf at LCP-001) | 0 last supported | 100 last supported |
+| Holder | Ordinary field arrows | Blunt subdual / other ammunition |
+| --- | --- | --- |
+| Lucian | 56 sheaf +60 flight (flight last supported) | 24 blunt arrows last confirmed S16 GP0003; not a fresh count |
+| Kaelen | 117 at S17 LCP-001 | 12 blunt last confirmed S16 |
+| Aelar | 126 at S17 LCP-001 | 12 blunt last confirmed S16 |
+| Tessa | 121 at S17 LCP-001 | 12 blunt and 40 sling bullets last confirmed earlier |
+| Shared reserve | Final exact quantity/subtype unknown | Earlier 100 sling bullets and no shared blunt reserve are dated values |
 
-No pending blunt-arrow order; the 36-arrow order was received and paid. Ordinary ammo replenishment remains a preparation objective. Verify actual personal and shared stock, subtype and quiver splits before use; personal allocations are not additional shared stocks. Trust magical-arrow lots remain separate.
+The five unallocated arrows recovered after LCP-001 are separate; 12 later companion shots are documented but exact final individual allocations, subtypes, retrieval and broader reserve are unverified. Lucian's sheaf count is 54 +3 recovered −1 corrected roper shot = 56. The previous 36-blunt-arrow order was fulfilled in Session 16. No automatic distribution, refill, retrieval or additional arrow issue.
 
 #### Completed catering, camping and emergency supply orders
 
@@ -838,7 +1096,7 @@ Tessa's two fitted mundane dagger sheaths were accepted and remaining personal b
 | Earlier mundane salvage lots | Historical recoveries; old company/Trust arms and armor lots sold 21 Eleint (GP0913); no longer retained stock |
 | Trapped Wand of Wonder | Segregated inert hazardous custody. Three programmed discharges followed by destructive explosion if triggered; not a safe wand, ordinary charges not established |
 | Enchanted stone slab (C1-S14-UM-6F-SLAB-01) | Recovered whole by direct contact; returned to Signet stasis. Approx. 10 ft wide, slightly taller and about 1 ft thick. Strong aura; Identify failed; properties and mass unestablished |
-| Live carrion crawler (C1-S14-UM-ATT-02-02) | 20/20 HP; active docked habitat; 997 lb feed, 1,464.8 mL retained secretion |
+| Live carrion crawler (C1-S14-UM-ATT-02-02) | 20/20 HP; suspended since 21 Eleint; 994 lb feed, 1,464.8 mL retained secretion |
 | Retained dead crawler (C1-S14-UM-10B-CC01); partial worm (C1-S14-UM-10B-WORM-01) | Original 99 lb crawler tissue and 33 lb partial worm consumed as cleared feed during qualified work; no longer intact stock |
 | Five luminous fire beetle glands | Retained in separately labeled groups of two and three with adjacent tissue; five other glands and four carapaces sold |
 | Paralytic secretion | Separate legacy Tessa approx. 30 mL reservation; older exact provenance/empty-vial count unknown. Measured crawler secretion 1,464.8 mL and last-supported spider venom 7.1 mL retained separately; no potency equivalence or clinical qualification |
@@ -864,30 +1122,37 @@ All 95 ordinary sale candidates delivered 21 Eleint GP0913, including earlier mu
 
 No hazardous liquid used or ordinary sale inferred. Verify actual custody and source-specific mechanics before dependent use. Do not add the two healing potions again or infer eight additional ordinary healing potions from the separate extra-healing reserve.
 
+### Session 17 recovered property and expedition custody
+
+- The 2,510 gp appraised lair goods (ewer 900, pendant 700, pair of bracelets 900, bone box 10) are noncash, with title/lot details conditional. Five spears, eight arrows (three Lucian sheaf, five unallocated) and a broken human-made spearhead were recorded. Actual coins +61.91 gp and +0.26 gp are already in operating cash; no second credit or extra XP.
+- Hammer Hall cache GP0163-CACHE01: 801 gp equivalent (480 gp, 210 sp, three 100-gp garnets), restricted custody and unresolved title; not company liquid funds. Temporary shelter does not establish ownership.
+- Six new inert bugbear bodies remain segregated from earlier reserved bodies and excluded human remains; no qualified feed quantity inferred. Forty-seven original specimen IDs retained; later unnumbered archaeological records use source locators. No unverified discoveries or title grant.
+- Two existing water-walking rings and two 30-ft poles shared for safe scouting/shuttle. Twelve wax earplug pairs (eight accessible, four spare); not necessarily worn. Rope of Climbing, three ordinary 50-ft ropes at hoist, exterior belay deployed. Contaminated equipment isolated; cleaning not performed.
+
 <a id="finances"></a>
 ## 9. Finances and ownership
 
 | Account | Current gp equivalent | Restriction |
 | --- | ---: | --- |
-| Lucian traveling funds | 1,540.45 | Personal; 353 gp Session 16 gifts already paid |
+| Lucian traveling funds | 1,432.45 | Personal; 108 gp S17 gifts paid, earlier expenses retained |
 | Lucian Session 16 royalties held at Vane House | 41.00 | Separate custody; earlier claims/receipts not merged or double counted |
-| Lucian documented travel + new held royalties | 1,581.45 | Does not establish total family or historical held wealth |
-| Silver Vanguard currency | 95,944.12 | Actual cash |
+| Lucian documented travel + new held royalties | 1,473.45 | Does not establish total family or historical held wealth |
+| Silver Vanguard currency | 95,818.13 | Closing supported operating cash |
 | Company gemstones | 14,170.00 | Noncash, includes Identify pearl |
-| Company financial assets | 110,114.12 | Cash + gems |
+| Company financial assets | 109,988.13 | Cash + gems |
 | Company art/jewelry | 5,000.00 | Separate appraisal |
 | Company HQ acquisition cost | 7,900.00 | Separate real estate |
-| Financial assets + art + property cost | 123,014.12 | Not current market value or spendable cash |
+| Financial assets + art + property cost | 122,888.13 | Not current market value or spendable cash |
 | Company catering / camp balances | 0.00 / 0.00 | Accepted and paid |
 | Sealed Trust currency | 20,827.00 | C01-D02 corrects played 20,707 by one 120 gp historical receipt |
 | Trust earmarked / uncommitted | 10,671.87 / 10,155.13 | Against last-supported earmarks; not an expense |
-| Trust gemstones | 21,990.00 | Noncash |
-| Trust refined-metal appraisal | 50,287.9838865505 | 20 Eleint 1374 cutoff, retained stock |
-| Trust financial assets | 93,104.9838865505 | Corrected cash + gems + metals |
+| Trust gemstones | 22,430.00 | Last measured LCP-001, noncash |
+| Trust refined-metal appraisal | 52,671.8010740505 | Last verified LCP-001; later full valuation unknown |
+| Trust financial assets | 95,928.8010740505 | Last verified LCP-001; cash + gems + metals |
 | Trust jewelry | 7,700.00 | Separate restricted holdings |
 | Protected historical currency | 47.00 | Separate |
 | Refundable Serpentil advance | 600.00 | Separate |
-| Inclusive documented Trust appraisal | 101,451.9838865505 | Includes above separate holdings; not spendable cash |
+| Inclusive documented Trust appraisal | 104,275.8010740505 | Includes above separate holdings; not spendable cash |
 | Judicial evidence | 11 gp 5 sp 2 cp | Also separate 2,500 gp judicial allocation |
 | House Vane wealth | Unverified liquid balance | Separate |
 
@@ -898,7 +1163,7 @@ C1-S15-RULE-001 includes appraised gems and precious stones held as financial as
 ### Company and commercial continuity
 
 - Six initial Waterdeep commissions netted 9,700 gp. Headquarters purchased for 7,900 gp plus 120 gp conveyance; seven actual 400-gp personal distributions (including Thalanor, not Seraphine). Conventional repairs/fit-out 1,535 gp; 415 gp released from the original 1,950 gp earmark, not a refund. All already posted.
-- Year 1: 20 completed commissions, net 19,881 gp. Year 2: 27 completed, two returned incomplete, net 31,027 gp. The subsequent Vaul commission paid 2,700 gp total. Opening S16 company cash 55,770.04; S16 actual receipts and expenses tracked in A001. R24 five settled commissions earned 3,200 gp, two returned unpaid. Subsequent five independent advancement commissions paid 1,800 / 3,400 / 2,400 / 2,100 / 2,000 gp (11,700 gp total); distinct settlements and actual follow-up. Final sale and 1.55 gp daily living expense already posted GP0913/0914. Closing actual cash 95,944.12 gp; no new accepted commission.
+- Year 1: 20 completed commissions, net 19,881 gp. Year 2: 27 completed, two returned incomplete, net 31,027 gp. The subsequent Vaul commission paid 2,700 gp total. Opening S16 company cash 55,770.04; S16 actual receipts and expenses tracked in A001. R24 five settled commissions earned 3,200 gp, two returned unpaid. Subsequent five independent advancement commissions paid 1,800 / 3,400 / 2,400 / 2,100 / 2,000 gp (11,700 gp total); distinct settlements and actual follow-up. Final sale and 1.55 gp daily living expense already posted GP0913/0914. S16 closing actual cash 95,944.12 gp. S17 original net −188.16 gp, subsequent actual +61.91 and +0.26 gp = 95,818.13 gp; no duplicate posting. The separate 2,510 gp goods appraisal and restricted cache are not cash.
 - Headquarters is company property; Trust owns special fixtures. Written occupancy agreement 21 Kythorn 1372, 12 gp/month (144 gp/year). Seven quarters, library, laboratory, internal infirmary, warehouse/dispatch and gated courtyard; secure functions separated from ordinary visitors. Vane House sanctuary and greenhouse completed separately.
 - Silver Vanguard Works: four saleable baths and two saleable precision microscopes; sales and reserve management ongoing. Twenty accepted new microscopes from 22 attempts plus one successful rework of an older unit; two new failed attempts have unverified physical disposition. No extra product, sale, material refund or debit. Elara's reference unit separate.
 - Platinum retained from GP0226 onward (2.25 lb earlier sales valid). Mithral/adamantite strategic reserves; earlier earmarks superseded by actual research issues, including 28 lb mithral and 4 lb iron for fitted armor; see current stocks. No repeat debit or sale. Tessa authorized to seek additional ordinary wholesale buyers, no new sale presumed.
@@ -910,7 +1175,7 @@ Prior commission receipts, gifts, XP, Jade Jug barter and historical recovered c
 <a id="party"></a>
 ## 10. Party roster and companion reference
 
-The Silver Vanguard consists of Lucian and five permanent companions. Gender is taken from the authoritative identity sex field; Thalanor has no specified sex/gender. Companion ages other than Lucian are last recorded values, not inferred current ages. Thalanor is an independent allied guardian, present with the field company; Seraphine is a household ally, not a permanent company member, and intends to join the first expedition subject to household arrangements. All NPCs retain their own decisions and relationships. Interests listed here are public backgrounds, demonstrated activities and expressed scholarly/professional pursuits, not secret DM objectives or guarantees of their actions.
+The Silver Vanguard consists of Lucian and five permanent companions. Gender is taken from the authoritative identity sex field; Thalanor has no specified sex/gender. Companion ages other than Lucian are last recorded values, not inferred current ages. Thalanor is an independent allied guardian; Seraphine is a household ally, not a permanent company member. Both are actually present with the expedition at CHECKPOINT-017. All NPCs retain their own decisions and relationships. Interests listed here are public backgrounds, demonstrated activities and expressed scholarly/professional pursuits, not secret DM objectives or guarantees of their actions.
 
 
 | Character (ID) | Race | Gender | Class / level | Age / last recorded | Alignment | HP | Role |
@@ -922,19 +1187,19 @@ The Silver Vanguard consists of Lucian and five permanent companions. Gender is 
 | Kaelen Thornwood (NPC-004) | Half-elf | Male | Ranger 6 | 25 (last recorded) | NG | 60/60 | Wilderness scout, archer, tracking and security |
 | Aelar Moonweaver (NPC-005) | Moon elf | Male | Fighter 5 / Mage 5 | 128 (last recorded) | CG | 35/35 shared | Martial and arcane support; elven detection |
 | Thalanor (NPC-007) | Sentient bronze construct | Not specified (construct) | Keeper Guardian 9 | Awakened 1370 | LG | 72/72 | Independent expedition ally; engineer and guardian |
-| Seraphine Vane (NPC-006) | Human | Female | Mage 8 | 45 (last recorded) | NG | 32/32 last supported | Mother; senior scholar; prospective expedition ally |
+| Seraphine Vane (NPC-006) | Human | Female | Mage 8 | 45 (last recorded) | NG | 32/32 last supported | Mother; senior scholar; expedition ally |
 
 
-| Character | Current XP | Next level threshold | Remaining |
+| Character | Last-supported XP | Next level threshold | Remaining against supported XP |
 | --- | --- | --- | --- |
-| Lucian Vane | 84,950 | 125,000 | 40,050 |
-| Alisande Merrow | 40,492 | 55,000 | 14,508 |
-| Mira Ashford | 48,065 | 60,000 | 11,935 |
-| Tessa Underbough | 49,564 | 70,000 | 20,436 |
-| Kaelen Thornwood | 44,567 | 75,000 | 30,433 |
-| Aelar Moonweaver | 22,668 F / 22,665 M | 32,000 F / 40,000 M | 9,332 F / 17,335 M |
-| Thalanor | 145,400 | 250,000 | 104,600 |
-| Seraphine Vane | 98,595 | 135,000 | 36,405 |
+| Lucian Vane | 85,759 | 125,000 | 39,241 |
+| Alisande Merrow | 40,600 | 55,000 | 14,400 |
+| Mira Ashford | 48,173 | 60,000 | 11,827 |
+| Tessa Underbough | 49,672 | 70,000 | 20,328 |
+| Kaelen Thornwood | 44,675 | 75,000 | 30,325 |
+| Aelar Moonweaver | 22,721 F / 22,718 M | 32,000 F / 40,000 M | 9,279 F / 17,282 M |
+| Thalanor | 145,508 | 250,000 | 104,492 |
+| Seraphine Vane | 98,703 | 135,000 | 36,297 |
 
 | Character | Interests / observed pursuits | Birthday or anniversary |
 | --- | --- | --- |
@@ -948,13 +1213,13 @@ The Silver Vanguard consists of Lucian and five permanent companions. Gender is 
 | Seraphine Vane | Arcane research, planar studies, Keeper history, household wards, teaching | 6 Eleint |
 
 
-Current seven-member field group: **392/392 HP**; six permanent members **320/320**. Prospective eight-member expedition including Seraphine: **424/424**, seven biological travelers. Aelar shares one HP pool. These are C01-D01 corrected earned HP; played totals were 378/306/410 respectively. All eight registered characters total 556,966 XP; permanent six 312,971 XP. Session 16 gains across all tracks =83,011. Six actual class advancements: Alisande C6 GP0105, Aelar F5 GP0280, Tessa T7 GP0752, Kaelen R6 GP0753, Mira M6 GP0754, Aelar M5 GP0755. All completed training and XP already applied. No new training or advancement pending.
+Current eight-member expedition: **424/424 HP**, seven biological travelers. Seven including Thalanor without Seraphine = 392/392; permanent six = 320/320. Aelar shares one HP pool. These are C01-D01 corrected earned HP; played totals were 378/306/410 respectively. S16 totals were 556,966 XP across all tracks and 312,971 permanent. S17 supported totals are lower bounds: 558,529 across all tracks and 314,318 permanent; later companion allocations unknown. S16 gains across all tracks =83,011. Six actual class advancements: Alisande C6 GP0105, Aelar F5 GP0280, Tessa T7 GP0752, Kaelen R6 GP0753, Mira M6 GP0754, Aelar M5 GP0755. All completed training and XP already applied. No new training or advancement pending.
 
 C01-D01: inherited maximum earned Hit Dice plus applicable CON, existing multiclass half rounded down. Alisande's +9 was correct; Aelar F5 recorded +1 instead of +5 and M5 +1 instead of +2; Tessa +6 instead of +7; Kaelen +5 instead of +10; Mira +1 instead of +4. Corrected current maximum and full HP exactly once (+14 total). Historical rolls and combat unchanged; no new healing, XP or administrative time.
 
 ### Party ability scores and base THAC0
 
-Scores are the authoritative v1.23 ability scores; all six S16 class-track advancements applied; no speculative modifiers or unconfirmed equipment changes applied.
+Scores are the retained authoritative ability scores (v1.24; unchanged from v1.23); all six S16 class-track advancements applied; no speculative modifiers or unconfirmed equipment changes applied.
 
 
 | Name | STR | DEX | CON | INT | WIS | CHA | Base THAC0 |
@@ -973,7 +1238,7 @@ Scores are the authoritative v1.23 ability scores; all six S16 class-track advan
 
 **Alisande Merrow — C6.** Completed seven-day qualifying training; 54 HP, spell capacity 5/5/3 and one unallocated NWP. Base THAC0 18; saves 9/13/12/15/14 (base). Compassionate and pragmatic; trained in the temple of Lathander after witnessing traveling priests' relief work. Healer, spiritual support and armed protector. Last-supported full plate +1, medium shield +2, Warhammer +2, Ring of Free Action and Periapt of Health; available defensive/offensive shield AC −4/−3. Effective warhammer THAC0 16 (melee/thrown). She knows Lucian from community, temple and militia activities. She established Hearthwell Clinic, independently staffed by healer Ilyne Marris and attendant Perrin Holt. Her decisions about care and divine magic remain hers.
 
-**Mira Ashford — M6.** Completed actual training; corrected HP 24/24, base THAC0 19, rested spell capacity 4/2/2. Bookbinder's daughter, former apprentice of Delfen Yellowknife; methodical investigator of unfamiliar magic. Bracers of Defense AC 4, Ring of Protection +2, Cloak of Protection +2, Wand of Magic Missiles, Staff of Striking, dagger +1. Last-supported armor AC 0 with the established combination, subject to actual worn equipment; Horned Ring newly received but not confirmed worn. Staff of Striking recorded THAC0 16. Learned Slow in GP0092; did not learn Dispel Magic during Session 13. Can use the approved Identify ritual with her spellbook and company pearl. Access to selected Vane library books by permission, not blanket access to Keeper secrets.
+**Mira Ashford — M6.** Completed actual training; corrected HP 24/24, base THAC0 19, rested spell capacity 4/2/2. Bookbinder's daughter, former apprentice of Delfen Yellowknife; methodical investigator of unfamiliar magic. Bracers of Defense AC 4, Ring of Protection +2, Cloak of Protection +2, Wand of Magic Missiles (44/48 at CHECKPOINT-017), Staff of Striking, dagger +1. Last-supported armor AC 0 with the established combination, subject to actual worn equipment; Horned Ring newly received but not confirmed worn. Staff of Striking recorded THAC0 16. Learned Slow in GP0092; did not learn Dispel Magic during Session 13. Can use the approved Identify ritual with her spellbook and company pearl. Access to selected Vane library books by permission, not blanket access to Keeper secrets.
 
 **Tessa Underbough — T7.** Completed actual training; corrected HP 49/49, base THAC0 17. Former courier from Daggerford's Caravan Quarter; the thief class represents professional scouting skills, not criminal allegiance. Shortsword +2, Shortbow +1, Bracers of Defense AC 4, Ring of Protection +2, Cloak and Boots of Elvenkind, Ring of Mind Shielding, Bag of Holding II, Rope of Climbing; no assumption of extra ring slots or AC stacking. Recorded baseline AC −2 without shield. Effective THAC0 15 shortsword, 14 shortbow (CHAR v1.23). Backstab ×3 when genuinely qualifying (+4 attack); multiply weapon base damage, then add STR and magical bonuses under the recorded rule. She handles trap/lock checks, practical business contacts, mapping and inventories. The ordinary mail offered to the orc in S13 was not awarded to Tessa. S14: she accepted the company-owned amber-glowing dagger +1 (C1-S14-UM05-ITEM-01), radiance 5 ft; sheath for concealment, no switch. Her previous mundane dagger remains available.
 
@@ -996,7 +1261,7 @@ Magical cloak/boot benefits and situational modifiers are separate; percentages 
 
 **Aelar Moonweaver — F5/M5.** Completed F5 training 5 Marpenoth 1373 and M5 training 27 Eleasis 1374; played shared HP 30, corrected to 35/35 by C01-D01. Base THAC0 16; rested spell capacity 4/2/1. Learned Slow from Mira; no automatic memorization. Best-class saves apply. Current weapon THAC0 below reflects the one-point base improvement. Moon elf from the Ardeep Forest area; practiced both swordsmanship and magic, with interest in elven history and verse. Longsword +2 (THAC0 11), Elven longbow +1 (THAC0 12), Bracers of Defense AC 3, Ring of Protection +1, Ring of Feather Falling, Cloak of Protection +1. Recorded AC −3 without shield; −4 single-weapon style when applicable. XP divided between classes, HP shared; best class saves, nonadditive progression. Elf detection: passive concealed door within 10 ft 1/6, deliberate secret door 1–2/6; use specific concealed-door search rules separately. Arcane casting subject to armor restrictions. Did not learn Knock at the Waterdeep study attempt. S14: accepted company-owned dagger +2 (C1-S14-UM-H-DAGGER-01) as preferred backup; previous mundane dagger retained. Supports Tessa's conventional searches and ritual identification when he knows the spell and has his book. Scholarly introductions and martial practice brought him to House Vane.
 
-**Thalanor — G9.** Independent sentient bronze Keeper Guardian, teacher, engineer, trusted friend and accepted member of Lucian's family. Awakened 20 Mirtul 1370 DR, 12:35. Max HP 8 per level, warrior saves, wizard XP progression. Natural AC 2; shield configuration AC −1; Guardian Barrier with shield AC −3. Longsword +1 THAC0 9, reinforced bronze fist THAC0 10, Guardian Bolt THAC0 13. Actual shield use depends on declared equipment; no presumed automatic stance. Has established archival access and qualified engineering knowledge, not unlimited authority over every ancient mechanism. Noninvasive material/design evaluation authorized; invasive alterations require his consent. Reversible structural reinforcement, diagnostic, focus, distribution, collection, sensing and maintenance modules qualified with consent. External calculation assistance qualified; internal cognitive modification not approved. No new permanent combat ability, HP, AC, stat or battery capacity. Voluntary participation only; no food or water requirement as a construct.
+**Thalanor — G9.** Independent sentient bronze Keeper Guardian, teacher, engineer, trusted friend and accepted member of Lucian's family. Awakened 20 Mirtul 1370 DR, 12:35. Max HP 8 per level, warrior saves, wizard XP progression. Natural AC 2; shield configuration AC −1 (−2 with qualified Ring of Protection +1); Guardian Barrier with shield AC −3 (−4 with qualified ring). Ring compatibility demonstrated RE0010; +1 applicable saves, actual wear unverified. Longsword +1 THAC0 9, reinforced bronze fist THAC0 10, Guardian Bolt THAC0 13. Actual shield use depends on declared equipment; no presumed automatic stance. Has established archival access and qualified engineering knowledge, not unlimited authority over every ancient mechanism. Noninvasive material/design evaluation authorized; invasive alterations require his consent. Reversible structural reinforcement, diagnostic, focus, distribution, collection, sensing and maintenance modules qualified with consent. External calculation assistance qualified; internal cognitive modification not approved. No new permanent combat ability, HP, AC, stat or battery capacity. Voluntary participation only; no food or water requirement as a construct.
 
 
 | Thalanor ability | Recorded daily uses / limits | Effect |
@@ -1013,18 +1278,18 @@ Magical cloak/boot benefits and situational modifiers are separate; percentages 
 
 GP0229 enumerated historical availability at LCP-001; exact current uses not reconfirmed: Detect Invisibility 3/3, Dispel Magic 2/2, Guardian Bolt 3/3, Guardian Barrier 2/2, Hold Intruder 1/1 and Self-Repair 1/1. Earlier S14 Self-Repair use is historical. Activated abilities replace physical attacks for that round. Repair packets: standard 2d8 HP, 1 h/tools; advanced 4d8 HP, 2 h/tools. Core destruction needs specialized reconstruction, not ordinary resurrection. His practical structural Investigation uses the same conditional +6/+8 training rules as Lucian.
 
-**Seraphine Vane — M8.** Lucian's mother; experienced adventuring scholar, arcane researcher and teacher, resides at Vane House. Bracers of Defense AC 5, Ring of Protection +1, Cloak of Protection +2, Ring of Feather Falling, quarterstaff +2, dagger +2, Wand of Paralyzation and Heward's Handy Haversack are last-supported equipment. She intends to join the first expedition after arranging household responsibilities; no arrival or spell preparation assumed. She leads household research, teaches and collaborates on qualified magical design. Her active spell preparation and private inventory are not inferred from the old baseline.
+**Seraphine Vane — M8.** Lucian's mother; experienced adventuring scholar, arcane researcher and teacher, resides at Vane House. Bracers of Defense AC 5, Ring of Protection +1, Cloak of Protection +2, Ring of Feather Falling, quarterstaff +2, dagger +2, Wand of Paralyzation and Heward's Handy Haversack are last-supported equipment. She joined the expedition and is present at CHECKPOINT-017; her exact remaining preparations and worn equipment remain unverified. She leads household research, teaches and collaborates on qualified magical design. Her active spell preparation and private inventory are not inferred from the old baseline.
 
 ### Spell capacities and historical preparation reference
 
-| Caster | Rested L1/L2/L3 capacity | Actual current preparation / remaining slots |
+| Caster | Rested L1/L2/L3 capacity | Actual current preparation / remaining slots (not fully recovered) |
 | --- | --- | --- |
 | Alisande (C6) | 5/5/3 | Not enumerated at closing |
 | Mira (M6) | 4/2/2 | Not enumerated at closing |
 | Aelar (F5/M5) | 4/2/1 | Slow learned, current memorization unconfirmed |
 | Seraphine (M8) | Consult her actual selection | Private and not enumerated |
 
-GP0229 historical mid-session preparation (not ready-spell inventory at CHECKPOINT-016): Alisande Cure Light Wounds ×5; Hold Person ×2, Silence 15-ft Radius, Slow Poison, Aid; Remove Paralysis, Remove Curse. Mira Shield, Magic Missile ×2, Feather Fall; Web, Mirror Image; Slow. Aelar Shield, Magic Missile, Feather Fall; Web, Mirror Image. Subsequent independent adventures, training and actual casting occurred. Do not reset preparations, remaining spells or guardian uses from this dated list or rested capacity. Verify actual current selection and charges before dependent use. One-minute Identify ritual does not spend a prepared slot or consume the pearl under RULE008.
+GP0229 historical mid-session preparation (not ready-spell inventory at CHECKPOINT-017): Alisande Cure Light Wounds ×5; Hold Person ×2, Silence 15-ft Radius, Slow Poison, Aid; Remove Paralysis, Remove Curse. Mira Shield, Magic Missile ×2, Feather Fall; Web, Mirror Image; Slow. Aelar Shield, Magic Missile, Feather Fall; Web, Mirror Image. Subsequent independent adventures, training and actual casting occurred. Do not reset preparations, remaining spells or guardian uses from this dated list or rested capacity. Verify actual current selection and charges before dependent use. One-minute Identify ritual does not spend a prepared slot or consume the pearl under RULE008.
 
 Unallocated proficiency selections remain for the relevant companions to make through established progression; no automatic proficiency grant beyond earned capacity.
 
@@ -1050,14 +1315,11 @@ Lucian turned 19 on 12 Mirtul 1371. His joint celebration with Thalanor occurred
 
 | Date (1374 DR unless noted) | Event |
 | --- | --- |
-| 21 Eleint 12:46 | Crawler ration and assessment, pending |
-| 21 Eleint 15:49 | Next independent world review, pending |
-| 21 Eleint 20:00 | Next industrial cutoff, pending; accrued crawler energy not charged yet |
-| Next actual opportunity | Belated gift for Seraphine (6 Eleint birthday; no presentation recorded); no invented past purchase |
-| 30 Eleint | Jannaxil tenday follow-up, earlier 10/20 Eleint receipt unconfirmed |
-| Highharvestide, following 30 Eleint | Established holiday; catch-up reminder needed; 7/2/day-of reminders remain due |
-| 28 Marpenoth | Alisande birthday |
-| 13 Uktar | Korbus quarterly statement/royalties subject to actual receipts |
+| 7 Uktar 20:00 | Next industrial cutoff, not performed |
+| 7 Uktar 21:49 | Next independent-world review, future only |
+| 10 Uktar | Jannaxil tenday report, not received |
+| 11 / 13 Uktar | Korbus reminder / quarterly statement; actual receipts not assumed |
+| Next appropriate opportunity | Alisande proper purchased birthday gift; supplementary keepsake already accepted |
 | 15 Nightal | Tessa birthday |
 | 9 Hammer 1375 | Gareth birthday |
 | Midwinter 1375 | Established observance |
@@ -1069,11 +1331,11 @@ Lucian turned 19 on 12 Mirtul 1371. His joint celebration with Thalanor occurred
 | 13 Mirtul 1375 | Korbus quarterly statement |
 | 21 Kythorn / 4 Flamerule 1375 | Mira / Kaelen birthdays |
 
-Reminders 14, 7, 2 days and day-of. C1-S16-RULE-002 authorizes appropriate ordinary gift preparation and safe permitted travel; personal presentation, actual expense and recipient agency remain required. Seraphine's 7-day and 2-day reminders actually delivered GP0769/0784; household observed birthday GP0800, but Lucian's gift not purchased/presented. Offer belated presentation during actual authorized gameplay; do not backdate. Highharvestide 14-day threshold passed, catch-up at next actual opportunity, no fabricated notice or purchase. Jannaxil ordinary reports on 10/20/30; Korbus quarterly 13 Eleasis/Uktar/Alturiak/Mirtul (actual payment 13 Hammer in S16 did not change schedule). No undelivered prepaid gift established.
+Reminders 14, 7, 2 days and day-of. C1-S17-RULE-006 extends S16 gift practice to annual advance preparation and actual physical stock checks before extended departures. Actual costs, personal presentations and recipient agency remain required. Seraphine's belated pendant (14 gp) presented 21 Eleint; eleven Highharvestide gifts (94 gp) purchased and presented. These 108 gp were already paid privately. Alisande accepted a supplementary keepsake; a proper purchased gift remains outstanding. No backdating, duplicate gift or payment. Crawler feed is suspended until qualified recall; no missed ration. Earlier remote deadlines and deliveries lacking authenticated outcomes remain conditional.
 
 ### Lucian's private gift history — previously purchased gifts delivered
 
-**Zero undelivered prepaid gifts remain.** The first 27 gifts below (216 gp historical cost) were actually delivered during Year 1; no repurchase or further debit. The table preserves prior occasion and gift descriptions as historical provenance, not new inventory.
+**At the earlier documented gift settlement, zero undelivered prepaid gifts remained.** The first 27 gifts below (216 gp historical cost) were actually delivered during Year 1; no repurchase or further debit. The table preserves prior occasion and gift descriptions as historical provenance, not new inventory.
 
 | Recipient | Original occasion | Delivered gift | Prior cost (gp) |
 | --- | --- | --- | --- |
@@ -1150,6 +1412,26 @@ The authoritative CHAR v1.23 retains 35 actual individual delivery records and 1
 | Mira | 21 Kythorn 1374 DR | fine adjustable mechanical drawing pantograph in fitted case | 18 |
 | Kaelen | 4 Flamerule 1374 DR | weather-resistant illustrated field folio of local animal spoor and tracks | 12 |
 
+### Session 17 documented gift presentations
+
+| Recipient | Occasion | Gift | Paid cost (gp) |
+| --- | --- | --- | ---: |
+| Seraphine | 21 Eleint (belated 6 Eleint birthday) | Silver moonstone pendant with engraved leaf motif | 14 |
+| Edmund | Highharvestide 1374 | Leather-lined document chest | 12 |
+| Maerwen | Highharvestide 1374 | Copper kitchen molds | 7 |
+| Gareth | Highharvestide 1374 | Woven wool scarf | 8 |
+| Seraphine | Highharvestide 1374 | Hand-painted lunar ceramic cups | 8 |
+| Elara | Highharvestide 1374 | Botanical dyes folio | 12 |
+| Alisande | Highharvestide 1374 | Brass clinic handbell | 7 |
+| Mira | Highharvestide 1374 | Ceramic pigment mixing palette | 6 |
+| Tessa | Highharvestide 1374 | Folding brass measuring rule | 8 |
+| Kaelen | Highharvestide 1374 | Waxed canvas gaiters | 8 |
+| Aelar | Highharvestide 1374 | Silver-inlaid carved quill holder | 9 |
+| Thalanor | Highharvestide 1374 | Labeled comparative timber sample collection | 9 |
+| Alisande | 28 Marpenoth | Handwritten Highstar Lake sunrise keepsake with dedication | No cash debit |
+
+GP0002/0007/0024/0141 and recorded presentation history; total paid 108 gp, already deducted from Lucian's purse. No duplicate debit or future gift inventory. Alisande's proper purchased birthday gift remains outstanding despite the accepted supplementary keepsake.
+
 <a id="research"></a>
 ## 12. Research, accomplishments and ongoing objectives
 
@@ -1161,7 +1443,7 @@ The following is a personal research and custodial overview, not a new manufactu
 | --- | --- | --- |
 | Ancient languages / structural engineering | Ancient Elvish and Netherese reading; practical diagnostics, shoring, precision work | Difficult texts need check/study; no general engineering NWP |
 | Keeper heritage | Custodian title, preservation lineage and Signet | First Vane identity, affiliations and provenance unresolved |
-| Psionic artificer | 46 entries, including bounded Psionic Revivify acquired RE0970 | No demonstrated clinical revival, automatic regeneration, unrestricted transmutation, temporal or independent physical planar transit; Extend Power failed |
+| Psionic artificer | 47 entries; bounded Revivify RE0970 and Fly-only Extend Power RE0009 | No demonstrated clinical revival, automatic regeneration, unrestricted transmutation or independent physical planar/temporal transit |
 | Signet active region | 60 ft³ isolated nonliving mobile laboratory; selective stasis, Compact Matrix, internal personal PPRM | No general active or occupied storage |
 | Energy systems | External and internal personal PPRM, rate-limited WES sources; isolated ARTA-IV reference-side operating envelope; common meter/closed loop | No universal negation, bulk unrestricted draw or internal reserve pathway |
 | RA01 / RA03 | Qualified reference fabrication and selective stasis protocols | Specific accepted scope only |
@@ -1173,15 +1455,59 @@ The following is a personal research and custodial overview, not a new manufactu
 | Thalanor upgrades | Voluntary reversible reinforcement, conduit, distribution, collection, sensing and maintenance; external calculation aid | No permanent stat/HP/AC or internal cognitive change |
 | White Thorn / Vaul | Preserved lawful custody evidence and authorized working copies; local survey closure | Title, accession, authenticated wider provenance and global datum unresolved |
 | Biology | Controlled tissue perfusion and clinical digit/forearm restoration; viable troll arm/aliquots retired, fixed preparations retained | No whole-troll storage, generalized organ recovery, longevity or proven clinical Revivify |
-| Crawler | Single active docked habitat; 997 lb cleared measured feed, 1,464.8 mL secretion, 20/20 HP; 544 lifetime active days | Seven-day portable envelope, energy/feed accounting; no generalized animal storage |
+| Crawler | Suspended specific stasis; 994 lb cleared measured feed, 1,464.8 mL secretion, 20/20 HP; 545 lifetime active days | Seven-day portable envelope while active; accrued 3.203125 REU settled; no generalized animal storage |
 | Toxin / botany | Ex vivo toxin tests, three active botanical species and earlier sensory studies | No systemic poison immunity; clinical scope specific |
 | Crystal / gem work | Expanded gem reference catalogue, isolated anneal and precision qualification; 39 previously qualified assemblies (6 reference, 9 precision, 24 industrial); subsequent exact issue/stock count conditional | 18 experimental coupons separate; not all candidates graded or valuable |
 | Keeper facilities | 22 eligible sites; separate personnel/freight and restricted-zone security | WME-03 excluded; 80% source reserve floors and authorizations |
 | Slab 6F / trapped Wand of Wonder | Preserved in isolated custody; failed Identify slab; trapped wand hazardous | Properties/title unresolved; no automatic safe charges |
 
-### Restricted industrial reference — latest actual cutoff
+### Restricted industrial reference — Session 17 latest supported measurements
 
-20 Eleint 1374 DR, 20:00 (C1-S16-RE-1015; final R40/R34 controller state). Next 21 Eleint 20:00 not yet executed. These are authorized technical readouts, not fresh personal inspection or unrestricted disclosure. Absolute values, not additional production.
+Last full measurement: 4 Uktar 1374 DR, 20:00 (RE0094). Subsequent 5/6 Uktar reports contain only extraction and qualified aggregate totals; the next 7 Uktar 20:00 cutoff is unperformed. No final ready-stock or valuation extrapolation.
+
+| Measure | 45 complete original cutoffs | Later partial reports | Supported combined report |
+| --- | ---: | ---: | ---: |
+| Cutoffs | 45 | 2 | 47 reported; 45 complete |
+| Extraction lb | 64,476 | 2,730 | 67,206 |
+| Qualified aggregate lb | 20,154 | 1,004 | 21,158 |
+| Freight lb | 61,721 | Unknown | Unknown |
+| Ordinary processing feed lb | 56,363 | Unknown | Unknown |
+| Refined concentrate lb | 4,380 | Unknown | Unknown |
+| Bus energy REU | 2,997.1082 | Unknown | Unknown |
+
+Original gains: Fe 1,911.468750 lb, Cu 680.234375, Ag 24.781250, Au 9.328125, Pt 0.703125, mithral 1.906250, adamantite 1.046875; electrum 0. These are measured interval gains, not new free stock. Last verified Trust appraisal 52,671.8010740505 gp refined metals and 22,430 gp gems at LCP-001. Verify exact stock before dependent engineering. No synthetic measurement or automatic cash receipt.
+
+#### Latest complete stock vector (RE0094; 4 Uktar 20:00)
+
+| Staged / processing inventory | lb |
+| --- | ---: |
+| WME-01 / WME-02 / WMP-local staged | 2,500 / 1,800 / 0 |
+| Total staged | 4,300 |
+| Imported raw buffer | 0.796073934 |
+| Separate concentrate buffer | 0.376715123 |
+| Dedicated queues | 0 / 0 / 0 |
+| Gem rough queue | 10 |
+| Segregated processing waste | 1,393,421.156250 |
+| Sorted solids | 126,546 |
+| Qualified aggregate | 319,259 |
+| Gem host/reject matrix | 4,197.90000000 |
+
+| Refined ready stock | WMP lb | WFD lb (older measured) | Combined lb |
+| --- | ---: | ---: | ---: |
+| Iron | 43,107.140625000 | 198 | 43,305.140625000 |
+| Copper | 16,947.732552811 | 76.171875 | 17,023.904427811 |
+| Silver | 589.247345579 | 5.25 | 594.497345579 |
+| Gold | 206.620430145 | 1.375 | 207.995430145 |
+| Platinum | 16.296875 | 0 | 16.296875 |
+| Mithral | 26.859375 | 6.25 | 33.109375 |
+| Adamantite | 20.687500 | 3.75 | 24.437500 |
+| Electrum | 0 | 0 | 0 |
+
+The WMP vector is the 4 Uktar measurement; WFD is the separate older retained reference, not a fresh WFD census. The combined column is arithmetic, not further production. Later 5/6 Uktar full ready-stock balances are unknown. Source: RE R57 current view and original RE0094.
+
+### Historical industrial baseline — Session 16 (not current stock)
+
+20 Eleint 1374 DR, 20:00 (C1-S16-RE-1015; final R40/R34 controller state). At that historical checkpoint the next 21 Eleint cutoff was pending; RE0004 subsequently settled the actual 3.203125 REU crawler accrual. Values below are dated baseline readouts, not current quantities or additional production.
 
 | Quantity | Recorded lb |
 | --- | ---: |
@@ -1220,7 +1546,7 @@ Combined values from final original stock array; WFD component is last-supported
 | Waterdeep | 240 / 240 | 60 isolated |
 | Vane | 180 last supported | No fresh reading |
 
-Freight ≤500 lb on qualified routes; 6.1 REU/cycle, ordinary processing 0.020 REU/lb, refining 0.120, dedicated mineral 0.030, reclamation 0.013. Ordinary backlog nearly exhausted; feed constrained by actual available stock. No post-cutoff extrapolation. Pending 2.90625 REU crawler docked accrual at freeze not yet settled. 469 actual Session 16 daily cutoffs; aggregate measured extraction 681,230 lb, freight 652,625 lb, ordinary feed 658,553 lb, refined 51,383 lb, aggregate 212,024 lb, bus 35,943.1762 REU. These interval totals are historical, not additional stock or current expenditure.
+Freight ≤500 lb on qualified routes; 6.1 REU/cycle, ordinary processing 0.020 REU/lb, refining 0.120, dedicated mineral 0.030, reclamation 0.013. Ordinary backlog nearly exhausted; feed constrained by actual available stock. No post-cutoff extrapolation. Historical S16 pending 2.90625 REU was superseded by actual S17 accrual through suspension and settlement (RE0004); no duplicate debit. 469 actual Session 16 daily cutoffs; aggregate measured extraction 681,230 lb, freight 652,625 lb, ordinary feed 658,553 lb, refined 51,383 lb, aggregate 212,024 lb, bus 35,943.1762 REU. These interval totals are historical, not additional stock or current expenditure.
 
 ### Remaining objectives and standing research
 
@@ -1228,7 +1554,7 @@ Freight ≤500 lb on qualified routes; 6.1 REU/cycle, ordinary processing 0.020 
 
 | ID / objective | Progress | Current direction |
 | --- | --- | --- |
-| 50 — Metapsionic development | 75% | Lucian free time: native item Empower (prerequisite remains), additional metapsionics; Extend Power application failed; distinct from acquired Empower Power |
+| 50 — Metapsionic development | 75% | Lucian free time: native item Empower (prerequisite remains), additional metapsionics; Extend Power qualified only for Fly; additional whitelist work remains distinct from Empower Power |
 | 45 — Adaptive homeostasis, longevity and Revivify | 75% | Lucian free time: qualified Revivify acquired; clinical reliability and longitudinal longevity remain open; homeostasis/restoration acquired |
 | 48 — Advanced transportation | 75% | Lucian free time: physical planar and temporal development; Teleport Other, flight, navigation, Astral Projection acquired |
 | 61 — Technical documentation | 75% | Independent scholarship, family heritage and authenticated provenance; Lucian assists |
@@ -1239,10 +1565,10 @@ Canonical R-VI-03 independent planar transit 50%; R-VI-08 technical documentatio
 
 ### Current expedition objectives
 
-- High Moor/Halls of the Hammer selected, subject to actual reconnaissance, route, travel mode, source map and encounter verification. All five advancement commissions paid, thirteen associated lairs searched and four later trainings completed. No expedition departure or explored topology yet; no further giant pursuit.
-- Replenish ammunition, charge Sink through qualified means, decide crawler care or qualify longer than seven days portable operation, and choose transport. Six mounts now at Vane House. Catering, camp, emergency kits, sheaths and revised HQ security accepted. Seraphine's availability subject to independent responsibilities.
-- Pursue lawful artifact identification and disposition; Curst treatment pending, trapped Wand of Wonder and unidentified slab remain isolated. White Thorn title/provenance and authenticated documents pending. No broad inference of safe charges or new discoveries.
-- Continue independent operations, family/companion scholarship and authorized custodial work; preserve research and calendar obligations. Seraphine's missed birthday and Highharvestide preparation require actual future gameplay. No task performed during administration.
+- Sinkhole Area 33: both ropers alive, ceiling damage 30 and southern untouched. Recover or explicitly resolve the missing tactical HP/context before dependent combat, after administrative release and player authorization. No new action presumed.
+- Halls of the Hammer: retain actual explored route; Area 34, Foundry and Black Lake not explored. Verify consequential geometry from the original interior grid, not zone grid. Deferred crossings, obstructed stairs, troll location, contaminated equipment and deployed ropes remain conditional.
+- NT049: recovered northern itinerary clue remains unresolved; investigate when appropriate without assuming destination, identities or dates. Hark reconnaissance deferred. Preserve lawful artifact identification, restricted cache title, earlier White Thorn and unidentified slab obligations.
+- Continue eligible research and household/company objectives only with future authorized time; external Sink interception and curse-specific restoration remain unqualified. Preserve Alisande gift and Jannaxil/Korbus deadlines. Six mounts remain at Vane House; crawler suspended. No administrative action advances these objectives.
 
 <a id="rules"></a>
 ## 13. Standing rules and reconciliation
@@ -1282,29 +1608,44 @@ Canonical R-VI-03 independent planar transit 50%; R-VI-08 technical documentatio
 - Established AD&D 2E power-score psionics with authorized individually adapted XPH expansions. No additional pool, automatic learning or wholesale edition conversion. No material source ambiguity resolved by guessing.
 - Session 16 closed; all sixteen substantive owner applications and both successor YAMLs validated in binding Session 16 C01 R01. D01 corrected companion HP; D02 corrected omitted 120 gp Trust receipt. Working overlay takes precedence, durable owner updates deferred to next normal application. Other D03–D11 annotations preserve original evidence and qualifications. No new YAML or recursive registry merge.
 
-| Issue | Current disposition |
+### Session 17 standing rules and reconciliation
+
+- RULE001: ordinary Cure Disease/Remove Curse lycanthropy-specific requirements (caster 12+, applicable three-day infection window or actual animal form); PHB vs DMG/MM save discrepancy requires source verification before treatment. Cell Adjustment does not cure magical disease. No new psionic curse cure.
+- RULE002: emergency healing potion reserve; use actual prepared spells or ordinary care for routine recipients. GP-CORR001 already corrected a potion debit to one actual Cure Light Wounds slot and 2 HP healed.
+- RULE003: 2 × movement allowance per normal ten-hour day; good qualifying road 0.5 points/mile, Tessa MV6 sets nominal party road pace 24 miles/day; actual terrain/delays govern. No encumbrance or retroactive route rewrite.
+- RULE004/005: safe water-walking shuttle and moorland scouting with shared rings and sounding poles; actual slots, custody, footing and exceptional hazards govern.
+- RULE006: annual gift preparation and physical predeparture check; 14/7/2/day-of reminders, actual cost and consent.
+- RULE007: matched-bow point blank 2 × (arrow die + mastery + Strength) + magic once. RULE008: outer grids are location references only; original Hammer Hall interior grid 10 ft/square. Verify consequential geometry; complete visible room descriptions. Moving archery half movement/full three attacks, full movement/half rate. Greek fire needs ignition (2d6 first burning round, 1d6 second). Ring of Truth reminder before unreliable-witness questions, not automatic activation.
+- Stage 0 original package released for supported application by Session 17 C01-D01; Stage 8 incomplete at C01 R01 (four of sixteen confirmed). No Session 18 initialization or gameplay authorization. Current authoritative owner YAMLs accepted subject to C01 overlays; old release labels are historical. No separate Lucian PDF.
+
+| Issue | Current supported disposition |
 | --- | --- |
-| HP / progression | Lucian 98 unchanged; Mira 24, Tessa 49, Kaelen 60, Aelar 35 corrected; 320 permanent /392 field /424 all. XP already applied. |
-| Personal resources | 98/98 PSP, 20/20 reserve, Sink 225.791833333/240, Threshold 3/3, arcane buffer 1/1. Conditional gear, spells, charges, ammo and focus; no reset. |
-| Inventory / custody | Current absolute quantities supersede earlier dated values. Actual delivered orders paid. Earlier unverified counts/title remain qualified. |
-| Finance | Company 95,944.12 cash; Trust 20,827 corrected cash; no repeated posting, appraisal as cash or personal proceeds. |
-| Research | 46 learned entries; 28/30 and 67/73 bounded completions; six named tracks open. Revivify acquired within limited scope. |
-| Crawler | 544 lifetime =77 prior +467 Session 16 active days; no duplicate feed or energy correction. |
-| Current objectives | Expedition preparations and future obligations only; no new action or travel. |
-| Release | Reconciliation complete; Session 17 ready for separately authorized initialization, not initialized. |
+| Progression | Lucian 85,759 XP, F7, 98/98 HP; all eight 424/424. Other XP tracks last supported at LCP-001; later allocations not inferred. |
+| Personal resources | 98/98 PSP, separate 20/20, Sink 223.351833333/240 last measured, Threshold 3/3, buffer 1/1 last supported. Worn configuration, focus and final preparations conditional. |
+| Inventory / custody | Meals 5,826, water 246.5 gal, sheaf 56, flight 60 last supported, Greek fire 8, Mira wand 44/48. Do not refill or allocate unverified stock. |
+| Finance | Company 95,818.13 gp; Trust cash 20,827 gp last verified (stale duplicate field corrected by C01); personal purse 1,432.45 gp; no repost. |
+| Research | 47 learned entries; Extend Power Fly only, Empower Body Adjustment only; 28/30 and 67/73 bounded completions. |
+| Crawler | 545 lifetime active days, suspended; no new ration or accrual; 3.203125 REU settled once. |
+| Tactical gate | Ropers alive, ceiling damage 30, south untouched. Absolute HP/full context unresolved before dependent combat. |
+| Release | Gameplay closed, clock frozen; Stage 8 pending. No Session 18. |
 
 No additional XP, resources, transactions, research or time created by this reference.
 
 <a id="sources"></a>
 ## 14. Sources and validation
 
-This standalone player-facing R06 updates the supplied R05 to CHECKPOINT-016, incorporating the authoritative v1.23 / v1.07 registries, original closing records and binding Session 16 C01 R01. The four-file initialization handoff remains the Session 17 seed, C01 and two YAMLs; this optional personal Markdown is not an additional required artifact. The individual PDF remains discontinued. Original source identities below are exact mounted transfer aliases; canonical registry filenames omit upload suffixes. C01 takes precedence over stale played HP/Trust balances and administrative status. No owner YAML updated.
+This standalone player-facing R07 revises supplied R06 and incorporates supported CHECKPOINT-017 controls from CHAR v1.24, Session 17 C01 R01 and the authenticated owner17 acknowledgment. Native descriptions were checked against the supplied PHBR5/XPH compilation; individually adapted campaign mechanics take precedence. Older detailed records below remain source history, not a current release. The next-session four-file handoff requires the final authorized seed/patch and both authoritative YAMLs; this personal reference is optional. No owner YAML updated.
 
 | Source | Use |
 | --- | --- |
-| Lucian_Vane_Quick_Reference(7).md | Supplied R05 comprehensive baseline |
-| character_sheets_v1.23(1).yaml | Current mechanical and resource authority, subject to C01 |
-| campaign_narrative_state_v1.07(1).yaml | Current narrative/technical authority, subject to C01; no undiscovered content disclosed |
+| Lucian_Vane_Quick_Reference(9).md | Supplied R06 comprehensive baseline |
+| character_sheets_v1.24(1).yaml | Current mechanical/resource authority and 47 learned powers |
+| campaign_narrative_state_v1.08(1).yaml | Current narrative/technical authority; no undiscovered content disclosed |
+| Campaign_Gameplay_Session_18_session_17_reconciliation_patch_C01.md | Binding supported S17 controls, action gates and partial release |
+| 17 - Campaign Narrative State Acknowledgment Session 17(1).md | Verified owner17 history, research and measurement coverage |
+| Campaign_1_Session_17_LCP-002_Manifest.md | Recovered final checkpoint identities |
+| character_sheets_v1.23(1).yaml | Historical S16 mechanical baseline (now superseded) |
+| campaign_narrative_state_v1.07(1).yaml | Historical S16 narrative/technical baseline (now superseded) |
 | Campaign_Gameplay_Session_17_session_16_closeout.md | R01 immediate scene and closing evidence |
 | Campaign_Gameplay_Session_17_session_16_reconciliation_patch_C01.md | C01 R01 binding corrected working state and release |
 | Campaign_Gameplay_State_session_16_live_R01(2).md | Final GP R41 (operational R40) |
@@ -1316,11 +1657,21 @@ This standalone player-facing R06 updates the supplied R05 to CHECKPOINT-016, in
 
 C01 verified 16 owner applications, 1,934 archived original spans and 1,940 distinct numbered GP/RE/rule/correction records; no new archive required. Earlier historical missing evidence and superseded intermediate publication limits remain bounded. Reference update is not another closeout audit.
 
-| Current authority | Bytes | SHA-256 |
+| Historical S16 authority | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Character Sheets v1.23 | 8,877,943 | `ac3dd5f96d42b4b19889e2557518c24632491d8bfd1cf1a0be8baa6a70392f1e` |
 | Narrative State v1.07 | 49,096,666 | `a17e149ce0081b8ec5b65298c1a65307404aef06beb7b38ab1bd02f553eef081` |
 | Session 17 seed R01 | 194,871 | `88466795767a82bd184da2b0ba818501f1220849cda641282f651695038e41a0` |
 | Session 16 C01 R01 | 92,167 | `e9de58cb886d8c53a8c9306faca364683b7291c52656c392ef68ed885ba1e2d1` |
 
-**Verification limits:** Curated personal reference, not a new exhaustive audit or adjudication. Current worn gear, focus state, remaining spells/charges, exact Lucian ordinary ammunition and shared reserve, incidental stock/coin counts, some earlier gift/individual age details, action-specific power interactions and older title/provenance remain conditional. Dates and mechanics use recorded learned-power entries, not freshly inferred cross-edition conversions. Source-specific original text governs if an ambiguity arises. No undiscovered DM-only facts, private companion funds or hidden motives included. All learned-power links and contents anchors validated. No gameplay, rolls, restoration, awards, transfers, time advancement, authoritative YAML modification or archive change occurred.
+### Current source identities
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Lucian_Vane_Quick_Reference(9).md` | 127,211 | `b5507e9682c863078b7ae341671cddc8371d595fe693cf03052699097eb349d9` |
+| `character_sheets_v1.24(1).yaml` | 10,267,643 | `c14510d28f4b59fa62a1b49d91e915c8cc24b685e52a8baab40b05fc72ef6aff` |
+| `campaign_narrative_state_v1.08(1).yaml` | 51,651,280 | `eb51188fc51344b9f5bd79dbc7d8bf1522025436c9e34896c6e04ad21940bf43` |
+| `Campaign_Gameplay_Session_18_session_17_reconciliation_patch_C01.md` | 66,044 | `1ca37c9a6a48305586664daeb7767591f8fa333ecf44f890fc296bbbec1ff07e` |
+| `AD&D 2E - Psionics and Expanded Rules.md` | 1,701,020 | `b54dba33a9dd6867df78c00c18424a66fa65d38bb45f9dea9e83cd64ea7c2278` |
+
+**Verification limits:** Curated personal reference and expanded power guide, not a new exhaustive audit or adjudication. Detailed earlier individual inventories and financial histories remain dated; use the explicit closing controls and action gates above. Current worn gear, focus state, remaining spells/charges, exact full physical ammunition and shared reserve, incidental stock/coin counts, some earlier gift/individual age details, action-specific power interactions and older title/provenance remain conditional. Dates and mechanics use recorded learned-power entries, not freshly inferred cross-edition conversions. Source-specific original text governs if an ambiguity arises. No undiscovered DM-only facts, private companion funds or hidden motives included. All 47 learned-power links and contents anchors validated. No gameplay, rolls, restoration, awards, transfers, time advancement, authoritative YAML modification or archive change occurred.
